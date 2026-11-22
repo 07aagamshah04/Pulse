@@ -1,3 +1,4 @@
+#include "event_loop_server.hpp" // MONTH 3 / WEEK 2: the one-thread server, chosen with `./pulse 8080 loop`
 #include "router.hpp"
 #include "server_stats.hpp" // MONTH 2 / WEEK 3: ServerStats, read by GET /stats
 #include "tcp_server.hpp"
@@ -160,6 +161,17 @@ namespace
            work it out from — without the arrow it would be deduced as
            `void`, which doesn't fit Router::Handler. */
 
+        /* MONTH 3 / WEEK 2 — GET /big: a 16 MiB response, for Experiment D
+           (partial writes, Week 2 doc Part 5). A normal response (~100
+           bytes) always fits in the kernel's send buffer in one write(), so
+           partial writes never happen. 16 MiB is far more than the send
+           buffer + the client's receive buffer can hold, so a client that
+           connects, asks for /big and then DOESN'T read forces the server
+           into "write() took only part of it" and then EAGAIN. */
+        router.add_route("GET", "/big", [](const HttpRequest&) {
+            return HttpResponse::ok(std::string(16 * 1024 * 1024, 'x'));
+        });
+
         /* Month 1 / Week 2 — C++ note, ties back to the &/&& discussion in
            socket.hpp: `router` has a name, so on its own it's an lvalue.
            But C++ has a special rule specifically for `return local_var;`
@@ -184,10 +196,19 @@ int main(int argc, char *argv[])
     /* Month 1 / Week 1 — C++ note: argc = argument count, argv = argument
        values. Running `./pulse 8080` gives argc == 2: argv[0] is always the
        program's own name ("./pulse"), argv[1] is "8080". */
-    if (argc != 2)
+    /* MONTH 3 / WEEK 2: an optional second argument picks the server:
+         ./pulse 8080        -> Month 2 TcpServer, one thread per connection (unchanged)
+         ./pulse 8080 loop   -> Month 3 EventLoopServer, one thread for everyone */
+    if (argc != 2 && argc != 3)
     {
-        std::cerr << "Usage: " << argv[0] << " <port>\n";
+        std::cerr << "Usage: " << argv[0] << " <port> [loop]\n";
         return 1; // a non-zero return from main() tells the shell "this program failed"
+    }
+    bool use_event_loop = (argc == 3 && std::string(argv[2]) == "loop");
+    if (argc == 3 && !use_event_loop)
+    {
+        std::cerr << "Unknown mode: " << argv[2] << " (the only option is \"loop\")\n";
+        return 1;
     }
 
     int port = std::atoi(argv[1]); // argv[1] is TEXT ("8080"); atoi converts that text to an actual int
@@ -250,6 +271,12 @@ int main(int argc, char *argv[])
            the server still points at it. (In practice run() never returns,
            so neither is ever destroyed — but the order is correct anyway.) */
         ServerStats stats;
+        if (use_event_loop)
+        {
+            // MONTH 3 / WEEK 2 — one thread, a Connection per client (event_loop_server.cpp)
+            EventLoopServer server(static_cast<uint16_t>(port), build_router(stats), stats);
+            server.run(); // never returns
+        }
         TcpServer server(static_cast<uint16_t>(port), build_router(stats), stats);
         server.run(); // blocks forever — see tcp_server.cpp
     }

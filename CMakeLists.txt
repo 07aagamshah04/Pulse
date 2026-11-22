@@ -52,6 +52,7 @@ add_executable(pulse
     src/router.cpp
     src/logger.cpp        # MONTH 2 / WEEK 3: thread-safe log_line()/log_error()
     src/server_stats.cpp  # MONTH 2 / WEEK 3: the shared counters (3 build modes, below)
+    src/event_loop_server.cpp # MONTH 3 / WEEK 2: one thread, non-blocking sockets, a Connection per client (`./pulse 8080 loop`)
 )
 
 # Tells the compiler to also look in include/ when a .cpp file writes

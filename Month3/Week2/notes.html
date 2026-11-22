@@ -1,0 +1,1290 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Pulse Month 3 Week 2 Notes</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+    /* CSS for syntax highlighting */
+    pre > code.sourceCode { white-space: pre; position: relative; }
+    pre > code.sourceCode > span { line-height: 1.25; }
+    pre > code.sourceCode > span:empty { height: 1.2em; }
+    .sourceCode { overflow: visible; }
+    code.sourceCode > span { color: inherit; text-decoration: inherit; }
+    div.sourceCode { margin: 1em 0; }
+    pre.sourceCode { margin: 0; }
+    @media screen {
+    div.sourceCode { overflow: auto; }
+    }
+    @media print {
+    pre > code.sourceCode { white-space: pre-wrap; }
+    pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
+    }
+    pre.numberSource code
+      { counter-reset: source-line 0; }
+    pre.numberSource code > span
+      { position: relative; left: -4em; counter-increment: source-line; }
+    pre.numberSource code > span > a:first-child::before
+      { content: counter(source-line);
+        position: relative; left: -1em; text-align: right; vertical-align: baseline;
+        border: none; display: inline-block;
+        -webkit-touch-callout: none; -webkit-user-select: none;
+        -khtml-user-select: none; -moz-user-select: none;
+        -ms-user-select: none; user-select: none;
+        padding: 0 4px; width: 4em;
+        color: #aaaaaa;
+      }
+    pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+    div.sourceCode
+      {   }
+    @media screen {
+    pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+    }
+    code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+    code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+    code span.at { color: #7d9029; } /* Attribute */
+    code span.bn { color: #40a070; } /* BaseN */
+    code span.bu { color: #008000; } /* BuiltIn */
+    code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+    code span.ch { color: #4070a0; } /* Char */
+    code span.cn { color: #880000; } /* Constant */
+    code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+    code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+    code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+    code span.dt { color: #902000; } /* DataType */
+    code span.dv { color: #40a070; } /* DecVal */
+    code span.er { color: #ff0000; font-weight: bold; } /* Error */
+    code span.ex { } /* Extension */
+    code span.fl { color: #40a070; } /* Float */
+    code span.fu { color: #06287e; } /* Function */
+    code span.im { color: #008000; font-weight: bold; } /* Import */
+    code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+    code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+    code span.op { color: #666666; } /* Operator */
+    code span.ot { color: #007020; } /* Other */
+    code span.pp { color: #bc7a00; } /* Preprocessor */
+    code span.sc { color: #4070a0; } /* SpecialChar */
+    code span.ss { color: #bb6688; } /* SpecialString */
+    code span.st { color: #4070a0; } /* String */
+    code span.va { color: #19177c; } /* Variable */
+    code span.vs { color: #4070a0; } /* VerbatimString */
+    code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+  </style>
+  <style>
+      @page { margin: 1in; }
+      body {
+        font-family: -apple-system, "Segoe UI", Calibri, Arial, sans-serif;
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 2em 1em;
+        line-height: 1.55;
+        color: #1a1a1a;
+        font-size: 15px;
+      }
+      h1 { font-size: 1.7em; border-bottom: 2px solid #333; padding-bottom: 0.2em; margin-top: 1.6em; }
+      h2 { font-size: 1.3em; border-bottom: 1px solid #ccc; padding-bottom: 0.15em; margin-top: 1.4em; }
+      h3 { font-size: 1.08em; margin-top: 1.2em; }
+      pre {
+        background: #f4f4f4;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        padding: 0.8em 1em;
+        overflow-x: auto;
+        font-size: 0.85em;
+      }
+      code {
+        background: #f0f0f0;
+        padding: 0.1em 0.3em;
+        border-radius: 3px;
+        font-size: 0.9em;
+      }
+      pre code { background: none; padding: 0; }
+      table { border-collapse: collapse; margin: 1em 0; }
+      th, td { border: 1px solid #ccc; padding: 0.4em 0.8em; }
+      blockquote { border-left: 3px solid #999; margin-left: 0; padding-left: 1em; color: #444; }
+      #TOC { background: #f9f9f9; border: 1px solid #ddd; padding: 1em 1.5em; border-radius: 4px; }
+      hr { border: none; border-top: 1px solid #ccc; margin: 2em 0; }
+      .analogy {
+        background: #eef6ff;
+        border-left: 4px solid #3b82f6;
+        padding: 0.7em 1.1em;
+        margin: 1em 0;
+        border-radius: 0 4px 4px 0;
+      }
+      .example {
+        background: #f6fff0;
+        border-left: 4px solid #4caf50;
+        padding: 0.7em 1.1em;
+        margin: 1em 0;
+        border-radius: 0 4px 4px 0;
+      }
+      .analogy p:first-child, .example p:first-child { margin-top: 0; }
+      .analogy p:last-child, .example p:last-child { margin-bottom: 0; }
+  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Pulse — Month 3, Week 2: Experiments &amp;
+Results</h1>
+</header>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#what-we-built-this-week"
+id="toc-what-we-built-this-week">What we built this week</a></li>
+<li><a href="#how-to-run-the-tests" id="toc-how-to-run-the-tests">How to
+run the tests</a>
+<ul>
+<li><a href="#build-in-wsl-from-the-pulse-folder"
+id="toc-build-in-wsl-from-the-pulse-folder">Build (in WSL, from the
+Pulse folder)</a></li>
+<li><a href="#terminals" id="toc-terminals">Terminals</a></li>
+<li><a href="#how-to-read-the-log-loop-mode"
+id="toc-how-to-read-the-log-loop-mode">How to read the log (loop
+mode)</a></li>
+</ul></li>
+<li><a href="#experiment-a-silent-client"
+id="toc-experiment-a-silent-client">Experiment A — Silent client</a>
+<ul>
+<li><a href="#why-we-run-this" id="toc-why-we-run-this">Why we run
+this</a></li>
+<li><a href="#how" id="toc-how">How</a></li>
+<li><a href="#what-to-look-at" id="toc-what-to-look-at">What to look
+at</a></li>
+<li><a href="#what-we-saw" id="toc-what-we-saw">What we saw</a></li>
+<li><a href="#what-it-means" id="toc-what-it-means">What it
+means</a></li>
+</ul></li>
+<li><a href="#experiment-b-fragmented-request"
+id="toc-experiment-b-fragmented-request">Experiment B — Fragmented
+request</a>
+<ul>
+<li><a href="#why-we-run-this-1" id="toc-why-we-run-this-1">Why we run
+this</a></li>
+<li><a href="#how-1" id="toc-how-1">How</a></li>
+<li><a href="#what-to-look-at-1" id="toc-what-to-look-at-1">What to look
+at</a></li>
+<li><a href="#what-we-saw-1" id="toc-what-we-saw-1">What we saw</a></li>
+<li><a href="#what-it-means-1" id="toc-what-it-means-1">What it
+means</a></li>
+</ul></li>
+<li><a href="#experiment-c-many-clients-each-at-a-different-stage"
+id="toc-experiment-c-many-clients-each-at-a-different-stage">Experiment
+C — Many clients, each at a different stage</a>
+<ul>
+<li><a href="#why-we-run-this-2" id="toc-why-we-run-this-2">Why we run
+this</a></li>
+<li><a href="#how-2" id="toc-how-2">How</a></li>
+<li><a href="#what-to-look-at-2" id="toc-what-to-look-at-2">What to look
+at</a></li>
+<li><a href="#what-we-saw-2" id="toc-what-we-saw-2">What we saw</a></li>
+<li><a href="#what-it-means-2" id="toc-what-it-means-2">What it
+means</a></li>
+</ul></li>
+<li><a href="#experiment-d-partial-writes"
+id="toc-experiment-d-partial-writes">Experiment D — Partial writes</a>
+<ul>
+<li><a href="#why-we-run-this-3" id="toc-why-we-run-this-3">Why we run
+this</a></li>
+<li><a href="#how-3" id="toc-how-3">How</a></li>
+<li><a href="#what-to-look-at-3" id="toc-what-to-look-at-3">What to look
+at</a></li>
+<li><a href="#what-we-saw-3" id="toc-what-we-saw-3">What we saw</a></li>
+<li><a href="#what-it-means-3" id="toc-what-it-means-3">What it
+means</a></li>
+</ul></li>
+<li><a href="#experiment-e-the-slow-trap"
+id="toc-experiment-e-the-slow-trap">Experiment E — The
+<code>/slow</code> trap</a>
+<ul>
+<li><a href="#why-we-run-this-4" id="toc-why-we-run-this-4">Why we run
+this</a></li>
+<li><a href="#how-4" id="toc-how-4">How</a></li>
+<li><a href="#what-to-look-at-4" id="toc-what-to-look-at-4">What to look
+at</a></li>
+<li><a href="#what-we-saw-4" id="toc-what-we-saw-4">What we saw</a></li>
+<li><a href="#what-it-means-4" id="toc-what-it-means-4">What it
+means</a></li>
+</ul></li>
+<li><a href="#week-2-summary" id="toc-week-2-summary">Week 2
+summary</a></li>
+</ul>
+</nav>
+<style>
+details { background:#fafafa; border:1px solid #ddd; border-radius:6px; padding:0.3em 1.2em 1em; margin:1.2em 0; }
+summary { cursor:pointer; font-weight:600; padding:0.6em 0; }
+.key { background:#fff8e1; border-left:4px solid #f0c040; padding:0.8em 1.2em; margin:1.2em 0; }
+</style>
+<h1 id="what-we-built-this-week">What we built this week</h1>
+<p><strong>The goal (Month 3):</strong> one thread serves all clients.
+<strong>Week 1:</strong> <code>read()</code> must never get stuck, which
+<code>O_NONBLOCK</code> gives us. <strong>Week 2:</strong> when the
+thread walks away from a half-finished client, its progress must be
+written down. That’s the <strong><code>Connection</code></strong>
+object.</p>
+<p>New code (Month 2’s <code>TcpServer</code> is untouched):</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>File</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a
+href="../../include/connection.hpp">include/connection.hpp</a></td>
+<td>the <code>Connection</code> struct (socket,
+<code>input_buffer</code>, <code>output_buffer</code>,
+<code>bytes_written</code>, <code>state</code>) and the 3 states:
+<code>Reading</code>, <code>Writing</code>, <code>Closed</code></td>
+</tr>
+<tr>
+<td><a
+href="../../include/event_loop_server.hpp">include/event_loop_server.hpp</a>,
+<a
+href="../../src/event_loop_server.cpp">src/event_loop_server.cpp</a></td>
+<td>the one-thread server: non-blocking listening socket, the loop,
+<code>handle_read()</code>, <code>handle_write()</code>, cleanup</td>
+</tr>
+<tr>
+<td><a href="../../src/main.cpp">src/main.cpp</a></td>
+<td>new optional <code>loop</code> argument, plus a new
+<code>GET /big</code> route (16 MiB, for Experiment D)</td>
+</tr>
+<tr>
+<td><code>Month3/Week2/multi_clients.py</code></td>
+<td>test client for Experiment C</td>
+</tr>
+<tr>
+<td><code>Month3/Week2/slow_reader.py</code></td>
+<td>test client for Experiment D</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Two servers, one binary:</strong></p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Command</th>
+<th>Which server</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>./build/pulse 8080</code></td>
+<td><strong>Month 2</strong>: one thread per connection (unchanged)</td>
+</tr>
+<tr>
+<td><code>./build/pulse 8080 loop</code></td>
+<td><strong>Month 3, Week 2</strong>: one thread, a
+<code>Connection</code> per client</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h1 id="how-to-run-the-tests">How to run the tests</h1>
+<h3 id="build-in-wsl-from-the-pulse-folder">Build (in WSL, from the
+Pulse folder)</h3>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">cmake</span> <span class="at">-S</span> . <span class="at">-B</span> build <span class="kw">&amp;&amp;</span> <span class="fu">cmake</span> <span class="at">--build</span> build</span></code></pre></div>
+<h3 id="terminals">Terminals</h3>
+<ul>
+<li><strong>T1</strong> runs Pulse. Its log shows every step of every
+connection: watch it.</li>
+<li><strong>T2</strong> is the client (<code>curl</code>,
+<code>nc</code>, or a Python script).</li>
+<li><strong>T3</strong> is for looking at Pulse from outside
+(<code>ps</code>, <code>top</code>). Get Pulse’s PID with
+<code>pgrep pulse</code>.</li>
+</ul>
+<h3 id="how-to-read-the-log-loop-mode">How to read the log (loop
+mode)</h3>
+<p>Every line starts with <strong><code>[fd N]</code></strong>, the
+connection’s file descriptor, so you can follow one client through its
+states:</p>
+<pre><code>[fd 5] Client connected: 127.0.0.1:58886 -&gt; state Reading (2 open connection(s), still 1 thread)
+[fd 5] read 8 bytes -&gt; input_buffer now 8 bytes
+[fd 5] parser: Incomplete -&gt; stay in Reading (the 8 bytes wait in input_buffer while the thread serves others)
+[fd 5] read 32 bytes -&gt; input_buffer now 40 bytes
+[fd 5] parser: Complete (40 bytes): GET /hello HTTP/1.1
+[fd 5] -&gt; state Writing (200, 101 bytes to send)
+[fd 5] -&gt; state Closed (response fully sent)</code></pre>
+<p>That’s the state machine from Part 3 of the concepts doc,
+<code>Reading → Writing → Closed</code>, printed live.</p>
+<div class="key">
+<p><b>Expected and fine this week:</b> in loop mode Pulse uses <b>~100%
+of one CPU core even with no clients at all</b>. The loop visits every
+connection non-stop (busy polling, Week 1 Experiment B).
+<code>poll()</code> fixes this in Week 3.</p>
+</div>
+<p><strong>Write your predictions in <code>Month3/Week2/notes.txt</code>
+before each experiment.</strong></p>
+<hr />
+<h1 id="experiment-a-silent-client">Experiment A — Silent client</h1>
+<h3 id="why-we-run-this">Why we run this</h3>
+<p>This is the problem the whole of Month 3 exists for. Month 1: one
+silent client froze everyone. Month 2: fixed, but by spending a whole
+thread on the silent client. <strong>Can one thread now serve
+<code>curl</code> while a silent client is connected?</strong> If yes,
+Week 1 + Week 2 together work.</p>
+<h3 id="how">How</h3>
+<p>Run it twice: first Month 2, then Month 3. Stop Pulse with Ctrl+C
+between runs.</p>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="ex">./build/pulse</span> 8080          <span class="co"># T1  (first run: Month 2)</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="ex">./build/pulse</span> 8080 loop     <span class="co"># T1  (second run: Month 3)</span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="ex">nc</span> localhost 8080           <span class="co"># T2  connect and type NOTHING. Leave it open.</span></span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a><span class="ex">curl</span> <span class="at">-s</span> localhost:8080/hello <span class="at">-w</span> <span class="st">&quot;\n%{time_total} s\n&quot;</span>    <span class="co"># T3  the second client</span></span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a><span class="fu">ps</span> <span class="at">-o</span> nlwp= <span class="at">-p</span> <span class="va">$(</span><span class="ex">pgrep</span> pulse<span class="va">)</span>                            <span class="co"># T3  number of threads</span></span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a><span class="ex">top</span> <span class="at">-p</span> <span class="va">$(</span><span class="ex">pgrep</span> pulse<span class="va">)</span>                                    <span class="co"># T3  CPU (press q to quit)</span></span></code></pre></div>
+<p>When done, Ctrl+C the <code>nc</code>.</p>
+<h3 id="what-to-look-at">What to look at</h3>
+<ul>
+<li>Does <code>curl</code> get <code>Hello from Pulse!</code>, and how
+fast?</li>
+<li>Number of threads, Month 2 vs Month 3, while <code>nc</code> is
+connected.</li>
+<li>In the loop-mode log: what does the <code>nc</code> connection’s
+line say, and what state is it in?</li>
+<li>CPU: Month 2 vs Month 3.</li>
+</ul>
+<h3 id="what-we-saw">What we saw</h3>
+<p>While <code>nc</code> was connected and silent:</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th></th>
+<th>Month 2 (<code>./build/pulse 8080</code>)</th>
+<th>Month 3 (<code>./build/pulse 8080 loop</code>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>curl /hello</code> answered?</td>
+<td><strong>yes</strong>, in 4.5 ms</td>
+<td><strong>yes</strong>, in 1.9 ms</td>
+</tr>
+<tr>
+<td>Threads</td>
+<td><strong>2</strong> (main + one worker stuck on <code>nc</code>)</td>
+<td><strong>1</strong> (everyone shares it)</td>
+</tr>
+<tr>
+<td>CPU (<code>top %CPU</code>)</td>
+<td><strong>0%</strong></td>
+<td><strong>100%</strong></td>
+</tr>
+<tr>
+<td>State (<code>top S</code> column)</td>
+<td><code>S</code> (asleep)</td>
+<td><code>R</code> (running)</td>
+</tr>
+<tr>
+<td>Reserved memory (<code>top VIRT</code>)</td>
+<td>88,980 KB</td>
+<td>7,052 KB</td>
+</tr>
+<tr>
+<td>Real memory (<code>top RES</code>)</td>
+<td>4,096 KB</td>
+<td>3,840 KB</td>
+</tr>
+<tr>
+<td>When <code>nc</code> was closed (Ctrl+C)</td>
+<td><code>[TID 1016] Client disconnected before completing a request (0 bytes)</code></td>
+<td><code>[fd 4] -&gt; state Closed (client closed before completing a request)</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="what-it-means">What it means</h3>
+<ul>
+<li><strong>Both servers passed the test.</strong> The silent client
+didn’t block <code>curl</code> in either one. Month 1 would have failed
+here: its only thread would have been stuck in <code>read()</code> on
+<code>nc</code>.</li>
+<li><strong>But they pass in different ways.</strong> Month 2 spent a
+<strong>whole extra thread</strong> on the silent client: thread count
+2, and that worker sat asleep in <code>read()</code> doing nothing.
+Month 3 used <strong>no extra thread</strong>. The <code>nc</code>
+client was just a <code>Connection</code> (<code>fd 4</code>) sitting in
+<code>Reading</code>, and every visit to it got <code>EAGAIN</code> and
+moved on.</li>
+<li><strong>You can see the thread’s cost in <code>VIRT</code>:</strong>
+89 MB vs 7 MB. Most of that difference is the worker thread’s <strong>8
+MB stack reservation</strong> (plus a memory area the C library sets up
+for each extra thread), the “reserved” memory from Month 2 Week 4. Real
+memory (<code>RES</code>) barely differs with only one silent client.
+With thousands of them it adds up: about 49 KB each.</li>
+<li><strong>Month 3’s price: 100% CPU while nothing is
+happening.</strong> <code>R</code> and 100%: the loop visits
+<code>fd 4</code> non-stop, getting <code>EAGAIN</code> hundreds of
+thousands of times a second. That’s busy polling, exactly Week 1
+Experiment B. Month 2 was at 0%, because its threads sleep inside the
+kernel. This is the one thing Week 3’s <code>poll()</code> fixes.</li>
+<li><strong>The log shows the state machine.</strong> <code>fd 5</code>
+(curl) went <code>Reading → Writing → Closed</code> in one visit.
+<code>fd 4</code> (<code>nc</code>) stayed in <code>Reading</code> the
+whole time, then went to <code>Closed</code> when <code>read()</code>
+returned 0.</li>
+<li><strong>The two <code>curl</code> times (4.5 vs 1.9 ms) are both
+“instant”.</strong> One request each isn’t enough to say which server is
+faster. That’s a Week 4 benchmark question.</li>
+</ul>
+<p><strong>Your predictions:</strong> none were written in notes.txt for
+A. Please fill in B–E before running them.</p>
+<details>
+<summary>
+▶ Raw output (optional)
+</summary>
+<pre><code>=== Month 2: ./build/pulse 8080
+Pulse listening on port 8080... (stats mode: mutex)
+Client connected: 127.0.0.1:42806                     &lt;- nc
+Client connected: 127.0.0.1:39286                     &lt;- curl
+[TID 1023] Parsed (83 bytes total): GET /hello HTTP/1.1
+[TID 1016] Client disconnected before completing a request (0 bytes received so far).
+
+$ curl -s localhost:8080/hello -w &quot;\n%{time_total} s\n&quot;
+Hello from Pulse!
+0.004456 s
+$ ps -o nlwp= -p $(pgrep pulse)
+   2
+top:   PID   VIRT    RES    SHR S  %CPU
+      1005  88980   4096   3968 S   0.0
+
+=== Month 3: ./build/pulse 8080 loop
+Pulse listening on port 8080... (MONTH 3 event loop: ONE thread, non-blocking sockets, stats mode: mutex)
+[fd 4] Client connected: 127.0.0.1:38386 -&gt; state Reading (1 open connection(s), still 1 thread)
+[fd 5] Client connected: 127.0.0.1:44040 -&gt; state Reading (2 open connection(s), still 1 thread)
+[fd 5] read 83 bytes -&gt; input_buffer now 83 bytes
+[fd 5] parser: Complete (83 bytes): GET /hello HTTP/1.1
+[fd 5] -&gt; state Writing (200, 101 bytes to send)
+[fd 5] -&gt; state Closed (response fully sent)
+[fd 4] -&gt; state Closed (client closed before completing a request)
+
+$ curl -s localhost:8080/hello -w &quot;\n%{time_total} s\n&quot;
+Hello from Pulse!
+0.001866 s
+$ ps -o nlwp= -p $(pgrep pulse)
+   1
+top:   PID   VIRT    RES    SHR S  %CPU
+      1096   7052   3840   3712 R 100.0</code></pre>
+</details>
+<hr />
+<h1 id="experiment-b-fragmented-request">Experiment B — Fragmented
+request</h1>
+<h3 id="why-we-run-this-1">Why we run this</h3>
+<p>A request can arrive in pieces (<code>"GET /hel"</code> …
+<code>"lo HTTP/1.1..."</code>). In Month 2 the thread
+<strong>waited</strong> between the pieces, and <code>raw_request</code>
+stayed alive on its stack. Now the thread <strong>leaves</strong>
+between the pieces. <strong>Does <code>input_buffer</code> keep
+<code>"GET /hel"</code> safe until the rest arrives?</strong></p>
+<h3 id="how-1">How</h3>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="ex">./build/pulse</span> 8080 loop      <span class="co"># T1</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a><span class="co"># T2: send &quot;GET /hel&quot;, wait 3 s, send the rest</span></span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a><span class="kw">(</span><span class="bu">printf</span> <span class="st">&#39;GET /hel&#39;</span><span class="kw">;</span> <span class="fu">sleep</span> 3<span class="kw">;</span> <span class="bu">printf</span> <span class="st">&#39;lo HTTP/1.1\r\nHost: localhost\r\n\r\n&#39;</span><span class="kw">;</span> <span class="fu">sleep</span> 1<span class="kw">)</span> <span class="kw">|</span> <span class="ex">nc</span> localhost 8080</span></code></pre></div>
+<p>Bonus, during those 3 seconds, in T3:
+<code>curl -s localhost:8080/health</code>. Is it answered straight
+away, while the half request is waiting?</p>
+<h3 id="what-to-look-at-1">What to look at</h3>
+<ul>
+<li>The log lines for that <code>[fd N]</code>: how many
+<code>read</code> lines, what the parser says after each one, and
+<code>input_buffer</code>’s size.</li>
+<li>Does the client finally get <code>Hello from Pulse!</code>?</li>
+<li>Is the bonus <code>curl</code> answered immediately, or only after
+the 3 seconds?</li>
+</ul>
+<h3 id="what-we-saw-1">What we saw</h3>
+<p>The client was <code>fd 4</code>:</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr>
+<th>Moment</th>
+<th>What arrived</th>
+<th><code>input_buffer</code></th>
+<th>Parser says</th>
+<th>State</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0 s</td>
+<td><code>"GET /hel"</code></td>
+<td><strong>8 bytes</strong></td>
+<td><code>Incomplete</code></td>
+<td>stays in <strong>Reading</strong></td>
+</tr>
+<tr>
+<td>(3 s of nothing)</td>
+<td>—</td>
+<td>still 8 bytes</td>
+<td>—</td>
+<td>still Reading</td>
+</tr>
+<tr>
+<td>3 s</td>
+<td><code>"lo HTTP/1.1\r\nHost: localhost\r\n\r\n"</code></td>
+<td>8 + 32 = <strong>40 bytes</strong></td>
+<td><code>Complete</code>: <code>GET /hello</code></td>
+<td><strong>Writing</strong>, then <strong>Closed</strong></td>
+</tr>
+</tbody>
+</table>
+<p>The client got <code>HTTP/1.1 200 OK … Hello from Pulse!</code>. (The
+bonus <code>curl /health</code> during the 3 seconds wasn’t run.)</p>
+<h3 id="what-it-means-1">What it means</h3>
+<ul>
+<li><strong>The first piece survived the wait.</strong> After
+<code>"GET /hel"</code> the parser said <code>Incomplete</code>, and the
+8 bytes stayed in <code>fd 4</code>’s <code>input_buffer</code> for 3
+seconds. When the rest arrived it was <strong>appended</strong> (8 → 40
+bytes), and the same unchanged parser now saw a complete
+<code>GET /hello</code>.</li>
+<li><strong>This time the thread didn’t wait in between.</strong> Month
+2’s worker would have sat inside <code>read()</code> for those 3
+seconds, with <code>raw_request</code> on its stack. Here the one thread
+left <code>fd 4</code> after the first piece. The bytes were kept in the
+<code>Connection</code>, not on a stack, so they weren’t lost. That’s
+the whole idea of Week 2 in one test.</li>
+<li><strong>One <code>read()</code> is still not one request.</strong>
+Two <code>read</code>s made one request: the Month 1 Week 3 lesson, now
+handled without waiting.</li>
+<li><strong>The state machine did exactly what Part 3 of the concepts
+doc drew:</strong> <code>Reading</code> (Incomplete, stay) →
+<code>Reading</code> (Complete) → <code>Writing</code> →
+<code>Closed</code>.</li>
+<li><strong>Not proven yet:</strong> that <em>other</em> clients were
+served during those 3 seconds. That was the bonus <code>curl</code>.
+Experiment C tests it properly, with 9 clients at once.</li>
+</ul>
+<details>
+<summary>
+▶ Raw output (optional)
+</summary>
+<pre><code>=== T1: ./build/pulse 8080 loop
+[fd 4] Client connected: 127.0.0.1:59820 -&gt; state Reading (1 open connection(s), still 1 thread)
+[fd 4] read 8 bytes -&gt; input_buffer now 8 bytes
+[fd 4] parser: Incomplete -&gt; stay in Reading (the 8 bytes wait in input_buffer while the thread serves others)
+[fd 4] read 32 bytes -&gt; input_buffer now 40 bytes
+[fd 4] parser: Complete (40 bytes): GET /hello HTTP/1.1
+[fd 4] -&gt; state Writing (200, 101 bytes to send)
+[fd 4] -&gt; state Closed (response fully sent)
+
+=== T2
+$ (printf &#39;GET /hel&#39;; sleep 3; printf &#39;lo HTTP/1.1\r\nHost: localhost\r\n\r\n&#39;; sleep 1) | nc localhost 8080
+HTTP/1.1 200 OK
+Content-Type: text/plain
+Content-Length: 17
+Connection: close
+
+Hello from Pulse!</code></pre>
+</details>
+<hr />
+<h1 id="experiment-c-many-clients-each-at-a-different-stage">Experiment
+C — Many clients, each at a different stage</h1>
+<h3 id="why-we-run-this-2">Why we run this</h3>
+<p>One thread now juggles <strong>many</strong> half-finished clients at
+once. The danger: mixing them up, e.g. one client’s bytes landing in
+another client’s buffer. <strong>Does every <code>Connection</code> keep
+its own progress?</strong></p>
+<p>The script opens 9 connections at once:</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Group</th>
+<th>What it sends</th>
+<th>Expected answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3 <strong>silent</strong></td>
+<td>nothing… until the very end, then <code>GET /stats</code></td>
+<td>the stats text</td>
+</tr>
+<tr>
+<td>3 <strong>half</strong></td>
+<td><code>"GET /hea"</code>, then 2 s later
+<code>"lth HTTP/1.1..."</code></td>
+<td><code>OK</code> (from <code>/health</code>)</td>
+</tr>
+<tr>
+<td>3 <strong>complete</strong></td>
+<td>a full <code>GET /hello</code> straight away</td>
+<td><code>Hello from Pulse!</code></td>
+</tr>
+</tbody>
+</table>
+<p>Each group asks for a <strong>different path</strong> on purpose: if
+the server mixed two clients up, someone would get the wrong body, a 400
+or a 404, and the script prints <strong>FAIL</strong>.</p>
+<h3 id="how-2">How</h3>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="ex">./build/pulse</span> 8080 loop                            <span class="co"># T1</span></span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> Month3/Week2/multi_clients.py              <span class="co"># T2</span></span></code></pre></div>
+<p>While it runs (it takes about 4 s), in T3:
+<code>ps -o nlwp= -p $(pgrep pulse)</code>.</p>
+<h3 id="what-to-look-at-2">What to look at</h3>
+<ul>
+<li>The script’s last line: <code>RESULT: _ / 9</code>.</li>
+<li>STEP 1: are the complete clients answered while the silent and half
+ones are still open?</li>
+<li>In the log: the half clients’ <code>input_buffer</code> sizes, 8
+bytes and then 41.</li>
+<li>Thread count while 9 clients are connected.</li>
+</ul>
+<h3 id="what-we-saw-2">What we saw</h3>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr>
+<th>Group</th>
+<th>What they sent</th>
+<th>When answered</th>
+<th>Answer</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3 <strong>complete</strong></td>
+<td>full <code>GET /hello</code> straight away</td>
+<td><strong>0.07 s</strong>, while the other 6 were still hanging</td>
+<td><code>Hello from Pulse!</code></td>
+<td>3 PASS</td>
+</tr>
+<tr>
+<td>3 <strong>half</strong></td>
+<td><code>"GET /hea"</code>, then 2 s later
+<code>"lth HTTP/1.1..."</code></td>
+<td>2.07 s, right after the second piece</td>
+<td><code>OK</code> (from <code>/health</code>)</td>
+<td>3 PASS</td>
+</tr>
+<tr>
+<td>3 <strong>silent</strong></td>
+<td>nothing for 4 s, then <code>GET /stats</code></td>
+<td>4.07 s, right after they sent</td>
+<td><code>stats_mode: mutex …</code></td>
+<td>3 PASS</td>
+</tr>
+</tbody>
+</table>
+<p><strong>RESULT: 9 / 9 clients got the right response.</strong> (The
+Pulse log and the thread count weren’t captured this run. Experiment A
+already showed 1 thread in loop mode.)</p>
+<h3 id="what-it-means-2">What it means</h3>
+<ul>
+<li><strong>Nobody waited for anybody.</strong> The 3 complete clients
+were answered at 0.07 s, while 6 other connections were open and
+unfinished (3 silent, 3 half). With one thread, that only works because
+the thread never waits on any one client: every visit to a silent or
+half client gets <code>EAGAIN</code> and moves on.</li>
+<li><strong>Every client kept its own progress.</strong> For 2 seconds,
+three different <code>Connection</code>s each held
+<code>"GET /hea"</code> in their own <code>input_buffer</code>. When
+<code>"lth ..."</code> arrived, each was added to the right buffer, and
+all three became <code>GET /health</code>. If any bytes had landed in
+the wrong buffer, a client would have got the wrong body, a 400 or a
+404, and the script would have printed FAIL.</li>
+<li><strong>Different paths per group proved there was no
+mixing.</strong> Complete clients asked for <code>/hello</code>, half
+ones for <code>/health</code>, silent ones for <code>/stats</code>, and
+every client got the body for its own path.</li>
+<li><strong>Silent clients cost nothing but waiting.</strong> They sat
+in <code>Reading</code> for 4 seconds, and the moment they finally sent
+<code>GET /stats</code> they were answered. Their
+<code>Connection</code> had kept them alive and ready the whole
+time.</li>
+<li><strong>This is the “order slip” working at scale:</strong> 9
+tables, one waiter, each slip remembering its own table’s order.</li>
+</ul>
+<details>
+<summary>
+▶ Raw output (optional)
+</summary>
+<pre><code>$ python3 Month3/Week2/multi_clients.py
+[  0.07 s] opened 9 connections: 3 silent, 3 half, 3 complete
+[  0.07 s] half clients sent &quot;GET /hea&quot;; complete clients sent a full GET /hello
+[  0.07 s] STEP 1: reading the 3 complete clients (silent + half are still hanging):
+[  0.07 s]   complete #1 -&gt; HTTP/1.1 200 OK  body: &#39;Hello from Pulse!&#39;    PASS
+[  0.07 s]   complete #2 -&gt; HTTP/1.1 200 OK  body: &#39;Hello from Pulse!&#39;    PASS
+[  0.07 s]   complete #3 -&gt; HTTP/1.1 200 OK  body: &#39;Hello from Pulse!&#39;    PASS
+[  2.07 s] STEP 2: half clients now send the rest: &quot;lth HTTP/1.1 ...&quot; (-&gt; GET /health)
+[  2.07 s]   half #1     -&gt; HTTP/1.1 200 OK  body: &#39;OK&#39;                   PASS
+[  2.07 s]   half #2     -&gt; HTTP/1.1 200 OK  body: &#39;OK&#39;                   PASS
+[  2.07 s]   half #3     -&gt; HTTP/1.1 200 OK  body: &#39;OK&#39;                   PASS
+[  4.07 s] STEP 3: silent clients finally send GET /stats:
+[  4.07 s]   silent #1   -&gt; HTTP/1.1 200 OK  body: &#39;stats_mode: mutex&#39;    PASS
+[  4.07 s]   silent #2   -&gt; HTTP/1.1 200 OK  body: &#39;stats_mode: mutex&#39;    PASS
+[  4.07 s]   silent #3   -&gt; HTTP/1.1 200 OK  body: &#39;stats_mode: mutex&#39;    PASS
+[  4.07 s] RESULT: 9 / 9 clients got the right response</code></pre>
+</details>
+<hr />
+<h1 id="experiment-d-partial-writes">Experiment D — Partial writes</h1>
+<h3 id="why-we-run-this-3">Why we run this</h3>
+<p><code>write()</code> only copies bytes into the kernel’s send buffer,
+and that buffer has a limit. If the response is big and the client isn’t
+reading, <code>write()</code> takes only <strong>part</strong> of it,
+and then returns <code>EAGAIN</code>. Month 2’s <code>write_all()</code>
+simply <strong>waited</strong>. With one thread we can’t wait, so
+<code>bytes_written</code> has to remember where we stopped.
+<strong>Does it, and does the thread keep serving others
+meanwhile?</strong></p>
+<p>A normal response (~100 bytes) never causes this, so we force it:
+<code>GET /big</code> is a <strong>16 MiB</strong> response, and the
+client <strong>doesn’t read it</strong> for 5 seconds.</p>
+<h3 id="how-3">How</h3>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="ex">./build/pulse</span> 8080 loop                           <span class="co"># T1</span></span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> Month3/Week2/slow_reader.py               <span class="co"># T2</span></span></code></pre></div>
+<p>The script:</p>
+<ol type="1">
+<li>asks for <code>/big</code> and doesn’t read;</li>
+<li>1 s later, sends a normal <code>GET /hello</code> on a second
+connection and times it;</li>
+<li>after 5 s, reads all of <code>/big</code> and checks every byte
+arrived.</li>
+</ol>
+<h3 id="what-to-look-at-3">What to look at</h3>
+<ul>
+<li>The log: the <code>partial write</code> line (how much did the first
+<code>write()</code> take?), then <code>EAGAIN: send buffer full</code>,
+then <code>send buffer has room again</code>, and how
+<code>bytes_written</code> grows to 16777306.</li>
+<li>The script: how long did the second client’s <code>/hello</code>
+take while <code>/big</code> was stuck?</li>
+<li>The last line: <code>PASS: every byte arrived</code>?</li>
+</ul>
+<h3 id="what-we-saw-3">What we saw</h3>
+<p><code>fd 4</code> asked for <code>/big</code>: 16,777,306 bytes to
+send (16 MiB body + 90 bytes of headers).</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Moment</th>
+<th>What happened</th>
+<th><code>bytes_written</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>right away</td>
+<td>first <code>write()</code> took <strong>2.6 MB</strong> of the 16.8
+MB offered (a <strong>partial write</strong>)</td>
+<td>2.6 MB</td>
+</tr>
+<tr>
+<td>next try</td>
+<td><code>write()</code> → <strong><code>EAGAIN</code></strong>: send
+buffer full. Stays in <strong>Writing</strong></td>
+<td>2.6 MB</td>
+</tr>
+<tr>
+<td>0–5 s (client not reading)</td>
+<td>a few small trickles of ~47 KB each, <code>EAGAIN</code> again after
+every one</td>
+<td>2.6 → 2.9 MB</td>
+</tr>
+<tr>
+<td><strong>1 s</strong></td>
+<td><strong><code>fd 5</code> (<code>GET /hello</code>) connected, was
+answered and closed</strong>: in <strong>0.8 ms</strong>, right in the
+middle of <code>fd 4</code>’s stall</td>
+<td>(<code>fd 4</code> untouched)</td>
+</tr>
+<tr>
+<td>5 s (client starts reading)</td>
+<td>big writes: 4.1 MB, 7.5 MB, 1.0 MB, 1.3 MB</td>
+<td>→ <strong>16,777,306 / 16,777,306</strong></td>
+</tr>
+<tr>
+<td>end</td>
+<td><code>fd 4 -&gt; state Closed (response fully sent)</code></td>
+<td>done</td>
+</tr>
+</tbody>
+</table>
+<p>Script: <code>PASS: every byte arrived</code>, all 16,777,216 body
+bytes.</p>
+<h3 id="what-it-means-3">What it means</h3>
+<ul>
+<li><strong><code>write()</code> really does send only part of the
+response.</strong> The first call took 2.6 MB out of 16.8 MB. That’s
+roughly how much the kernel could hold for this connection: Pulse’s send
+buffer plus the client’s receive buffer. The rest physically had nowhere
+to go until the client read something.</li>
+<li><strong><code>EAGAIN</code> on <code>write()</code> means the same
+as on <code>read()</code>: “not now”.</strong> The send buffer was full.
+Month 2’s <code>write_all()</code> would have <strong>waited</strong>
+here, and with one thread, so would every other client. Instead
+<code>fd 4</code> stayed in <code>Writing</code>, and
+<code>bytes_written</code> (2,625,600) recorded exactly where to
+resume.</li>
+<li><strong>Other clients weren’t affected at all.</strong>
+<code>fd 5</code>’s <code>/hello</code> was answered in <strong>0.8
+ms</strong>, in the middle of <code>fd 4</code>’s stall. In the log,
+<code>fd 5</code>’s whole life (connect → read → Complete → Writing →
+Closed) sits <em>between</em> two <code>fd 4</code> stall lines. That is
+one thread serving two clients, one of them stuck.</li>
+<li><strong>Resuming from <code>bytes_written</code> lost
+nothing.</strong> Every later <code>write()</code> started at
+<code>output_buffer + bytes_written</code>, and the client received
+<strong>every single byte</strong>. If the offset were wrong, bytes
+would have been sent twice or skipped, and the PASS check would have
+failed.</li>
+<li><strong>Why the small 47 KB trickles while the client wasn’t
+reading?</strong> The kernel slowly gives the connection a bit more
+buffer space (TCP grows its buffers on its own). It isn’t the client
+reading. The real flood only came at 5 s, when the client actually read:
+writes of 4 to 7 MB at once.</li>
+<li><strong>This is why we forced it with 16 MiB and a non-reading
+client.</strong> A normal 100-byte <code>/hello</code> fits in one
+<code>write()</code> every time. Partial writes only show up when the
+response is big <em>and</em> the client is slow.</li>
+</ul>
+<details>
+<summary>
+▶ Raw output (optional)
+</summary>
+<pre><code>=== T2: python3 Month3/Week2/slow_reader.py
+[  0.06 s] sent GET /big (16777216 byte body). NOT reading it for 5.0 s ...
+[  1.06 s] meanwhile, a second client&#39;s GET /hello answered in 0.8 ms: &#39;Hello from Pulse!&#39;
+[  5.06 s] now reading the whole /big response ...
+[  5.24 s] received 16777306 bytes total: status &#39;HTTP/1.1 200 OK&#39;, body 16777216 bytes -&gt; PASS: every byte arrived
+
+=== T1: ./build/pulse 8080 loop
+[fd 4] Client connected: 127.0.0.1:53974 -&gt; state Reading (1 open connection(s), still 1 thread)
+[fd 4] read 38 bytes -&gt; input_buffer now 38 bytes
+[fd 4] parser: Complete (38 bytes): GET /big HTTP/1.1
+[fd 4] -&gt; state Writing (200, 16777306 bytes to send)
+[fd 4] partial write: write() took 2625600 of 16777306 bytes offered -&gt; bytes_written 2625600 / 16777306
+[fd 4] write() -&gt; EAGAIN: send buffer full. Stay in Writing, serve others, resume later (14151706 bytes still to send)
+[fd 4] send buffer has room again: write() took 47424 of 14151706 bytes offered -&gt; bytes_written 2673024 / 16777306
+[fd 4] write() -&gt; EAGAIN: send buffer full. Stay in Writing, serve others, resume later (14104282 bytes still to send)
+[fd 4] send buffer has room again: write() took 47424 of 14104282 bytes offered -&gt; bytes_written 2720448 / 16777306
+[fd 4] write() -&gt; EAGAIN: send buffer full. Stay in Writing, serve others, resume later (14056858 bytes still to send)
+[fd 5] Client connected: 127.0.0.1:53990 -&gt; state Reading (2 open connection(s), still 1 thread)
+[fd 5] read 40 bytes -&gt; input_buffer now 40 bytes
+[fd 5] parser: Complete (40 bytes): GET /hello HTTP/1.1
+[fd 5] -&gt; state Writing (200, 101 bytes to send)
+[fd 5] -&gt; state Closed (response fully sent)
+[fd 4] send buffer has room again: write() took 94848 of 14056858 bytes offered -&gt; bytes_written 2815296 / 16777306
+[fd 4] write() -&gt; EAGAIN: send buffer full. Stay in Writing, serve others, resume later (13962010 bytes still to send)
+[fd 4] send buffer has room again: write() took 47424 of 13962010 bytes offered -&gt; bytes_written 2862720 / 16777306
+[fd 4] partial write: write() took 4143488 of 13914586 bytes offered -&gt; bytes_written 7006208 / 16777306
+[fd 4] partial write: write() took 7465062 of 9771098 bytes offered -&gt; bytes_written 14471270 / 16777306
+[fd 4] write() -&gt; EAGAIN: send buffer full. Stay in Writing, serve others, resume later (2306036 bytes still to send)
+[fd 4] send buffer has room again: write() took 1047728 of 2306036 bytes offered -&gt; bytes_written 15518998 / 16777306
+[fd 4] write() -&gt; EAGAIN: send buffer full. Stay in Writing, serve others, resume later (1258308 bytes still to send)
+[fd 4] send buffer has room again: write() took 1258308 of 1258308 bytes offered -&gt; bytes_written 16777306 / 16777306
+[fd 4] -&gt; state Closed (response fully sent)</code></pre>
+</details>
+<hr />
+<h1 id="experiment-e-the-slow-trap">Experiment E — The
+<code>/slow</code> trap</h1>
+<h3 id="why-we-run-this-4">Why we run this</h3>
+<p>Non-blocking sockets stop the thread waiting <strong>in
+<code>read()</code> and <code>write()</code></strong>. But
+<code>GET /slow</code>’s handler calls <code>sleep(5)</code>, which is
+waiting <strong>in our own code</strong>. With one thread for everyone,
+what happens to the other clients? (Concepts doc, Part 6.)</p>
+<h3 id="how-4">How</h3>
+<p>Run it in both modes:</p>
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="ex">./build/pulse</span> 8080          <span class="co"># T1  (Month 2)</span></span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a><span class="ex">./build/pulse</span> 8080 loop     <span class="co"># T1  (Month 3)</span></span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a><span class="ex">curl</span> <span class="at">-s</span> localhost:8080/slow <span class="kw">&amp;</span>                               <span class="co"># T2: start /slow in the background</span></span>
+<span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a><span class="ex">curl</span> <span class="at">-s</span> localhost:8080/hello <span class="at">-w</span> <span class="st">&quot;\n%{time_total} s\n&quot;</span>       <span class="co"># T2: right after it</span></span></code></pre></div>
+<h3 id="what-to-look-at-4">What to look at</h3>
+<ul>
+<li>How long <code>/hello</code> takes in Month 2 vs Month 3.</li>
+<li>In the loop-mode log: when does the <code>/hello</code> connection
+even get <strong>accepted</strong>?</li>
+</ul>
+<h3 id="what-we-saw-4">What we saw</h3>
+<p><code>/slow</code> was sent first, and <code>/hello</code> 0.2 s
+later. <em>(Month 2: your run. Month 3: run by Claude, after your loop
+run went without the <code>/slow</code> request.)</em></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th></th>
+<th>Month 2 (<code>./build/pulse 8080</code>)</th>
+<th>Month 3 (<code>./build/pulse 8080 loop</code>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/hello</code> took</td>
+<td><strong>0.0015 s</strong> (instant)</td>
+<td><strong>4.79 s</strong></td>
+</tr>
+<tr>
+<td>Threads during <code>/slow</code></td>
+<td>2 (main + the <code>/slow</code> worker; a third for
+<code>/hello</code> briefly)</td>
+<td><strong>1</strong></td>
+</tr>
+<tr>
+<td>What Pulse’s thread was doing (<code>ps</code> STAT / WCHAN)</td>
+<td>—</td>
+<td><code>S</code> / <strong><code>hrtimer_nanosleep</code></strong>:
+the ONE thread asleep inside <code>/slow</code>’s
+<code>sleep()</code></td>
+</tr>
+<tr>
+<td>When <code>/hello</code> was accepted</td>
+<td>straight away, own thread (TID 565)</td>
+<td>only <strong>after <code>/slow</code> was fully sent and
+closed</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Month 3’s log, in order: <code>fd 4</code> = <code>/slow</code>
+(Complete → Writing → Closed), and <strong>only then</strong> the
+<code>/hello</code> client connected (and got <code>fd 4</code> again,
+because the number had just been freed).</p>
+<h3 id="what-it-means-4">What it means</h3>
+<ul>
+<li><strong>One sleeping handler froze the whole Month 3 server for 5
+seconds.</strong> <code>/slow</code> calls <code>sleep(5)</code> <em>on
+the only thread</em>. While it sleeps, the thread isn’t going round the
+loop, so no <code>accept()</code>, no reads, no writes.
+<code>/hello</code> sat in the kernel’s waiting queue at the door,
+untouched. Its 4.79 s is just the rest of <code>/slow</code>’s 5 s
+sleep.</li>
+<li><strong>Month 2 didn’t care,</strong> because <code>/slow</code>
+slept on its own worker thread, and <code>/hello</code> got a fresh
+thread and was answered in 1.5 ms. That’s the one thing
+thread-per-connection does better.</li>
+<li><strong>Non-blocking sockets didn’t help, because the waiting wasn’t
+in a socket.</strong> <code>O_NONBLOCK</code> stops waiting in
+<code>read()</code>, <code>write()</code> and <code>accept()</code>.
+<code>sleep()</code> is <em>our own code</em> waiting. <code>ps</code>
+showed it: <code>hrtimer_nanosleep</code>, the same as Week 1’s
+“patient” mode, not a socket wait.</li>
+<li><strong>Funny side effect: CPU dropped to ~0% during those 5
+s.</strong> The busy loop only spins when it’s going round. Asleep in
+<code>sleep()</code>, it couldn’t spin, or serve anybody.</li>
+<li><strong>The rule for event loops:</strong> every handler must be
+<strong>quick</strong>. Anything slow (a <code>sleep</code>, a heavy
+computation, a slow database call) freezes every client. Real servers
+send slow work to separate worker threads, which is <strong>Month
+5</strong>. For Week 3, <code>/slow</code> must not sleep inside the
+event loop (Month 3 spec, Week 3).</li>
+</ul>
+<details>
+<summary>
+▶ Raw output (optional)
+</summary>
+<pre><code>=== Month 2 (your run)
+Client connected: 127.0.0.1:55438
+[TID 11408] Parsed (82 bytes total): GET /slow HTTP/1.1
+Client connected: 127.0.0.1:55446
+[TID 11409] Parsed (83 bytes total): GET /hello HTTP/1.1
+$ curl -s localhost:8080/hello -w &quot;\n%{time_total} s\n&quot;
+Hello from Pulse!
+0.001498 s
+
+=== Month 3 (Claude&#39;s run)
+pulse 0.7 s in: threads=   1  stat/wchan: S+   hrtimer_nanosleep
+Hello from Pulse!
+/hello took 4.788808 s
+Slow response from Pulse (slept 5 s)  [/slow took 5.001151 s]
+
+Pulse listening on port 8080... (MONTH 3 event loop: ONE thread, non-blocking sockets, stats mode: mutex)
+[fd 4] Client connected: 127.0.0.1:41582 -&gt; state Reading (1 open connection(s), still 1 thread)
+[fd 4] read 82 bytes -&gt; input_buffer now 82 bytes
+[fd 4] parser: Complete (82 bytes): GET /slow HTTP/1.1
+[fd 4] -&gt; state Writing (200, 120 bytes to send)
+[fd 4] -&gt; state Closed (response fully sent)
+[fd 4] Client connected: 127.0.0.1:41592 -&gt; state Reading (1 open connection(s), still 1 thread)
+[fd 4] read 83 bytes -&gt; input_buffer now 83 bytes
+[fd 4] parser: Complete (83 bytes): GET /hello HTTP/1.1
+[fd 4] -&gt; state Writing (200, 101 bytes to send)
+[fd 4] -&gt; state Closed (response fully sent)</code></pre>
+</details>
+<hr />
+<h1 id="week-2-summary">Week 2 summary</h1>
+<p><strong>The goal:</strong> one thread serves all clients.
+<strong>Week 2’s job:</strong> when that thread walks away from a
+half-finished client, remember where the client was. That’s the
+<code>Connection</code> object.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Experiment</th>
+<th>Question</th>
+<th>Answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>A</strong> silent client</td>
+<td>Can one thread serve <code>curl</code> while a client sits
+silent?</td>
+<td><strong>Yes.</strong> 1 thread (Month 2 needed 2). Price: 100% CPU
+from the busy loop</td>
+</tr>
+<tr>
+<td><strong>B</strong> fragmented request</td>
+<td>Does <code>"GET /hel"</code> survive while the thread is away?</td>
+<td><strong>Yes.</strong> 8 bytes stayed in <code>input_buffer</code>,
+then 40 bytes made <code>GET /hello</code></td>
+</tr>
+<tr>
+<td><strong>C</strong> 9 clients at once</td>
+<td>Does each <code>Connection</code> keep its own progress?</td>
+<td><strong>Yes, 9 / 9.</strong> Complete ones answered while the others
+were still hanging</td>
+</tr>
+<tr>
+<td><strong>D</strong> partial writes</td>
+<td>Does <code>bytes_written</code> remember the unsent part?</td>
+<td><strong>Yes.</strong> The first write sent 2.6 of 16.8 MB, then
+<code>EAGAIN</code>; every byte arrived, and another client was served
+in 0.8 ms meanwhile</td>
+</tr>
+<tr>
+<td><strong>E</strong> <code>/slow</code></td>
+<td>Can one slow handler hurt everyone?</td>
+<td><strong>Yes.</strong> <code>/hello</code> waited 4.8 s (Month 2: 1.5
+ms). Handlers must be quick</td>
+</tr>
+</tbody>
+</table>
+<p><strong>What we now have:</strong></p>
+<ol type="1">
+<li><strong>One thread, many clients.</strong> Silent, half-finished and
+stuck clients don’t block anyone, because each one’s progress lives in
+its own <code>Connection</code> (<code>input_buffer</code>,
+<code>output_buffer</code>, <code>bytes_written</code>,
+<code>state</code>).</li>
+<li><strong>The parser, router and handlers didn’t change.</strong> Only
+the loop around them did.</li>
+</ol>
+<p><strong>What’s still wrong (the next steps):</strong></p>
+<ol type="1">
+<li><strong>100% CPU when idle.</strong> The loop asks every socket
+non-stop. <strong>Week 3: <code>poll()</code></strong>, the kernel tells
+us which sockets are ready, and the thread sleeps until then.</li>
+<li><strong>A slow handler freezes everyone</strong> (Experiment E). For
+Week 3, keep handlers quick. The real fix is worker threads, in
+<strong>Month 5</strong>.</li>
+</ol>
+</body>
+</html>
