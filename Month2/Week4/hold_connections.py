@@ -75,6 +75,16 @@ def total_context_switches():
     return 0
 
 
+def cpu_seconds(pid):
+    """MONTH 3 / WEEK 3: total CPU time Pulse has used so far (user + kernel),
+    from fields 14 and 15 of /proc/<pid>/stat, in seconds. Two readings a few
+    seconds apart give Pulse's CPU % over that window."""
+    with open(f"/proc/{pid}/stat") as f:
+        fields = f.read().rsplit(")", 1)[1].split()   # skip "pid (name)"; fields[0] is field 3
+    ticks = int(fields[11]) + int(fields[12])          # utime + stime
+    return ticks / os.sysconf("SC_CLK_TCK")
+
+
 def snapshot(pid):
     return {
         "threads": read_status(pid, "Threads"),
@@ -98,10 +108,11 @@ def run_one(pid, port, n, hold_seconds):
     during = snapshot(pid)
 
     # Context switches per second over a quiet window, with all N workers asleep.
-    c0, t0 = total_context_switches(), time.time()
+    c0, t0, p0 = total_context_switches(), time.time(), cpu_seconds(pid)
     time.sleep(hold_seconds)
-    c1, t1 = total_context_switches(), time.time()
+    c1, t1, p1 = total_context_switches(), time.time(), cpu_seconds(pid)
     cs_per_sec = (c1 - c0) / (t1 - t0)
+    pulse_cpu_pct = 100.0 * (p1 - p0) / (t1 - t0)   # MONTH 3 / WEEK 3
 
     for s in conns:
         s.close()                # Pulse's read() returns 0 -> worker ends, fd closed
@@ -124,6 +135,7 @@ def run_one(pid, port, n, hold_seconds):
     print(f"{'MemAvailable kB':16}{before['avail_kb']:>12}{during['avail_kb']:>12}{after['avail_kb']:>12}"
           f"{-used:>16}{used / n:>10.1f} kB used")
     print(f"system context switches/s while all {n} were idle: {cs_per_sec:.0f}")
+    print(f"Pulse CPU while all {n} were idle: {pulse_cpu_pct:.1f}%  (100% = one whole core)")
 
 
 def main():

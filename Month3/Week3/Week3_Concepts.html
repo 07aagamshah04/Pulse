@@ -1,0 +1,1110 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Pulse Month 3 Week 3</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+    /* CSS for syntax highlighting */
+    pre > code.sourceCode { white-space: pre; position: relative; }
+    pre > code.sourceCode > span { line-height: 1.25; }
+    pre > code.sourceCode > span:empty { height: 1.2em; }
+    .sourceCode { overflow: visible; }
+    code.sourceCode > span { color: inherit; text-decoration: inherit; }
+    div.sourceCode { margin: 1em 0; }
+    pre.sourceCode { margin: 0; }
+    @media screen {
+    div.sourceCode { overflow: auto; }
+    }
+    @media print {
+    pre > code.sourceCode { white-space: pre-wrap; }
+    pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
+    }
+    pre.numberSource code
+      { counter-reset: source-line 0; }
+    pre.numberSource code > span
+      { position: relative; left: -4em; counter-increment: source-line; }
+    pre.numberSource code > span > a:first-child::before
+      { content: counter(source-line);
+        position: relative; left: -1em; text-align: right; vertical-align: baseline;
+        border: none; display: inline-block;
+        -webkit-touch-callout: none; -webkit-user-select: none;
+        -khtml-user-select: none; -moz-user-select: none;
+        -ms-user-select: none; user-select: none;
+        padding: 0 4px; width: 4em;
+        color: #aaaaaa;
+      }
+    pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+    div.sourceCode
+      {   }
+    @media screen {
+    pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+    }
+    code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+    code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+    code span.at { color: #7d9029; } /* Attribute */
+    code span.bn { color: #40a070; } /* BaseN */
+    code span.bu { color: #008000; } /* BuiltIn */
+    code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+    code span.ch { color: #4070a0; } /* Char */
+    code span.cn { color: #880000; } /* Constant */
+    code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+    code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+    code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+    code span.dt { color: #902000; } /* DataType */
+    code span.dv { color: #40a070; } /* DecVal */
+    code span.er { color: #ff0000; font-weight: bold; } /* Error */
+    code span.ex { } /* Extension */
+    code span.fl { color: #40a070; } /* Float */
+    code span.fu { color: #06287e; } /* Function */
+    code span.im { color: #008000; font-weight: bold; } /* Import */
+    code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+    code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+    code span.op { color: #666666; } /* Operator */
+    code span.ot { color: #007020; } /* Other */
+    code span.pp { color: #bc7a00; } /* Preprocessor */
+    code span.sc { color: #4070a0; } /* SpecialChar */
+    code span.ss { color: #bb6688; } /* SpecialString */
+    code span.st { color: #4070a0; } /* String */
+    code span.va { color: #19177c; } /* Variable */
+    code span.vs { color: #4070a0; } /* VerbatimString */
+    code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+  </style>
+  <style>
+      @page { margin: 1in; }
+      body {
+        font-family: -apple-system, "Segoe UI", Calibri, Arial, sans-serif;
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 2em 1em;
+        line-height: 1.55;
+        color: #1a1a1a;
+        font-size: 15px;
+      }
+      h1 { font-size: 1.7em; border-bottom: 2px solid #333; padding-bottom: 0.2em; margin-top: 1.6em; }
+      h2 { font-size: 1.3em; border-bottom: 1px solid #ccc; padding-bottom: 0.15em; margin-top: 1.4em; }
+      h3 { font-size: 1.08em; margin-top: 1.2em; }
+      pre {
+        background: #f4f4f4;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        padding: 0.8em 1em;
+        overflow-x: auto;
+        font-size: 0.85em;
+      }
+      code {
+        background: #f0f0f0;
+        padding: 0.1em 0.3em;
+        border-radius: 3px;
+        font-size: 0.9em;
+      }
+      pre code { background: none; padding: 0; }
+      table { border-collapse: collapse; margin: 1em 0; }
+      th, td { border: 1px solid #ccc; padding: 0.4em 0.8em; }
+      blockquote { border-left: 3px solid #999; margin-left: 0; padding-left: 1em; color: #444; }
+      #TOC { background: #f9f9f9; border: 1px solid #ddd; padding: 1em 1.5em; border-radius: 4px; }
+      hr { border: none; border-top: 1px solid #ccc; margin: 2em 0; }
+      .analogy {
+        background: #eef6ff;
+        border-left: 4px solid #3b82f6;
+        padding: 0.7em 1.1em;
+        margin: 1em 0;
+        border-radius: 0 4px 4px 0;
+      }
+      .example {
+        background: #f6fff0;
+        border-left: 4px solid #4caf50;
+        padding: 0.7em 1.1em;
+        margin: 1em 0;
+        border-radius: 0 4px 4px 0;
+      }
+      .analogy p:first-child, .example p:first-child { margin-top: 0; }
+      .analogy p:last-child, .example p:last-child { margin-bottom: 0; }
+  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Pulse — Month 3, Week 3: Concepts</h1>
+<p class="subtitle">Stop asking every socket. Let the kernel tell us
+which ones are ready: poll() and the event loop</p>
+</header>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#the-whole-week-in-one-paragraph"
+id="toc-the-whole-week-in-one-paragraph">The whole week in one
+paragraph</a></li>
+<li><a href="#part-0-where-we-are" id="toc-part-0-where-we-are">Part 0 —
+Where we are</a></li>
+<li><a href="#part-1-where-week-2s-pulse-burns-the-cpu"
+id="toc-part-1-where-week-2s-pulse-burns-the-cpu">Part 1 — Where Week
+2’s Pulse burns the CPU</a>
+<ul>
+<li><a href="#what-we-really-want" id="toc-what-we-really-want">What we
+really want</a></li>
+</ul></li>
+<li><a href="#part-2-io-multiplexing-and-poll"
+id="toc-part-2-io-multiplexing-and-poll">Part 2 — I/O multiplexing and
+<code>poll()</code></a></li>
+<li><a href="#part-3-using-poll" id="toc-part-3-using-poll">Part 3 —
+Using <code>poll()</code></a>
+<ul>
+<li><a href="#the-list-an-array-of-struct-pollfd"
+id="toc-the-list-an-array-of-struct-pollfd">The list: an array of
+<code>struct pollfd</code></a></li>
+<li><a href="#the-call" id="toc-the-call">The call</a></li>
+<li><a href="#the-flags" id="toc-the-flags">The flags</a></li>
+<li><a href="#a-pulse-example" id="toc-a-pulse-example">A Pulse
+example</a></li>
+</ul></li>
+<li><a href="#part-4-what-do-we-ask-about-each-socket"
+id="toc-part-4-what-do-we-ask-about-each-socket">Part 4 — What do we ask
+about each socket?</a>
+<ul>
+<li><a href="#the-state-machine-decides"
+id="toc-the-state-machine-decides">The state machine decides</a></li>
+<li><a href="#the-pollout-trap" id="toc-the-pollout-trap">The
+<code>POLLOUT</code> trap</a></li>
+</ul></li>
+<li><a href="#part-5-ready-doesnt-mean-done"
+id="toc-part-5-ready-doesnt-mean-done">Part 5 — “Ready” doesn’t mean
+“done”</a></li>
+<li><a href="#part-6-the-new-run-pulses-event-loop"
+id="toc-part-6-the-new-run-pulses-event-loop">Part 6 — The new
+<code>run()</code>: Pulse’s event loop</a>
+<ul>
+<li><a href="#week-2-vs-week-3-side-by-side"
+id="toc-week-2-vs-week-3-side-by-side">Week 2 vs Week 3, side by
+side</a></li>
+<li><a href="#one-round-in-plain-words"
+id="toc-one-round-in-plain-words">One round, in plain words</a></li>
+<li><a href="#why-rebuild-the-list-every-round"
+id="toc-why-rebuild-the-list-every-round">Why rebuild the list every
+round?</a></li>
+<li><a href="#timeout--1-for-now" id="toc-timeout--1-for-now">Timeout:
+<code>-1</code> for now</a></li>
+</ul></li>
+<li><a href="#part-7-slow-and-the-event-loop"
+id="toc-part-7-slow-and-the-event-loop">Part 7 — <code>/slow</code> and
+the event loop</a></li>
+<li><a href="#part-8-month-2-vs-week-2-vs-week-3"
+id="toc-part-8-month-2-vs-week-2-vs-week-3">Part 8 — Month 2 vs Week 2
+vs Week 3</a></li>
+<li><a href="#part-9-the-experiments-this-week"
+id="toc-part-9-the-experiments-this-week">Part 9 — The experiments this
+week</a></li>
+<li><a href="#part-10-concept-check" id="toc-part-10-concept-check">Part
+10 — Concept check</a></li>
+</ul>
+</nav>
+<style>
+details { background:#fafafa; border:1px solid #ddd; border-radius:6px; padding:0.3em 1.2em 1em; margin:1.2em 0; }
+details[open] { padding-bottom:1.2em; }
+summary { cursor:pointer; font-weight:600; padding:0.8em 0; color:#444; }
+.big { background:#fff8e1; border:2px solid #f0c040; border-radius:8px; padding:1em 1.4em; margin:1.4em 0; font-size:1.05em; }
+</style>
+<h1 id="the-whole-week-in-one-paragraph">The whole week in one
+paragraph</h1>
+<p>Week 2’s Pulse already does the hard part: <strong>one thread serves
+every client</strong>, and each client’s progress lives in its own
+<code>Connection</code>. But it has one big flaw, which you saw in Week
+2 Experiment A: <strong>100% CPU while nobody is sending
+anything.</strong> The loop keeps visiting every socket and asking
+“anything yet?”, getting <code>EAGAIN</code> hundreds of thousands of
+times a second. This week we stop asking. Instead, we hand the kernel
+<strong>the list of all our sockets</strong> and say: “<strong>put me to
+sleep, and wake me up the moment any of these is ready.</strong>” That
+call is <strong><code>poll()</code></strong>. When it returns, it tells
+us <em>which</em> sockets are ready, and we visit only those. The
+<code>Connection</code>, <code>handle_read()</code> and
+<code>handle_write()</code> from Week 2 stay almost the same. Only the
+“who do we visit, and when” part of <code>run()</code> changes. The
+result is the classic <strong>event loop</strong>: the design inside
+nginx, Node.js and Redis.</p>
+<p><strong>How to read this doc:</strong> the main text explains each
+idea in plain words, through Pulse’s own code. Grey <strong>“▶ …
+(optional)”</strong> boxes hold extra detail.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Part</th>
+<th>The Pulse question it answers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>Where are we in Month 3, and what’s still broken?</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Where exactly does Week 2’s Pulse burn the CPU?</td>
+</tr>
+<tr>
+<td>2</td>
+<td>What is I/O multiplexing, and what does <code>poll()</code> do?</td>
+</tr>
+<tr>
+<td>3</td>
+<td>How do we use <code>poll()</code>: <code>struct pollfd</code>,
+<code>events</code>, <code>revents</code>, the flags</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Which sockets do we ask about, and for what? (and the
+<code>POLLOUT</code> trap)</td>
+</tr>
+<tr>
+<td>5</td>
+<td>“Ready” doesn’t mean “done”: why we still need non-blocking sockets
+and buffers</td>
+</tr>
+<tr>
+<td>6</td>
+<td>The new <code>run()</code>: Pulse’s event loop</td>
+</tr>
+<tr>
+<td>7</td>
+<td><code>/slow</code> and the event loop</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Month 2 vs Week 2 vs Week 3</td>
+</tr>
+<tr>
+<td>9</td>
+<td>The experiments this week</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Concept check</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h1 id="part-0-where-we-are">Part 0 — Where we are</h1>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>Step</th>
+<th>Question</th>
+<th>Answer</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Goal</strong></td>
+<td>Serve many clients with <strong>one thread</strong> instead of one
+thread each (Month 2 cost ~49 KB per client, mostly for sleeping
+threads)</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Week 1</strong></td>
+<td>Can the thread avoid getting stuck on one client?</td>
+<td><code>O_NONBLOCK</code>: <code>read()</code> says
+<code>EAGAIN</code> instead of waiting</td>
+<td>✔</td>
+</tr>
+<tr>
+<td><strong>Week 2</strong></td>
+<td>If the thread walks away mid-request, where is the client’s progress
+kept?</td>
+<td>The <code>Connection</code> object + state machine</td>
+<td>✔ (9 / 9 in Exp C)</td>
+</tr>
+<tr>
+<td><strong>Week 3</strong></td>
+<td>How does the thread know <strong>when</strong> to come back to a
+client, without asking non-stop?</td>
+<td><strong><code>poll()</code></strong>: the kernel tells us</td>
+<td>this week</td>
+</tr>
+</tbody>
+</table>
+<div class="analogy">
+<p><b>The restaurant, continued:</b> Week 2’s waiter has an order slip
+on every table (the <code>Connection</code>). But the waiter <b>runs
+round every table non-stop</b>, asking “do you need anything?”, even
+when nobody does. Exhausting. Week 3 puts a <b>bell on every table</b>.
+The waiter sits down and rests until a bell rings, then goes <b>only</b>
+to the tables that rang.</p>
+</div>
+<hr />
+<h1 id="part-1-where-week-2s-pulse-burns-the-cpu">Part 1 — Where Week
+2’s Pulse burns the CPU</h1>
+<p>From Week 2, Experiment A (one silent <code>nc</code> client
+connected, nothing else happening):</p>
+<pre><code>    PID USER      PR  NI    VIRT    RES    SHR S  %CPU
+   1096 aagam     20   0    7052   3840   3712 R 100.0</code></pre>
+<p>State <code>R</code> (running) and 100% CPU, for a server doing
+nothing useful. Here’s where that time goes, in <a
+href="../../src/event_loop_server.cpp">src/event_loop_server.cpp</a>:</p>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode cpp"><code class="sourceCode cpp"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="dt">void</span> EventLoopServer<span class="op">::</span>run<span class="op">()</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="op">{</span></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> <span class="op">(;;)</span></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>    <span class="op">{</span></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>        accept_new_clients<span class="op">();</span>                 <span class="co">// accept() -&gt; EAGAIN, nobody new</span></span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>        <span class="cf">for</span> <span class="op">(</span><span class="kw">auto</span> <span class="op">&amp;</span>entry <span class="op">:</span> <span class="va">connections_</span><span class="op">)</span></span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a>        <span class="op">{</span></span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a>            <span class="cf">if</span> <span class="op">(</span>conn<span class="op">.</span>state <span class="op">==</span> ConnState<span class="op">::</span>Reading<span class="op">)</span></span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a>                handle_read<span class="op">(</span>conn<span class="op">);</span>            <span class="co">// read() -&gt; EAGAIN, nothing new</span></span>
+<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a>            <span class="op">...</span></span>
+<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a>        <span class="op">}</span></span>
+<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a>        <span class="op">...</span></span>
+<span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a>    <span class="op">}</span>                                         <span class="co">// ...and again, immediately, forever</span></span>
+<span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div>
+<p>and inside <code>handle_read()</code>, the comment already says
+it:</p>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode cpp"><code class="sourceCode cpp"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> <span class="op">(!</span>got_bytes <span class="op">&amp;&amp;</span> <span class="op">!</span>conn<span class="op">.</span>peer_closed<span class="op">)</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="op">{</span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span><span class="op">;</span> <span class="co">// nothing new since the last visit (a silent client) — the busy loop&#39;s ~100% CPU, spent right here</span></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div>
+<p>Every round of the loop is two system calls (<code>accept</code> and
+<code>read</code>) that both answer “nothing”. With nothing to wait on,
+the loop starts the next round straight away, hundreds of thousands of
+times a second. That’s Week 1, Experiment B (busy polling) all over
+again, now inside Pulse.</p>
+<h3 id="what-we-really-want">What we really want</h3>
+<p>Remember Week 1, Experiment B’s three options:</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th></th>
+<th>CPU while idle</th>
+<th>Reacts to data</th>
+<th>Watches many sockets?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Blocking <code>read()</code> (Months 1–2)</td>
+<td><strong>0%</strong> (asleep in <code>wait_woken</code>)</td>
+<td><strong>instantly</strong></td>
+<td><strong>no</strong>, only one</td>
+</tr>
+<tr>
+<td>Busy polling (Week 2’s loop)</td>
+<td>100%</td>
+<td>instantly</td>
+<td>yes</td>
+</tr>
+<tr>
+<td><strong>What we want</strong></td>
+<td><strong>0%</strong></td>
+<td><strong>instantly</strong></td>
+<td><strong>yes</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Blocking <code>read()</code> got the first two right: the
+<strong>kernel</strong> put the thread to sleep and woke it the moment
+data arrived. Its only problem was that it could wait on
+<strong>one</strong> socket. We want exactly that behaviour, but for
+<strong>all</strong> of Pulse’s sockets at once.</p>
+<div class="big">
+<p><b>The idea of the week:</b> blocking <code>read()</code> = “sleep
+until <b>this one</b> socket has data”. <code>poll()</code> = “sleep
+until <b>any of these</b> sockets is ready, and tell me which ones”.</p>
+</div>
+<hr />
+<h1 id="part-2-io-multiplexing-and-poll">Part 2 — I/O multiplexing and
+<code>poll()</code></h1>
+<p><strong>I/O multiplexing</strong> is a big name for a simple idea:
+<strong>one thread watches many sockets</strong> (file descriptors) at
+the same time. “Multiplexing” just means “many things sharing one
+channel”: many sockets sharing one thread.</p>
+<p>The only party that knows when bytes arrive on a socket is the
+<strong>kernel</strong>. It receives the network packets and fills each
+socket’s receive buffer. So the only efficient way to watch many sockets
+is to ask the kernel to do the watching:</p>
+<pre><code>Pulse:   &quot;Here&#39;s my list: fd 3 (the door), fd 4, fd 5, fd 6.
+          Wake me when any of them has something for me.&quot;
+            │
+            ▼
+Kernel:  puts Pulse&#39;s thread to SLEEP (0% CPU, state S)
+            │
+            │   ... time passes; nothing happens; Pulse uses no CPU ...
+            │
+            │   bytes arrive for fd 5
+            ▼
+Kernel:  wakes the thread: &quot;fd 5 is ready to read.&quot;
+            │
+            ▼
+Pulse:   handle_read(fd 5&#39;s Connection), then hands over the list again</code></pre>
+<p>That’s <code>poll()</code>. One call, many sockets, and the thread
+<strong>sleeps</strong> inside it until something happens. While it
+sleeps, <code>ps</code> will show state <code>S</code>, just like the
+blocking server in Week 1, but now it’s waiting on <strong>all</strong>
+the clients at once.</p>
+<div class="analogy">
+<p><b>Analogy:</b> Week 1’s blocking <code>read()</code> was standing at
+<b>one</b> mailbox. Busy polling was running between all the mailboxes
+non-stop. <code>poll()</code> is asking the post office: “here are all
+my mailbox numbers. Ring my doorbell when a letter lands in <b>any</b>
+of them, and tell me which ones.” Then you sleep until the bell
+rings.</p>
+</div>
+<hr />
+<h1 id="part-3-using-poll">Part 3 — Using <code>poll()</code></h1>
+<h3 id="the-list-an-array-of-struct-pollfd">The list: an array of
+<code>struct pollfd</code></h3>
+<p>For each socket you want watched, you fill in one small struct:</p>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode cpp"><code class="sourceCode cpp"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="kw">struct</span> pollfd <span class="op">{</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>    <span class="dt">int</span>   fd<span class="op">;</span>       <span class="co">// WHICH socket                      (you fill this in)</span></span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>    <span class="dt">short</span> events<span class="op">;</span>   <span class="co">// WHAT you want to know about it     (you fill this in)</span></span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>    <span class="dt">short</span> revents<span class="op">;</span>  <span class="co">// WHAT actually happened             (the KERNEL fills this in)</span></span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a><span class="op">};</span></span></code></pre></div>
+<p>Think of it as a form with a question part and an answer part:</p>
+<ul>
+<li><strong><code>events</code></strong> is <strong>your
+question</strong>: “tell me when this socket is readable”
+(<code>POLLIN</code>) or “…writable” (<code>POLLOUT</code>).</li>
+<li><strong><code>revents</code></strong> (“returned events”) is
+<strong>the kernel’s answer</strong>, written into the same struct when
+<code>poll()</code> returns.</li>
+</ul>
+<h3 id="the-call">The call</h3>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode cpp"><code class="sourceCode cpp"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> n <span class="op">=</span> poll<span class="op">(</span>fds<span class="op">,</span> count<span class="op">,</span> timeout_ms<span class="op">);</span></span></code></pre></div>
+<ul>
+<li><code>fds</code>, <code>count</code>: your array and how many
+entries are in it.</li>
+<li><code>timeout_ms</code>: the longest to sleep.
+<strong><code>-1</code> = sleep for as long as it takes.</strong>
+<code>0</code> = don’t sleep at all (just check). <code>1000</code> = at
+most 1 second.</li>
+<li>Returns:
+<ul>
+<li><strong><code>n &gt; 0</code></strong>: <code>n</code> sockets have
+something in <code>revents</code>. Go and look.</li>
+<li><strong><code>0</code></strong>: the timeout ran out and nothing
+happened.</li>
+<li><strong><code>-1</code></strong>: check <code>errno</code>.
+<strong><code>EINTR</code></strong> = a signal woke it early, so just
+call <code>poll()</code> again. This is the “<code>EINTR</code> comes
+back in Week 3” promised in Week 1: <code>poll()</code> is a call that
+<strong>waits</strong>, so a signal can interrupt it.</li>
+</ul></li>
+</ul>
+<h3 id="the-flags">The flags</h3>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>Flag</th>
+<th>In <code>events</code> (you ask)</th>
+<th>In <code>revents</code> (kernel says)</th>
+<th>What Pulse does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong><code>POLLIN</code></strong></td>
+<td>“tell me when it’s readable”</td>
+<td>“a <code>read()</code> won’t block now”</td>
+<td>listening socket: someone’s at the door, so <code>accept()</code>.
+Client: <code>handle_read()</code></td>
+</tr>
+<tr>
+<td><strong><code>POLLOUT</code></strong></td>
+<td>“tell me when it’s writable”</td>
+<td>“a <code>write()</code> won’t block now: there’s room in the send
+buffer”</td>
+<td><code>handle_write()</code></td>
+</tr>
+<tr>
+<td><strong><code>POLLERR</code></strong></td>
+<td>(always reported, no need to ask)</td>
+<td>“an error happened on this socket”</td>
+<td>close the connection</td>
+</tr>
+<tr>
+<td><strong><code>POLLHUP</code></strong></td>
+<td>(always reported)</td>
+<td>“hang-up: the connection is closed”</td>
+<td>read what’s left, then close</td>
+</tr>
+<tr>
+<td><strong><code>POLLNVAL</code></strong></td>
+<td>(always reported)</td>
+<td>“that fd isn’t even open”: <strong>a bug in our code</strong></td>
+<td>log it loudly; remove it</td>
+</tr>
+</tbody>
+</table>
+<h3 id="a-pulse-example">A Pulse example</h3>
+<p>Say Pulse has the door and three clients:</p>
+<pre><code>fd 3  listening socket                 -&gt; events = POLLIN
+fd 4  silent nc client     (Reading)   -&gt; events = POLLIN
+fd 5  sent &quot;GET /hel&quot;      (Reading)   -&gt; events = POLLIN
+fd 6  sending /big, stuck  (Writing)   -&gt; events = POLLOUT</code></pre>
+<p>Pulse calls <code>poll(fds, 4, -1)</code> and
+<strong>sleeps</strong>. Then the rest of <code>fd 5</code>’s request
+(<code>"lo HTTP/1.1..."</code>) arrives. The kernel wakes Pulse, and
+<code>poll()</code> returns <code>1</code>:</p>
+<pre><code>fd 3  revents = 0          nobody new at the door      -&gt; skip
+fd 4  revents = 0          nc still silent             -&gt; skip   (no read(), no EAGAIN!)
+fd 5  revents = POLLIN     bytes arrived               -&gt; handle_read(fd 5)
+fd 6  revents = 0          send buffer still full      -&gt; skip</code></pre>
+<p><strong>Only <code>fd 5</code> is visited.</strong> <code>fd 4</code>
+(the silent client) costs <strong>nothing</strong>: no
+<code>read()</code>, no <code>EAGAIN</code>, no CPU. That’s the whole
+win.</p>
+<hr />
+<h1 id="part-4-what-do-we-ask-about-each-socket">Part 4 — What do we ask
+about each socket?</h1>
+<h3 id="the-state-machine-decides">The state machine decides</h3>
+<p>Week 2’s <code>state</code> member answers this directly:</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>What it is</th>
+<th>What we ask (<code>events</code>)</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>listening socket</td>
+<td><code>POLLIN</code></td>
+<td>“a new client is waiting at the door”</td>
+</tr>
+<tr>
+<td><code>Connection</code> in <strong>Reading</strong></td>
+<td><code>POLLIN</code></td>
+<td>we’re waiting for request bytes</td>
+</tr>
+<tr>
+<td><code>Connection</code> in <strong>Writing</strong></td>
+<td><code>POLLOUT</code></td>
+<td>we’re waiting for room in the send buffer</td>
+</tr>
+<tr>
+<td><code>Connection</code> in <strong>Closed</strong></td>
+<td>(not in the list)</td>
+<td>it’s about to be removed</td>
+</tr>
+</tbody>
+</table>
+<p>So each time round the loop, we <strong>build the list from the
+connections</strong>: one <code>pollfd</code> per
+<code>Connection</code>, with <code>events</code> chosen by its
+state.</p>
+<h3 id="the-pollout-trap">The <code>POLLOUT</code> trap</h3>
+<p>This one’s important enough that the Month 3 spec calls it out as a
+design rule.</p>
+<p><strong>A connected TCP socket is almost always writable.</strong>
+Its send buffer is usually nearly empty, so <code>write()</code> would
+not block. Remember Experiment D: the very first <code>write()</code> of
+<code>/big</code> took 2.6 MB at once. Only a big response to a slow
+client ever fills it.</p>
+<p>So if we asked for <code>POLLOUT</code> on <strong>every</strong>
+connection, all the time:</p>
+<pre><code>poll()  -&gt; returns immediately: &quot;fd 4 is writable! fd 5 is writable! ...&quot;
+we have nothing to write -&gt; nothing to do
+poll()  -&gt; returns immediately again: &quot;writable!&quot; ...</code></pre>
+<p><code>poll()</code> would never sleep, and we’d be back to
+<strong>100% CPU busy looping</strong>, just with <code>poll()</code>
+instead of <code>read()</code>.</p>
+<div class="big">
+<p><b>The rule:</b> ask for <code>POLLOUT</code> <b>only while there is
+something waiting to be written</b> (state <code>Writing</code>). Once
+<code>output_buffer</code> is fully sent, stop asking. In Pulse that
+falls out of the state machine for free: <code>Writing</code> →
+<code>POLLOUT</code>, everything else → no <code>POLLOUT</code>.</p>
+</div>
+<div class="analogy">
+<p><b>Analogy:</b> asking for <code>POLLOUT</code> all the time is
+telling the post office “ring my bell whenever my outgoing mail slot has
+room”. The slot almost always has room, so the bell rings non-stop, and
+you never get to sleep. Only ask when you actually have letters waiting
+to go out.</p>
+</div>
+<hr />
+<h1 id="part-5-ready-doesnt-mean-done">Part 5 — “Ready” doesn’t mean
+“done”</h1>
+<p>This is the subtle part of the week. <strong><code>poll()</code>
+reports readiness, not completion.</strong></p>
+<ul>
+<li><strong><code>POLLIN</code></strong> means “a <code>read()</code>
+won’t block right now”. It does <strong>not</strong> mean a whole HTTP
+request has arrived. It might be 8 bytes, <code>"GET /hel"</code>,
+exactly like Week 2 Experiment B.</li>
+<li><strong><code>POLLOUT</code></strong> means “a <code>write()</code>
+won’t block right now: there’s <em>some</em> room”. It does
+<strong>not</strong> mean the whole 16 MB of <code>/big</code> will fit.
+Experiment D’s writes took 47 KB here, 2.6 MB there.</li>
+</ul>
+<p>So everything from Weeks 1 and 2 is still needed:</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>We still need…</th>
+<th>Because…</th>
+<th>From</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>non-blocking sockets</strong></td>
+<td><code>handle_read()</code> reads <em>until <code>EAGAIN</code></em>:
+after the ready bytes are gone, the next <code>read()</code> must say
+“nothing more”, not <strong>block the whole server</strong>. Same for
+<code>write()</code> and the <code>accept()</code> loop</td>
+<td>Week 1</td>
+</tr>
+<tr>
+<td><strong><code>input_buffer</code> + the parser’s
+<code>Incomplete</code></strong></td>
+<td><code>POLLIN</code> can mean half a request</td>
+<td>Week 2</td>
+</tr>
+<tr>
+<td><strong><code>output_buffer</code> +
+<code>bytes_written</code></strong></td>
+<td><code>POLLOUT</code> can mean room for only part of the
+response</td>
+<td>Week 2</td>
+</tr>
+<tr>
+<td><strong>the <code>EAGAIN</code> / <code>EINTR</code> / real-error
+rules</strong></td>
+<td>readiness can turn out to be wrong (e.g. a client that connected
+then reset before <code>accept()</code>)</td>
+<td>Week 1, Exp C</td>
+</tr>
+</tbody>
+</table>
+<div class="big">
+<p><b>How the three weeks fit together:</b><br> <code>poll()</code>
+tells us <b>when</b> to visit a connection (Week 3).<br> Non-blocking
+sockets make sure a visit can <b>never get stuck</b> (Week 1).<br> The
+<code>Connection</code> remembers <b>where we were</b> between visits
+(Week 2).<br> Take away any one of them and the single-thread server
+breaks.</p>
+</div>
+<p>That’s why the spec says <code>poll()</code> and non-blocking sockets
+are <strong>complementary</strong>. Neither one is enough alone.</p>
+<hr />
+<h1 id="part-6-the-new-run-pulses-event-loop">Part 6 — The new
+<code>run()</code>: Pulse’s event loop</h1>
+<h3 id="week-2-vs-week-3-side-by-side">Week 2 vs Week 3, side by
+side</h3>
+<pre><code>WEEK 2 (busy loop)                        WEEK 3 (event loop)
+──────────────────                        ───────────────────
+loop forever:                             loop forever:
+                                              build the pollfd list:
+                                                  door (fd 3)       -&gt; POLLIN
+                                                  each Connection   -&gt; POLLIN or POLLOUT (by state)
+                                              poll(list, -1)        &lt;- SLEEP here until something is ready
+    accept until EAGAIN                       if the door has POLLIN:   accept until EAGAIN
+    for EVERY connection:                     for each connection with revents != 0:
+        Reading -&gt; handle_read                    POLLIN  (or HUP/ERR) -&gt; handle_read
+        Writing -&gt; handle_write                   POLLOUT (or HUP/ERR) -&gt; handle_write
+    remove Closed ones                        remove Closed ones</code></pre>
+<p>What changes is <strong>only the top part: who gets visited, and
+when.</strong></p>
+<ul>
+<li><strong><code>handle_read()</code>, <code>handle_write()</code>,
+<code>start_response()</code>, <code>close_connection()</code>, the
+<code>Connection</code> struct, the parser, the router:</strong> all
+stay as they are.</li>
+<li><code>poll()</code> sits at the top of each round. That’s the only
+place the thread ever sleeps.</li>
+</ul>
+<p>That’s why Week 2 came before Week 3: the <code>Connection</code>
+code didn’t care <em>how</em> it gets called, so swapping the busy loop
+for <code>poll()</code> is a small change.</p>
+<h3 id="one-round-in-plain-words">One round, in plain words</h3>
+<ol type="1">
+<li><strong>Build the list.</strong> One <code>pollfd</code> for the
+door, one per <code>Connection</code> (events by state).</li>
+<li><strong>Sleep in <code>poll()</code></strong>, until at least one
+socket is ready. <code>EINTR</code> → just go round again.</li>
+<li><strong>Look at each <code>revents</code>:</strong>
+<ul>
+<li>the door → <code>accept()</code> until <code>EAGAIN</code> (several
+clients may be waiting);</li>
+<li>a client with <code>POLLIN</code> → <code>handle_read()</code>;</li>
+<li>a client with <code>POLLOUT</code> →
+<code>handle_write()</code>;</li>
+<li><code>POLLHUP</code> / <code>POLLERR</code> → let
+<code>handle_read()</code>/<code>handle_write()</code> find out what
+happened (they already handle <code>0</code> and real errors), or
+close.</li>
+</ul></li>
+<li><strong>Remove <code>Closed</code> connections</strong> (same
+separate pass as Week 2).</li>
+<li>Go to 1.</li>
+</ol>
+<h3 id="why-rebuild-the-list-every-round">Why rebuild the list every
+round?</h3>
+<p>Connections come and go, and they change state (<code>Reading</code>
+→ <code>Writing</code>), which changes what we ask for. Rebuilding a
+small <code>std::vector&lt;pollfd&gt;</code> each round is the simplest
+correct way. The cost of that (and the kernel scanning the whole list
+every call) is exactly the weakness of <code>poll()</code> that
+<strong>Month 4’s <code>epoll</code></strong> fixes.</p>
+<h3 id="timeout--1-for-now">Timeout: <code>-1</code> for now</h3>
+<p>With <code>-1</code>, <code>poll()</code> sleeps until a socket is
+ready, however long that takes. That’s what we want: an idle Pulse
+should use <strong>0% CPU</strong>. A finite timeout (e.g. 1000 ms) is
+only needed when the loop has <em>time-based</em> work to do, like
+closing clients that have been silent for 60 seconds. That’s an “idle
+timeout”, optional and not part of this week.</p>
+<hr />
+<h1 id="part-7-slow-and-the-event-loop">Part 7 — <code>/slow</code> and
+the event loop</h1>
+<p>Week 2, Experiment E showed it: <code>/slow</code> calls
+<code>sleep(5)</code> <strong>on the only thread</strong>, and
+<code>/hello</code> had to wait <strong>4.8 seconds</strong>.
+<code>poll()</code> doesn’t change that at all, because the thread isn’t
+stuck in <code>poll()</code> or <code>read()</code>, it’s stuck in
+<strong>our own handler</strong>.</p>
+<p>The spec’s instruction for Month 3 is: <strong>don’t let
+<code>/slow</code> sleep inside the event loop.</strong> We’ll handle it
+when we build: in loop mode, <code>/slow</code> either won’t be
+registered, or will be changed so it can’t freeze the loop. Experiment D
+(mixed workload) then checks that no single connection can block
+everyone.</p>
+<p>This is a lasting rule for event-loop servers, not just a Pulse
+quirk:</p>
+<div class="big">
+<p><b>Never block the event loop.</b> Every handler must be quick: no
+<code>sleep()</code>, no heavy calculation, no slow file or database
+call. Non-blocking <i>sockets</i> don’t make <i>your code</i>
+non-blocking. (Real servers move slow work to worker threads. That’s
+<b>Month 5</b>.)</p>
+</div>
+<hr />
+<h1 id="part-8-month-2-vs-week-2-vs-week-3">Part 8 — Month 2 vs Week 2
+vs Week 3</h1>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th></th>
+<th>Month 2</th>
+<th>Month 3, Week 2</th>
+<th>Month 3, Week 3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Threads</td>
+<td>1 per client</td>
+<td><strong>1</strong></td>
+<td><strong>1</strong></td>
+</tr>
+<tr>
+<td>A client’s progress lives in</td>
+<td>its thread’s stack</td>
+<td>a <code>Connection</code></td>
+<td>a <code>Connection</code></td>
+</tr>
+<tr>
+<td>Who decides when to visit a client</td>
+<td>the kernel wakes that client’s thread</td>
+<td><strong>nobody: visit everyone, non-stop</strong></td>
+<td><strong>the kernel, via <code>poll()</code></strong></td>
+</tr>
+<tr>
+<td>Where the thread waits</td>
+<td>each thread in its own <code>read()</code></td>
+<td><strong>never</strong></td>
+<td><strong>in <code>poll()</code>, on all sockets at once</strong></td>
+</tr>
+<tr>
+<td>CPU with idle clients</td>
+<td>~0%</td>
+<td><strong>~100%</strong></td>
+<td><strong>~0%</strong> (expected)</td>
+</tr>
+<tr>
+<td>Silent client costs</td>
+<td>a whole thread (~49 KB)</td>
+<td>a <code>Connection</code> + constant <code>EAGAIN</code>s</td>
+<td>a <code>Connection</code> + one <code>pollfd</code> entry</td>
+</tr>
+<tr>
+<td>Slow handler (<code>/slow</code>)</td>
+<td>only its own client waits</td>
+<td>everyone waits</td>
+<td>everyone waits</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h1 id="part-9-the-experiments-this-week">Part 9 — The experiments this
+week</h1>
+<p>Full commands, predictions and results will go in
+<strong>notes.html</strong>, as before.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Experiment</th>
+<th>What we’ll do</th>
+<th>The Pulse question</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>A — Slow client, Month 1 vs 2 vs 3</strong></td>
+<td>a silent <code>nc</code>, then <code>curl /hello</code>, on all
+three versions</td>
+<td>Does the active request finish without waiting for the silent one?
+And at what CPU and thread cost?</td>
+</tr>
+<tr>
+<td><strong>B — Many idle connections</strong></td>
+<td><code>hold_connections.py</code> with 100, 500, 1,000+ idle clients,
+Month 2 vs Month 3</td>
+<td>Threads, fds, memory (RSS) and CPU: what does each idle client cost
+now?</td>
+</tr>
+<tr>
+<td><strong>C — Slow requests</strong></td>
+<td>several clients each sending their request very slowly, piece by
+piece</td>
+<td>Do the others keep making progress?</td>
+</tr>
+<tr>
+<td><strong>D — Mixed workload</strong></td>
+<td>idle + normal + fragmented + (the changed) <code>/slow</code>, all
+at once</td>
+<td>Can any single connection block the event loop?</td>
+</tr>
+</tbody>
+</table>
+<p>The headline number to watch: <strong>Week 2’s 100% CPU when idle
+should drop to about 0%.</strong></p>
+<hr />
+<h1 id="part-10-concept-check">Part 10 — Concept check</h1>
+<p>Try answering these in your own words (they’re this week’s success
+criteria):</p>
+<ol type="1">
+<li>Why does non-blocking I/O on its own lead to busy polling? Where
+exactly did Week 2’s Pulse burn its CPU?</li>
+<li>What does “I/O multiplexing” mean?</li>
+<li>What does <code>poll()</code> do? What do <code>fd</code>,
+<code>events</code> and <code>revents</code> mean?</li>
+<li>What do <code>POLLIN</code> and <code>POLLOUT</code> mean? What does
+each one make Pulse do?</li>
+<li>Why should <code>POLLOUT</code> be asked for <strong>only</strong>
+when there’s something to write? What happens if you ask all the
+time?</li>
+<li><code>poll()</code> said a socket is readable. Does that mean a
+whole request has arrived? Why do we still need non-blocking sockets and
+the <code>Connection</code>’s buffers?</li>
+<li>Why can a blocking handler (like <code>/slow</code>) still freeze
+the whole event loop, even with <code>poll()</code>?</li>
+</ol>
+</body>
+</html>

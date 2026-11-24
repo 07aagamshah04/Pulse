@@ -7,11 +7,13 @@
 #include <cstring>      // strerror
 #include <fcntl.h>      // fcntl, F_GETFL, F_SETFL, O_NONBLOCK — Week 1
 #include <netinet/in.h> // sockaddr_in
+#include <poll.h>       // MONTH 3 / WEEK 3: poll(), struct pollfd, POLLIN / POLLOUT / POLLERR / POLLHUP / POLLNVAL
 #include <sstream>
 #include <stdexcept>
 #include <sys/socket.h> // socket, bind, listen, accept, setsockopt
 #include <unistd.h>     // read, write
 #include <utility>
+#include <vector>
 
 namespace
 {
@@ -44,8 +46,8 @@ namespace
     }
 }
 
-EventLoopServer::EventLoopServer(uint16_t port, Router router, ServerStats &stats, int backlog)
-    : port_(port), router_(std::move(router)), stats_(stats)
+EventLoopServer::EventLoopServer(uint16_t port, Router router, ServerStats &stats, LoopMode mode, int backlog)
+    : port_(port), router_(std::move(router)), stats_(stats), mode_(mode)
 {
     /* Month 1 / Week 1 — the same four steps as TcpServer's constructor (see
        tcp_server.cpp for each one explained line by line). Duplicated here
@@ -84,13 +86,154 @@ EventLoopServer::EventLoopServer(uint16_t port, Router router, ServerStats &stat
     set_nonblocking(listen_socket_.fd());
 
     std::ostringstream line;
-    line << "Pulse listening on port " << port_
-         << "... (MONTH 3 event loop: ONE thread, non-blocking sockets, stats mode: " << ServerStats::mode_name() << ")";
+    line << "Pulse listening on port " << port_ << "... (MONTH 3 "
+         << (mode_ == LoopMode::Poll ? "WEEK 3 poll() event loop" : "WEEK 2 busy loop")
+         << ": ONE thread, non-blocking sockets, stats mode: " << ServerStats::mode_name() << ")";
     log_line(line.str());
 }
 
+void EventLoopServer::run()
+{
+    if (mode_ == LoopMode::Poll)
+    {
+        run_poll_loop();
+    }
+    else
+    {
+        run_busy_loop();
+    }
+}
+
 /* =============================================================================
- * MONTH 3 / WEEK 2 — the loop (Week 2 doc, Part 6)
+ * MONTH 3 / WEEK 3 — the event loop (Week 3 doc, Parts 3–6)
+ *
+ *   loop forever:
+ *       build the list: the door -> POLLIN, each Connection -> POLLIN or POLLOUT (by state)
+ *       poll(list)            <- the ONLY place this thread ever waits
+ *       the door is ready     -> accept until EAGAIN
+ *       a client is ready     -> handle_read / handle_write (Week 2, unchanged)
+ *       remove every connection that is now Closed
+ *
+ * Compared with run_busy_loop() below, only the "who to visit, and when" part
+ * changed. A silent client now costs nothing: it sits in the list, poll()
+ * never reports it, and nobody calls read() on it.
+ * ============================================================================= */
+void EventLoopServer::run_poll_loop()
+{
+    std::vector<pollfd> fds;
+
+    for (;;)
+    {
+        /* ---------------------------------------------------------------
+         * 1. Build the list (Week 3 doc, Part 4). Rebuilt every round,
+         *    because connections come and go and change state, and the
+         *    state decides what we ask about each one.
+         *    C++ note: clear() keeps the vector's memory, so after the
+         *    first few rounds this allocates nothing.
+         * --------------------------------------------------------------- */
+        fds.clear();
+        fds.push_back(pollfd{listen_socket_.fd(), POLLIN, 0}); // fds[0]: the door — "tell me when someone is waiting"
+
+        for (const auto &entry : connections_)
+        {
+            const Connection &conn = entry.second;
+            /* THE POLLOUT RULE (Week 3 doc, Part 4): ask for POLLOUT only
+               while there's something to write. A connected socket is almost
+               always writable, so asking all the time would make poll()
+               return immediately, forever — busy looping again. The state
+               machine gives us the rule for free: Writing -> POLLOUT,
+               Reading -> POLLIN. (Closed ones were removed last round.) */
+            short events = (conn.state == ConnState::Writing) ? POLLOUT : POLLIN;
+            fds.push_back(pollfd{conn.socket.fd(), events, 0});
+        }
+
+        /* ---------------------------------------------------------------
+         * 2. Sleep until at least one of them is ready.
+         *    timeout -1 = "as long as it takes": an idle Pulse uses ~0% CPU
+         *    here, state S — the kernel wakes it when packets arrive.
+         *    C++ note: nfds_t is poll()'s own unsigned type for the count.
+         * --------------------------------------------------------------- */
+        int ready = ::poll(fds.data(), static_cast<nfds_t>(fds.size()), -1);
+        if (ready == -1)
+        {
+            if (errno == EINTR)
+            {
+                continue; // Week 1, Experiment C: a signal woke us early — nothing is wrong, poll again
+            }
+            std::ostringstream err;
+            err << "poll: " << std::strerror(errno);
+            log_error(err.str());
+            continue;
+        }
+
+        /* ---------------------------------------------------------------
+         * 3. Visit ONLY what poll() reported (revents != 0).
+         *    Readiness, not completion (Week 3 doc, Part 5): POLLIN may be
+         *    8 bytes of "GET /hel", POLLOUT may be room for 47 KB of a
+         *    16 MB response. handle_read/handle_write already cope with
+         *    that — read/write until EAGAIN, keep the rest in the Connection.
+         * --------------------------------------------------------------- */
+        if (fds[0].revents & POLLIN)
+        {
+            accept_new_clients(); // several may be waiting: it loops until EAGAIN
+        }
+
+        for (std::size_t i = 1; i < fds.size(); ++i)
+        {
+            short revents = fds[i].revents;
+            if (revents == 0)
+            {
+                continue; // not ready: no read(), no EAGAIN, no CPU — the whole point of poll()
+            }
+
+            /* Look the Connection up by fd. Always found: nothing erases from
+               connections_ until step 4, and accept_new_clients() above only
+               ADDS entries (with fds that weren't in this round's list). */
+            auto it = connections_.find(fds[i].fd);
+            if (it == connections_.end())
+            {
+                continue;
+            }
+            Connection &conn = it->second;
+
+            if (revents & POLLNVAL)
+            {
+                // "That fd isn't open" — can only be a bug in our bookkeeping. Say so loudly.
+                log_error(fd_tag(conn) + "poll: POLLNVAL (fd not open) — bug in connection bookkeeping");
+                close_connection(conn, "POLLNVAL");
+                continue;
+            }
+
+            /* POLLHUP / POLLERR are always reported, asked for or not. We
+               don't handle them separately: the next read()/write() returns
+               0 or the real error, and handle_read/handle_write already know
+               what to do with those (Week 1, Experiment C rules). */
+            bool was_reading = (conn.state == ConnState::Reading);
+            if (was_reading && (revents & (POLLIN | POLLHUP | POLLERR)))
+            {
+                handle_read(conn);
+            }
+            /* Two ways to get here in Writing:
+                 - it was already Writing and poll() said POLLOUT: the send
+                   buffer has room again (Week 2, Experiment D's stall);
+                 - it was Reading a moment ago and handle_read() just built
+                   the response. Try sending straight away: a small response
+                   fits, so it's all sent without another round of poll(). */
+            bool writable_now = (revents & (POLLOUT | POLLHUP | POLLERR)) != 0;
+            if (conn.state == ConnState::Writing && (was_reading || writable_now))
+            {
+                handle_write(conn);
+            }
+        }
+
+        // 4. Cleanup — same separate pass as Week 2.
+        remove_closed_connections();
+    }
+}
+
+/* =============================================================================
+ * MONTH 3 / WEEK 2 — the busy loop (Week 2 doc, Part 6), kept for comparison
+ * (`./pulse 8080 busy`).
  *
  *   loop forever:
  *       accept every new client that is waiting
@@ -100,9 +243,9 @@ EventLoopServer::EventLoopServer(uint16_t port, Router router, ServerStats &stat
  * Nothing in here ever waits: every syscall is on a non-blocking fd, so each
  * one returns immediately. That's also the catch — when nothing is
  * happening, this loop still spins at full speed: ~100% of one core (busy
- * polling, Week 1 Experiment B). Week 3's poll() fixes exactly that.
+ * polling, Week 1 Experiment B). run_poll_loop() above fixes exactly that.
  * ============================================================================= */
-void EventLoopServer::run()
+void EventLoopServer::run_busy_loop()
 {
     for (;;)
     {
@@ -125,23 +268,28 @@ void EventLoopServer::run()
             }
         }
 
-        /* MONTH 3 / WEEK 2 — cleanup (Week 2 doc, Part 7).
-           Removing while iterating is the classic container bug, so it's a
-           separate pass, using the erase-returns-next-iterator pattern:
-           `it = erase(it)` never touches the erased element again.
-           Erasing destroys the Connection -> its Socket -> ~Socket() calls
-           close(). No fd can leak, however the connection ended. */
-        for (auto it = connections_.begin(); it != connections_.end();)
+        remove_closed_connections();
+    }
+}
+
+/* MONTH 3 / WEEK 2 — cleanup (Week 2 doc, Part 7). Shared by both loops.
+   Removing while iterating is the classic container bug, so it's a separate
+   pass, using the erase-returns-next-iterator pattern: `it = erase(it)` never
+   touches the erased element again. Erasing destroys the Connection -> its
+   Socket -> ~Socket() calls close(). No fd can leak, however the connection
+   ended. */
+void EventLoopServer::remove_closed_connections()
+{
+    for (auto it = connections_.begin(); it != connections_.end();)
+    {
+        if (it->second.state == ConnState::Closed)
         {
-            if (it->second.state == ConnState::Closed)
-            {
-                stats_.on_connection_closed();
-                it = connections_.erase(it);
-            }
-            else
-            {
-                ++it;
-            }
+            stats_.on_connection_closed();
+            it = connections_.erase(it);
+        }
+        else
+        {
+            ++it;
         }
     }
 }
@@ -165,11 +313,23 @@ void EventLoopServer::accept_new_clients()
             {
                 continue;
             }
-            std::ostringstream err;
-            err << "accept: " << std::strerror(errno);
-            log_error(err.str());
+            /* MONTH 3 / WEEK 3 — e.g. EMFILE, "too many open files": the
+               process has hit its fd limit (`ulimit -n`). The client stays
+               queued at the door, so poll() keeps reporting the door as
+               ready, and we come straight back here, round after round,
+               until some connection closes and frees an fd. Logged once per
+               streak so the log isn't flooded. (Raise the limit for the big
+               tests: `ulimit -n 10000`.) */
+            if (!accept_failing_)
+            {
+                std::ostringstream err;
+                err << "accept: " << std::strerror(errno) << " (logged once until accept() works again)";
+                log_error(err.str());
+                accept_failing_ = true;
+            }
             return;
         }
+        accept_failing_ = false;
 
         Socket client(client_fd); // RAII from the first moment, as in Month 1/2
 

@@ -1,0 +1,1336 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Pulse Month 3 Week 3</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+    /* CSS for syntax highlighting */
+    pre > code.sourceCode { white-space: pre; position: relative; }
+    pre > code.sourceCode > span { line-height: 1.25; }
+    pre > code.sourceCode > span:empty { height: 1.2em; }
+    .sourceCode { overflow: visible; }
+    code.sourceCode > span { color: inherit; text-decoration: inherit; }
+    div.sourceCode { margin: 1em 0; }
+    pre.sourceCode { margin: 0; }
+    @media screen {
+    div.sourceCode { overflow: auto; }
+    }
+    @media print {
+    pre > code.sourceCode { white-space: pre-wrap; }
+    pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
+    }
+    pre.numberSource code
+      { counter-reset: source-line 0; }
+    pre.numberSource code > span
+      { position: relative; left: -4em; counter-increment: source-line; }
+    pre.numberSource code > span > a:first-child::before
+      { content: counter(source-line);
+        position: relative; left: -1em; text-align: right; vertical-align: baseline;
+        border: none; display: inline-block;
+        -webkit-touch-callout: none; -webkit-user-select: none;
+        -khtml-user-select: none; -moz-user-select: none;
+        -ms-user-select: none; user-select: none;
+        padding: 0 4px; width: 4em;
+        color: #aaaaaa;
+      }
+    pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+    div.sourceCode
+      {   }
+    @media screen {
+    pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+    }
+    code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+    code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+    code span.at { color: #7d9029; } /* Attribute */
+    code span.bn { color: #40a070; } /* BaseN */
+    code span.bu { color: #008000; } /* BuiltIn */
+    code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+    code span.ch { color: #4070a0; } /* Char */
+    code span.cn { color: #880000; } /* Constant */
+    code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+    code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+    code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+    code span.dt { color: #902000; } /* DataType */
+    code span.dv { color: #40a070; } /* DecVal */
+    code span.er { color: #ff0000; font-weight: bold; } /* Error */
+    code span.ex { } /* Extension */
+    code span.fl { color: #40a070; } /* Float */
+    code span.fu { color: #06287e; } /* Function */
+    code span.im { color: #008000; font-weight: bold; } /* Import */
+    code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+    code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+    code span.op { color: #666666; } /* Operator */
+    code span.ot { color: #007020; } /* Other */
+    code span.pp { color: #bc7a00; } /* Preprocessor */
+    code span.sc { color: #4070a0; } /* SpecialChar */
+    code span.ss { color: #bb6688; } /* SpecialString */
+    code span.st { color: #4070a0; } /* String */
+    code span.va { color: #19177c; } /* Variable */
+    code span.vs { color: #4070a0; } /* VerbatimString */
+    code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+  </style>
+  <style>
+      @page { margin: 1in; }
+      body {
+        font-family: -apple-system, "Segoe UI", Calibri, Arial, sans-serif;
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 2em 1em;
+        line-height: 1.55;
+        color: #1a1a1a;
+        font-size: 15px;
+      }
+      h1 { font-size: 1.7em; border-bottom: 2px solid #333; padding-bottom: 0.2em; margin-top: 1.6em; }
+      h2 { font-size: 1.3em; border-bottom: 1px solid #ccc; padding-bottom: 0.15em; margin-top: 1.4em; }
+      h3 { font-size: 1.08em; margin-top: 1.2em; }
+      pre {
+        background: #f4f4f4;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        padding: 0.8em 1em;
+        overflow-x: auto;
+        font-size: 0.85em;
+      }
+      code {
+        background: #f0f0f0;
+        padding: 0.1em 0.3em;
+        border-radius: 3px;
+        font-size: 0.9em;
+      }
+      pre code { background: none; padding: 0; }
+      table { border-collapse: collapse; margin: 1em 0; }
+      th, td { border: 1px solid #ccc; padding: 0.4em 0.8em; }
+      blockquote { border-left: 3px solid #999; margin-left: 0; padding-left: 1em; color: #444; }
+      #TOC { background: #f9f9f9; border: 1px solid #ddd; padding: 1em 1.5em; border-radius: 4px; }
+      hr { border: none; border-top: 1px solid #ccc; margin: 2em 0; }
+      .analogy {
+        background: #eef6ff;
+        border-left: 4px solid #3b82f6;
+        padding: 0.7em 1.1em;
+        margin: 1em 0;
+        border-radius: 0 4px 4px 0;
+      }
+      .example {
+        background: #f6fff0;
+        border-left: 4px solid #4caf50;
+        padding: 0.7em 1.1em;
+        margin: 1em 0;
+        border-radius: 0 4px 4px 0;
+      }
+      .analogy p:first-child, .example p:first-child { margin-top: 0; }
+      .analogy p:last-child, .example p:last-child { margin-bottom: 0; }
+  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Pulse — Month 3, Week 3: Experiments &amp;
+Results</h1>
+</header>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#what-we-built-this-week"
+id="toc-what-we-built-this-week">What we built this week</a></li>
+<li><a href="#how-to-run-the-tests" id="toc-how-to-run-the-tests">How to
+run the tests</a>
+<ul>
+<li><a href="#build-in-wsl-from-the-pulse-folder"
+id="toc-build-in-wsl-from-the-pulse-folder">Build (in WSL, from the
+Pulse folder)</a></li>
+<li><a href="#terminals" id="toc-terminals">Terminals</a></li>
+</ul></li>
+<li><a href="#experiment-a-silent-client-month-1-vs-month-2-vs-month-3"
+id="toc-experiment-a-silent-client-month-1-vs-month-2-vs-month-3">Experiment
+A — Silent client: Month 1 vs Month 2 vs Month 3</a>
+<ul>
+<li><a href="#why-we-run-this" id="toc-why-we-run-this">Why we run
+this</a></li>
+<li><a href="#how" id="toc-how">How</a></li>
+<li><a href="#what-to-look-at" id="toc-what-to-look-at">What to look
+at</a></li>
+<li><a href="#what-we-saw" id="toc-what-we-saw">What we saw</a></li>
+<li><a href="#what-it-means" id="toc-what-it-means">What it
+means</a></li>
+</ul></li>
+<li><a href="#experiment-b-many-idle-connections-month-2-vs-month-3"
+id="toc-experiment-b-many-idle-connections-month-2-vs-month-3">Experiment
+B — Many idle connections: Month 2 vs Month 3</a>
+<ul>
+<li><a href="#why-we-run-this-1" id="toc-why-we-run-this-1">Why we run
+this</a></li>
+<li><a href="#how-1" id="toc-how-1">How</a></li>
+<li><a href="#what-to-look-at-1" id="toc-what-to-look-at-1">What to look
+at</a></li>
+<li><a href="#what-we-saw-1" id="toc-what-we-saw-1">What we saw</a></li>
+<li><a href="#what-it-means-1" id="toc-what-it-means-1">What it
+means</a></li>
+</ul></li>
+<li><a href="#experiment-c-slow-requests"
+id="toc-experiment-c-slow-requests">Experiment C — Slow requests</a>
+<ul>
+<li><a href="#why-we-run-this-2" id="toc-why-we-run-this-2">Why we run
+this</a></li>
+<li><a href="#how-2" id="toc-how-2">How</a></li>
+<li><a href="#what-to-look-at-2" id="toc-what-to-look-at-2">What to look
+at</a></li>
+<li><a href="#what-we-saw-2" id="toc-what-we-saw-2">What we saw</a></li>
+<li><a href="#what-it-means-2" id="toc-what-it-means-2">What it
+means</a></li>
+</ul></li>
+<li><a href="#experiment-d-mixed-workload"
+id="toc-experiment-d-mixed-workload">Experiment D — Mixed workload</a>
+<ul>
+<li><a href="#why-we-run-this-3" id="toc-why-we-run-this-3">Why we run
+this</a></li>
+<li><a href="#how-3" id="toc-how-3">How</a></li>
+<li><a href="#what-to-look-at-3" id="toc-what-to-look-at-3">What to look
+at</a></li>
+<li><a href="#what-we-saw-3" id="toc-what-we-saw-3">What we saw</a></li>
+<li><a href="#what-it-means-3" id="toc-what-it-means-3">What it
+means</a></li>
+</ul></li>
+<li><a href="#week-3-summary" id="toc-week-3-summary">Week 3
+summary</a></li>
+</ul>
+</nav>
+<style>
+details { background:#fafafa; border:1px solid #ddd; border-radius:6px; padding:0.3em 1.2em 1em; margin:1.2em 0; }
+summary { cursor:pointer; font-weight:600; padding:0.6em 0; }
+.key { background:#fff8e1; border-left:4px solid #f0c040; padding:0.8em 1.2em; margin:1.2em 0; }
+</style>
+<h1 id="what-we-built-this-week">What we built this week</h1>
+<p><strong>The goal (Month 3):</strong> one thread serves all clients.
+<strong>Week 1:</strong> <code>read()</code> never gets stuck.
+<strong>Week 2:</strong> each client’s progress lives in a
+<code>Connection</code>. <strong>Week 3:</strong> stop asking every
+socket non-stop. <strong><code>poll()</code></strong> sleeps until the
+kernel says which sockets are ready, then we visit only those.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>File</th>
+<th>What changed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a
+href="../../src/event_loop_server.cpp">src/event_loop_server.cpp</a></td>
+<td>new <strong><code>run_poll_loop()</code></strong>: build the
+<code>pollfd</code> list (door → <code>POLLIN</code>, each
+<code>Connection</code> → <code>POLLIN</code> or <code>POLLOUT</code> by
+state), <code>poll()</code>, visit only the ready ones. Week 2’s loop
+kept as <code>run_busy_loop()</code>. <code>handle_read()</code> /
+<code>handle_write()</code> <strong>unchanged</strong></td>
+</tr>
+<tr>
+<td><a
+href="../../include/event_loop_server.hpp">include/event_loop_server.hpp</a></td>
+<td><code>LoopMode::Poll</code> / <code>LoopMode::Busy</code></td>
+</tr>
+<tr>
+<td><a href="../../src/main.cpp">src/main.cpp</a></td>
+<td>new <code>busy</code> option; in event-loop modes <code>/slow</code>
+<strong>no longer sleeps</strong> (it would freeze everyone, Week 2 Exp
+E)</td>
+</tr>
+<tr>
+<td><code>Month2/Week4/hold_connections.py</code></td>
+<td>one new line: <strong>Pulse’s CPU %</strong> while the connections
+are idle</td>
+</tr>
+<tr>
+<td><code>Month3/Week3/slow_senders.py</code></td>
+<td>test client for Experiment C</td>
+</tr>
+<tr>
+<td><code>Month3/Week3/mixed_workload.py</code></td>
+<td>test client for Experiment D</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Three servers, one binary:</strong></p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Command</th>
+<th>Which server</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>./build/pulse 8080</code></td>
+<td><strong>Month 2</strong>: one thread per connection</td>
+</tr>
+<tr>
+<td><code>./build/pulse 8080 busy</code></td>
+<td><strong>Month 3, Week 2</strong>: one thread, busy loop (~100% CPU
+when idle)</td>
+</tr>
+<tr>
+<td><code>./build/pulse 8080 loop</code></td>
+<td><strong>Month 3, Week 3</strong>: one thread, <code>poll()</code>
+event loop</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h1 id="how-to-run-the-tests">How to run the tests</h1>
+<h3 id="build-in-wsl-from-the-pulse-folder">Build (in WSL, from the
+Pulse folder)</h3>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">cmake</span> <span class="at">-S</span> . <span class="at">-B</span> build <span class="kw">&amp;&amp;</span> <span class="fu">cmake</span> <span class="at">--build</span> build</span></code></pre></div>
+<p><strong>Month 1</strong> is only needed for Experiment A. Get it back
+from git into a separate folder, as in Month 2 Week 4:</p>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> worktree add ../pulse-month1 dc0ce76</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="fu">cmake</span> <span class="at">-S</span> ../pulse-month1 <span class="at">-B</span> ../pulse-month1/build <span class="kw">&amp;&amp;</span> <span class="fu">cmake</span> <span class="at">--build</span> ../pulse-month1/build</span></code></pre></div>
+<p>(When the week is finished:
+<code>git worktree remove ../pulse-month1</code>.)</p>
+<h3 id="terminals">Terminals</h3>
+<ul>
+<li><strong>T1</strong> runs Pulse.</li>
+<li><strong>T2</strong> is the client.</li>
+<li><strong>T3</strong> looks at Pulse from outside.
+<code>$(pgrep -x pulse)</code> gives Pulse’s PID.</li>
+</ul>
+<p>Useful commands in T3:</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Command</th>
+<th>Shows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ps -o nlwp=,stat=,wchan:20= -p $(pgrep -x pulse)</code></td>
+<td>threads, state (<code>S</code> asleep / <code>R</code> running), and
+where it’s asleep</td>
+</tr>
+<tr>
+<td><code>top -p $(pgrep -x pulse)</code></td>
+<td>live <code>%CPU</code> (press <code>q</code> to quit)</td>
+</tr>
+</tbody>
+</table>
+<div class="key">
+<p><b>What to look for all week:</b> in <code>loop</code> mode, an idle
+Pulse should be <code>S</code> (asleep) in
+<b><code>do_sys_poll</code></b>, the kernel side of <code>poll()</code>,
+at about <b>0% CPU</b>. Compare with Week 2’s <code>R</code> at
+100%.</p>
+</div>
+<p><strong>Write your predictions in <code>Month3/Week3/notes.txt</code>
+before each experiment.</strong></p>
+<hr />
+<h1
+id="experiment-a-silent-client-month-1-vs-month-2-vs-month-3">Experiment
+A — Silent client: Month 1 vs Month 2 vs Month 3</h1>
+<h3 id="why-we-run-this">Why we run this</h3>
+<p>The problem the whole project has been chasing since Month 1:
+<strong>one silent client.</strong> Month 1 froze. Month 2 survived by
+spending a thread. Month 3 Week 2 survived with one thread, but at 100%
+CPU. <strong>Does Week 3 finally get all of it right: answers
+<code>curl</code>, 1 thread, ~0% CPU?</strong></p>
+<h3 id="how">How</h3>
+<p>Run the same three steps against <strong>four</strong> servers, one
+at a time (Ctrl+C between them):</p>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="ex">../pulse-month1/build/pulse</span> 8080     <span class="co"># T1, run 1: Month 1</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="ex">./build/pulse</span> 8080                   <span class="co"># T1, run 2: Month 2</span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="ex">./build/pulse</span> 8080 busy              <span class="co"># T1, run 3: Month 3, Week 2</span></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="ex">./build/pulse</span> 8080 loop              <span class="co"># T1, run 4: Month 3, Week 3</span></span></code></pre></div>
+<p>Each time:</p>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="ex">nc</span> localhost 8080                                              <span class="co"># T2: connect, type NOTHING, leave it open</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="ex">curl</span> <span class="at">-s</span> <span class="at">-m</span> 5 localhost:8080/hello <span class="at">-w</span> <span class="st">&quot;\n%{time_total} s\n&quot;</span>     <span class="co"># T3: -m 5 = give up after 5 s</span></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="fu">ps</span> <span class="at">-o</span> nlwp=,stat=,wchan:20= <span class="at">-p</span> <span class="va">$(</span><span class="ex">pgrep</span> <span class="at">-x</span> pulse<span class="va">)</span>               <span class="co"># T3</span></span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a><span class="ex">top</span> <span class="at">-p</span> <span class="va">$(</span><span class="ex">pgrep</span> <span class="at">-x</span> pulse<span class="va">)</span>                                       <span class="co"># T3: %CPU, then q</span></span></code></pre></div>
+<p>Then Ctrl+C the <code>nc</code>, then Ctrl+C Pulse.</p>
+<h3 id="what-to-look-at">What to look at</h3>
+<ul>
+<li>Does <code>curl</code> get <code>Hello from Pulse!</code>, or give
+up after 5 s?</li>
+<li>Threads, state and <code>WCHAN</code> for each server.</li>
+<li><code>%CPU</code> for each server.</li>
+</ul>
+<h3 id="what-we-saw">What we saw</h3>
+<p>Same test on all four, run back to back (silent client connected
+first, then <code>curl /hello</code>):</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr>
+<th>Server</th>
+<th><code>curl /hello</code></th>
+<th>Threads</th>
+<th>State / WCHAN</th>
+<th>%CPU</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Month 1</td>
+<td><strong>gave up after 5.0 s</strong> (no answer)</td>
+<td>1</td>
+<td><code>S</code> <code>wait_woken</code></td>
+<td>0.0</td>
+</tr>
+<tr>
+<td>Month 2</td>
+<td>answered in <strong>1.6 ms</strong></td>
+<td>2</td>
+<td><code>S</code> <code>inet_csk_accept</code></td>
+<td>0.0</td>
+</tr>
+<tr>
+<td>Month 3 <code>busy</code> (Week 2)</td>
+<td>answered in <strong>0.5 ms</strong></td>
+<td>1</td>
+<td><strong><code>R</code></strong> (running)</td>
+<td><strong>99.0</strong></td>
+</tr>
+<tr>
+<td>Month 3 <code>loop</code> (Week 3)</td>
+<td>answered in <strong>0.8 ms</strong></td>
+<td><strong>1</strong></td>
+<td><code>S</code> <strong><code>do_sys_poll</code></strong></td>
+<td><strong>0.0</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="what-it-means">What it means</h3>
+<ul>
+<li><strong>Month 1 is still stuck.</strong> Its only thread is asleep
+inside <code>read()</code> on the silent client
+(<code>wait_woken</code>), so nobody calls <code>accept()</code> for
+<code>curl</code>. <code>curl</code> gave up after 5 s.</li>
+<li><strong>Month 2 answers, but pays a thread.</strong> The silent
+client has its own thread, asleep in <code>read()</code>. The
+<code>ps</code> line shows the main thread, asleep in
+<code>accept()</code> (<code>inet_csk_accept</code>). That’s 2 threads
+for 1 silent client.</li>
+<li><strong>Week 2’s busy loop answers with 1 thread, but burns a whole
+core.</strong> <code>R</code> at 99% CPU means it is asking the silent
+client “anything?” nonstop, even when nobody sends anything.</li>
+<li><strong>Week 3’s loop does all three right: it answers, uses 1
+thread, and stays at 0% CPU.</strong> It’s asleep in
+<code>do_sys_poll</code>, the kernel side of <code>poll()</code>. The
+kernel woke it only when <code>curl</code> connected, and the silent
+client was never read at all.</li>
+<li><strong>Pulse code:</strong> this is step 3 of
+<code>run_poll_loop()</code>. The silent client’s <code>revents</code>
+stays <code>0</code>, so the loop does <code>continue</code> and no
+<code>read()</code> happens.</li>
+</ul>
+<p>This is the problem we’ve had since Month 1, and it is now fully
+solved.</p>
+<details>
+<summary>
+Raw output
+</summary>
+<pre class="text"><code>================ Month 1 : ./m1/build/pulse 8080
+--- curl (silent client connected)
+
+5.002221 s  (exit=28)              &lt;- 28 = curl&#39;s &quot;timed out&quot;
+--- ps nlwp/stat/wchan
+   1 S+   wait_woken
+--- top
+   1024 aagam  20 0   7324   4224   4096 S   0.0   0.1   0:00.01 pulse
+--- log tail
+Client connected: 127.0.0.1:56186
+Client disconnected before completing a request (0 bytes received so far).
+Client connected: 127.0.0.1:56198        &lt;- curl is only accepted AFTER the silent client left
+Parsed (83 bytes total): GET /hello HTTP/1.1
+
+================ Month 2 : ./build/pulse 8080
+Hello from Pulse!
+0.001587 s  (exit=0)
+   2 Sl+  inet_csk_accept
+    963 aagam  20 0  89260   4224   4096 S   0.0   0.1   0:00.01 pulse
+
+================ Month 3 busy : ./build/pulse 8080 busy
+Hello from Pulse!
+0.000529 s  (exit=0)
+   1 R+   -
+    979 aagam  20 0   7332   4096   3968 R  99.0   0.1   0:03.23 pulse
+
+================ Month 3 loop : ./build/pulse 8080 loop
+Hello from Pulse!
+0.000785 s  (exit=0)
+   1 S+   do_sys_poll
+    995 aagam  20 0   7332   4224   4096 S   0.0   0.1   0:00.01 pulse
+--- log tail
+[fd 5] Client connected: 127.0.0.1:55086 -&gt; state Reading (2 open connection(s), still 1 thread)
+[fd 5] read 83 bytes -&gt; input_buffer now 83 bytes
+[fd 5] parser: Complete (83 bytes): GET /hello HTTP/1.1
+[fd 5] -&gt; state Writing (200, 101 bytes to send)
+[fd 5] -&gt; state Closed (response fully sent)
+[fd 4] -&gt; state Closed (client closed before completing a request)</code></pre>
+<p>How it was run: one script per server: start Pulse, open a Python
+socket that sends nothing, <code>curl -m 5</code>, <code>ps</code>,
+<code>top -b -n 2 -d 1</code> (2nd sample). Month 1 was built from
+commit <code>dc0ce76</code> via <code>git archive</code>.</p>
+</details>
+<hr />
+<h1
+id="experiment-b-many-idle-connections-month-2-vs-month-3">Experiment B
+— Many idle connections: Month 2 vs Month 3</h1>
+<h3 id="why-we-run-this-1">Why we run this</h3>
+<p>The reason Month 3 exists. Month 2 Week 4 measured <strong>~49 KB of
+whole-system memory and 1 thread per idle client</strong>, and found
+that 2,000 idle clients cost ~98 MB. <strong>What does each idle client
+cost now</strong>: threads, fds, memory, CPU?</p>
+<h3 id="how-1">How</h3>
+<p>Run it twice, Month 2 then Month 3 (<code>loop</code>). Send the log
+to <code>/dev/null</code>: thousands of “Client connected” lines would
+slow the test down (Month 2 Week 2’s lesson).</p>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="ex">./build/pulse</span> 8080 <span class="op">&gt;</span> /dev/null <span class="dv">2</span><span class="op">&gt;&amp;</span><span class="dv">1</span>          <span class="co"># T1, run 1: Month 2</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="ex">./build/pulse</span> 8080 loop <span class="op">&gt;</span> /dev/null <span class="dv">2</span><span class="op">&gt;&amp;</span><span class="dv">1</span>     <span class="co"># T1, run 2: Month 3</span></span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> Month2/Week4/hold_connections.py <span class="at">--port</span> 8080 <span class="at">--counts</span> 100 500 1000 2000    <span class="co"># T2</span></span></code></pre></div>
+<p>For each count, the script opens that many connections, sends
+nothing, measures, closes them, and measures again.</p>
+<p>Optional third run: the same with
+<code>./build/pulse 8080 busy &gt; /dev/null 2&gt;&amp;1</code>, to see
+the busy loop’s CPU with thousands of clients.</p>
+<h3 id="what-to-look-at-1">What to look at</h3>
+<p>For each count, compare Month 2 and Month 3:</p>
+<ul>
+<li><strong>threads</strong> (<code>DURING</code>)</li>
+<li><strong>open fds</strong> (<code>DURING</code>): one per connection
+in both?</li>
+<li><strong>VmRSS per conn</strong>: Month 2’s ~49 KB vs now</li>
+<li><strong>Pulse CPU while idle</strong>: the new last line</li>
+<li><strong>AFTER</strong>: does everything go back to the BEFORE
+numbers?</li>
+</ul>
+<h3 id="what-we-saw-1">What we saw</h3>
+<p>I ran all three servers (Month 2, <code>loop</code>,
+<code>busy</code>), back to back. These are the numbers at <strong>2,000
+idle clients</strong> (100 / 500 / 1000 show the same pattern, see raw
+output):</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>At 2,000 idle clients</th>
+<th>Month 2</th>
+<th>Month 3 <code>loop</code></th>
+<th>Month 3 <code>busy</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>threads</td>
+<td><strong>2,001</strong></td>
+<td><strong>1</strong></td>
+<td>1</td>
+</tr>
+<tr>
+<td>open fds</td>
+<td>2,005</td>
+<td>2,005</td>
+<td>2,005</td>
+</tr>
+<tr>
+<td>Pulse’s own memory (VmRSS) per client</td>
+<td>11.5 KB</td>
+<td><strong>0.1 KB</strong></td>
+<td>0.1 KB</td>
+</tr>
+<tr>
+<td>reserved memory (VmSize)</td>
+<td><strong>16.9 GB</strong> (8 MB stack each)</td>
+<td>7.2 MB</td>
+<td>7.3 MB</td>
+</tr>
+<tr>
+<td>kernel stacks</td>
+<td>+32 MB (16 KB each)</td>
+<td>+0</td>
+<td>+0</td>
+</tr>
+<tr>
+<td><strong>whole system</strong> memory per client (MemAvailable)</td>
+<td><strong>48.3 KB</strong></td>
+<td><strong>7.2 KB</strong></td>
+<td>~5 KB</td>
+</tr>
+<tr>
+<td>Pulse CPU while all idle</td>
+<td>0.0%</td>
+<td><strong>0.0%</strong></td>
+<td><strong>99.7%</strong></td>
+</tr>
+<tr>
+<td>AFTER: back to BEFORE?</td>
+<td>yes</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="what-it-means-1">What it means</h3>
+<ul>
+<li><strong>Threads: 2,001 vs 1.</strong> Month 2 makes one thread per
+client. Month 3 has one thread no matter how many clients there
+are.</li>
+<li><strong>File descriptors did NOT go away.</strong> Both servers have
+2,005 fds. Every client is still a real socket, so it’s still an fd. The
+spec warned about this. The ulimit (10,240 fds) is still a hard limit
+for Month 3.</li>
+<li><strong>Memory per idle client fell from ~48 KB to ~7 KB</strong>
+(whole system).
+<ul>
+<li><em>Correction to our old number:</em> Month 2 Week 4’s “~49 KB per
+client” was this <strong>whole-system</strong> figure, not VmRSS. It is
+made of:
+<ul>
+<li>~11 KB of thread stack in Pulse (VmRSS);</li>
+<li>a 16 KB kernel stack per thread;</li>
+<li>kernel bookkeeping for the thread and the socket.</li>
+</ul></li>
+<li>Month 3 has no thread, so only the socket part is left. That’s ~5–7
+KB, kept by the kernel, and it counts <em>both</em> ends of the
+connection, because the Python client lives on the same machine.</li>
+<li>Pulse’s own share per client is a <code>Connection</code> object,
+about 0.1 KB. That’s too small to measure in 4 KB pages.</li>
+</ul></li>
+<li><strong>Idle CPU: <code>loop</code> 0.0% vs <code>busy</code>
+99.7%.</strong> Both use 1 thread and the same memory. The only
+difference is <code>poll()</code>. With 2,000 silent clients, the busy
+loop calls <code>read()</code> on all 2,000 over and over, all the time.
+The <code>poll()</code> loop sleeps.</li>
+<li><strong>Cleanup works.</strong> After every run, threads, fds and
+memory went back to the BEFORE numbers, so no connections leaked. This
+is <code>remove_closed_connections()</code> doing its job.</li>
+<li><strong>Pulse code:</strong> the single
+<code>std::map&lt;int, Connection&gt;</code> in <a
+href="../../include/event_loop_server.hpp">event_loop_server.hpp</a>
+replaces 2,000 thread stacks.</li>
+</ul>
+<details>
+<summary>
+Raw output (all three servers)
+</summary>
+<pre class="text"><code>ulimit -n: 10240
+
+================ MODE: month2 (./build/pulse 8080 &gt; /dev/null 2&gt;&amp;1)
+===== N = 100 held connections =====
+                      BEFORE      DURING       AFTER   DURING-BEFORE    per conn
+threads                    1         101           1             100       1.0
+open fds                   5         105           5             100       1.0
+VmRSS kB                3840        4864        4728            1024      10.2 kB
+VmSize kB               6992      826592      629600          819600    8196.0 kB
+KernelStack kB          4352        5968        4316            1616      16.2 kB
+MemAvailable kB      3190500     3185404     3187144           -5096      51.0 kB used
+system context switches/s while all 100 were idle: 69
+Pulse CPU while all 100 were idle: 0.0%  (100% = one whole core)
+
+===== N = 500 held connections =====
+threads                    1         501           1             500       1.0
+open fds                   5         505           5             500       1.0
+VmRSS kB                4728       10104        5068            5376      10.8 kB
+VmSize kB             629600     4694948      629708         4065348    8130.7 kB
+KernelStack kB          4316       12316        4372            8000      16.0 kB
+MemAvailable kB      3187144     3164444     3193588          -22700      45.4 kB used
+system context switches/s while all 500 were idle: 47
+Pulse CPU while all 500 were idle: 0.0%  (100% = one whole core)
+
+===== N = 1000 held connections =====
+threads                    1        1001           1            1000       1.0
+open fds                   5        1005           5            1000       1.0
+VmRSS kB                5068       16204        5120           11136      11.1 kB
+VmSize kB             629708     8793056      629840         8163348    8163.3 kB
+KernelStack kB          4372       20256        4288           15884      15.9 kB
+MemAvailable kB      3193588     3145392     3183820          -48196      48.2 kB used
+system context switches/s while all 1000 were idle: 43
+Pulse CPU while all 1000 were idle: 0.0%  (100% = one whole core)
+
+===== N = 2000 held connections =====
+threads                    1        2001           1            2000       1.0
+open fds                   5        2005           5            2000       1.0
+VmRSS kB                5120       28160        5336           23040      11.5 kB
+VmSize kB             629840    16989452      630236        16359612    8179.8 kB
+KernelStack kB          4288       36256        4296           31968      16.0 kB
+MemAvailable kB      3183820     3087224     3185464          -96596      48.3 kB used
+system context switches/s while all 2000 were idle: 46
+Pulse CPU while all 2000 were idle: 0.0%  (100% = one whole core)
+
+================ MODE: loop (./build/pulse 8080 loop &gt; /dev/null 2&gt;&amp;1)
+===== N = 100 held connections =====
+threads                    1           1           1               0       0.0
+open fds                   5         105           5             100       1.0
+VmRSS kB                3840        3840        3840               0       0.0 kB
+VmSize kB               6992        6992        6992               0       0.0 kB
+KernelStack kB          4256        4256        4256               0       0.0 kB
+MemAvailable kB      3186660     3186436     3186160            -224       2.2 kB used
+Pulse CPU while all 100 were idle: 0.0%  (100% = one whole core)
+
+===== N = 500 held connections =====
+threads                    1           1           1               0       0.0
+open fds                   5         505           5             500       1.0
+VmRSS kB                3840        3968        3968             128       0.3 kB
+MemAvailable kB      3186160     3183084     3190064           -3076       6.2 kB used
+Pulse CPU while all 500 were idle: 0.0%  (100% = one whole core)
+
+===== N = 1000 held connections =====
+threads                    1           1           1               0       0.0
+open fds                   5        1005           5            1000       1.0
+VmRSS kB                3968        3968        3968               0       0.0 kB
+VmSize kB               6992        7124        7100             132       0.1 kB
+MemAvailable kB      3190064     3183540     3190836           -6524       6.5 kB used
+Pulse CPU while all 1000 were idle: 0.0%  (100% = one whole core)
+
+===== N = 2000 held connections =====
+threads                    1           1           1               0       0.0
+open fds                   5        2005           5            2000       1.0
+VmRSS kB                3968        4096        4096             128       0.1 kB
+VmSize kB               7100        7232        7200             132       0.1 kB
+KernelStack kB          3904        3904        3904               0       0.0 kB
+MemAvailable kB      3190836     3176532     3190852          -14304       7.2 kB used
+system context switches/s while all 2000 were idle: 40
+Pulse CPU while all 2000 were idle: 0.0%  (100% = one whole core)
+
+================ MODE: busy (./build/pulse 8080 busy &gt; /dev/null 2&gt;&amp;1)
+===== N = 100 =====   threads 1, fds 105, Pulse CPU 100.0%, ctx switches/s 852
+===== N = 500 =====   threads 1, fds 505, Pulse CPU 100.0%, ctx switches/s 313
+===== N = 1000 =====  threads 1, fds 1005, Pulse CPU 99.7%, ctx switches/s 304
+===== N = 2000 held connections =====
+threads                    1           1           1               0       0.0
+open fds                   5        2005           5            2000       1.0
+VmRSS kB                3968        4096        3960             128       0.1 kB
+VmSize kB               7016        7280        7016             264       0.1 kB
+KernelStack kB          3936        3936        3936               0       0.0 kB
+MemAvailable kB      3180640     3170780     3181408           -9860       4.9 kB used
+system context switches/s while all 2000 were idle: 298
+Pulse CPU while all 2000 were idle: 99.7%  (100% = one whole core)</code></pre>
+<p>(MemAvailable is the whole machine’s free memory, so it’s noisy: the
+100-client <code>busy</code> row showed 438 KB/conn from unrelated
+activity. Trust the bigger counts.)</p>
+</details>
+<hr />
+<h1 id="experiment-c-slow-requests">Experiment C — Slow requests</h1>
+<h3 id="why-we-run-this-2">Why we run this</h3>
+<p><code>poll()</code> wakes Pulse for <strong>any</strong> readiness,
+even one single byte. What if several clients send their requests
+painfully slowly, one byte at a time? Every byte wakes the loop: read 1
+byte, the parser says <code>Incomplete</code>, back to sleep. <strong>Do
+other clients still get served quickly, or does the trickle slow
+everyone down?</strong></p>
+<h3 id="how-2">How</h3>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="ex">./build/pulse</span> 8080 loop <span class="op">&gt;</span> /dev/null <span class="dv">2</span><span class="op">&gt;&amp;</span><span class="dv">1</span>          <span class="co"># T1</span></span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> Month3/Week3/slow_senders.py              <span class="co"># T2</span></span></code></pre></div>
+<p>The script starts <strong>5 slow clients</strong>, each sending a
+40-byte <code>GET /hello</code> one byte every 0.1 s (about 4 s per
+request). Meanwhile it sends a normal <code>GET /health</code> every 0.2
+s and times each one.</p>
+<p>Optional: run it again with Pulse’s log visible
+(<code>./build/pulse 8080 loop</code>, without
+<code>&gt; /dev/null</code>). You’ll see
+<code>read 1 bytes -&gt; input_buffer now N bytes</code> climbing for
+each slow <code>fd</code>.</p>
+<h3 id="what-to-look-at-2">What to look at</h3>
+<ul>
+<li><code>slow clients: _ / 5</code> got the right answer?</li>
+<li>The fast <code>/health</code> requests: <strong>typical</strong> and
+<strong>slowest</strong> time.</li>
+</ul>
+<h3 id="what-we-saw-2">What we saw</h3>
+<p>I ran it twice: once with the log thrown away, and once with the log
+saved, to count how often <code>poll()</code> woke Pulse.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th></th>
+<th>Run 1 (log → /dev/null)</th>
+<th>Run 2 (log saved)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>slow clients correct</td>
+<td><strong>5 / 5</strong></td>
+<td>5 / 5</td>
+</tr>
+<tr>
+<td>fast <code>/health</code> meanwhile</td>
+<td>21 requests, typical <strong>0.8 ms</strong>, slowest <strong>6.6
+ms</strong></td>
+<td>typical 0.8 ms, slowest 7.4 ms</td>
+</tr>
+<tr>
+<td><code>read 1 bytes</code> lines per slow client</td>
+<td>–</td>
+<td><strong>40</strong> (the request is 40 bytes)</td>
+</tr>
+<tr>
+<td>Pulse CPU for the whole 4.35 s</td>
+<td>–</td>
+<td><strong>0.02 s</strong> (~0.5% of one core)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="what-it-means-2">What it means</h3>
+<ul>
+<li><strong>The trickle didn’t slow anyone down.</strong>
+<code>/health</code> took 0.8 ms on average, the same as with nobody
+else connected.
+<ul>
+<li>The slowest was 6–7 ms. That is a one-off delay from scheduling on
+this laptop and WSL, not a blocked loop.</li>
+<li>Compare it with what a blocked loop looks like: <strong>4,790
+ms</strong> in Week 2 Exp E.</li>
+</ul></li>
+<li><strong>One wake-up per byte:</strong> each slow client’s request is
+40 bytes, and the log shows exactly 40 <code>read 1 bytes</code> lines
+for it. So <code>poll()</code> woke Pulse 40 times for one request. Each
+time it:
+<ol type="1">
+<li>read 1 byte;</li>
+<li>got <code>Incomplete</code> from the parser;</li>
+<li>went back to sleep.</li>
+</ol>
+That answers prediction question 3.</li>
+<li><strong>Waking up is cheap.</strong> Across 5 clients that was 200
+wake-ups in 4.35 s, and they cost 0.02 s of CPU in total. Between bytes,
+Pulse was asleep in <code>poll()</code>, not spinning.</li>
+<li><strong>Why it works:</strong> a slow <em>client</em> is something
+Pulse waits for <strong>at a socket</strong>, and <code>poll()</code> is
+good at waiting at sockets. Each byte waits in that client’s own
+<code>input_buffer</code> (Week 2) while the one thread serves everyone
+else.</li>
+<li><strong>Pulse code:</strong> this is the <code>Incomplete</code>
+branch in <code>handle_read()</code>: log “stay in Reading” and return.
+On the next round the connection asks for <code>POLLIN</code>
+again.</li>
+</ul>
+<p>One slow client, from the saved log:</p>
+<pre class="text"><code>[fd 4] Client connected: 127.0.0.1:46906 -&gt; state Reading (1 open connection(s), still 1 thread)
+[fd 4] read 1 bytes -&gt; input_buffer now 1 bytes
+[fd 4] parser: Incomplete -&gt; stay in Reading (the 1 bytes wait in input_buffer while the thread serves others)
+[fd 4] read 1 bytes -&gt; input_buffer now 2 bytes
+   ... 37 more one-byte wake-ups, with /health requests served in between ...
+[fd 4] read 1 bytes -&gt; input_buffer now 40 bytes
+[fd 4] parser: Complete (40 bytes): GET /hello HTTP/1.1
+[fd 4] -&gt; state Writing (200, 101 bytes to send)
+[fd 4] -&gt; state Closed (response fully sent)</code></pre>
+<details>
+<summary>
+Raw output
+</summary>
+<pre class="text"><code>================ C1: loop, log -&gt; /dev/null
+[  0.10 s] 5 slow clients started: 40 bytes each, one byte every 0.1 s (~4.0 s per request)
+[  4.34 s] slow clients: 5 / 5 got &#39;Hello from Pulse!&#39;
+[  4.34 s] fast /health requests while they trickled in: 21 requests, typical 0.8 ms, slowest 6.6 ms
+
+================ C2: loop, log -&gt; /tmp (count wakeups)
+[  0.11 s] 5 slow clients started: 40 bytes each, one byte every 0.1 s (~4.0 s per request)
+[  4.35 s] slow clients: 5 / 5 got &#39;Hello from Pulse!&#39;
+[  4.35 s] fast /health requests while they trickled in: 21 requests, typical 0.8 ms, slowest 7.4 ms
+--- cpu seconds used by pulse during C2:  (utime+stime from /proc/&lt;pid&gt;/stat)
+0.02 s
+--- &#39;read 1 bytes&#39; lines per fd:
+     40 [fd 9]
+     40 [fd 8]
+     40 [fd 6]
+     40 [fd 5]
+     40 [fd 4]
+--- errors in log: 0</code></pre>
+</details>
+<hr />
+<h1 id="experiment-d-mixed-workload">Experiment D — Mixed workload</h1>
+<h3 id="why-we-run-this-3">Why we run this</h3>
+<p>The real world sends everything at once. This puts <strong>every kind
+of client</strong> we’ve met on the event loop at the same time, and
+checks whether <strong>any single one can block it</strong>:</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>Group</th>
+<th>Count</th>
+<th>What they do</th>
+<th>Expected</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>idle</td>
+<td>200</td>
+<td>connect, send nothing</td>
+<td>(just sit there)</td>
+</tr>
+<tr>
+<td>fragmented</td>
+<td>5</td>
+<td><code>"GET /hea"</code>, 1 s pause,
+<code>"lth HTTP/1.1..."</code></td>
+<td><code>OK</code></td>
+</tr>
+<tr>
+<td>byte by byte</td>
+<td>5</td>
+<td>a whole <code>GET /hello</code>, one byte every 0.05 s</td>
+<td><code>Hello from Pulse!</code></td>
+</tr>
+<tr>
+<td><code>GET /slow</code></td>
+<td>5</td>
+<td>the route that used to sleep 5 s</td>
+<td>answered at once (event-loop mode)</td>
+</tr>
+<tr>
+<td>normal</td>
+<td>30</td>
+<td><code>GET /hello</code> one after another,
+<strong>timed</strong></td>
+<td>fast, every time</td>
+</tr>
+</tbody>
+</table>
+<h3 id="how-3">How</h3>
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="ex">./build/pulse</span> 8080 loop <span class="op">&gt;</span> /dev/null <span class="dv">2</span><span class="op">&gt;&amp;</span><span class="dv">1</span>          <span class="co"># T1</span></span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> Month3/Week3/mixed_workload.py            <span class="co"># T2</span></span></code></pre></div>
+<p>Optional: run it once against Month 2
+(<code>./build/pulse 8080</code>). That’s 215+ threads, and
+<code>/slow</code> really sleeps 5 s there, so its clients take 5 s.</p>
+<h3 id="what-to-look-at-3">What to look at</h3>
+<ul>
+<li>Each group’s <code>_ / 5 correct</code>.</li>
+<li>The 30 normal <code>/hello</code>s: typical and slowest time. A big
+“slowest” would mean something blocked the loop.</li>
+</ul>
+<h3 id="what-we-saw-3">What we saw</h3>
+<p>I ran <code>loop</code> twice and Month 2 once for comparison:</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th></th>
+<th><code>loop</code> run 1</th>
+<th><code>loop</code> run 2</th>
+<th>Month 2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fragmented</td>
+<td>5 / 5</td>
+<td>5 / 5</td>
+<td>5 / 5</td>
+</tr>
+<tr>
+<td>byte by byte</td>
+<td>5 / 5</td>
+<td>5 / 5</td>
+<td>5 / 5</td>
+</tr>
+<tr>
+<td><code>GET /slow</code></td>
+<td>5 / 5 (answered at once)</td>
+<td>5 / 5</td>
+<td>5 / 5 (each <strong>slept 5 s</strong>)</td>
+</tr>
+<tr>
+<td>30 normal <code>/hello</code>: typical</td>
+<td><strong>1.2 ms</strong></td>
+<td>1.4 ms</td>
+<td>1.2 ms</td>
+</tr>
+<tr>
+<td>30 normal <code>/hello</code>: slowest</td>
+<td><strong>2.8 ms</strong></td>
+<td>2.0 ms</td>
+<td>16.3 ms</td>
+</tr>
+<tr>
+<td>threads during the run</td>
+<td><strong>1</strong></td>
+<td>1</td>
+<td><strong>211</strong></td>
+</tr>
+<tr>
+<td>whole test took</td>
+<td>2.2 s</td>
+<td>2.2 s</td>
+<td>5.25 s (waiting for <code>/slow</code>)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="what-it-means-3">What it means</h3>
+<ul>
+<li><strong>Nothing blocked the loop.</strong> All 245 clients were on
+one thread at once:
+<ul>
+<li>200 idle, 5 fragmented, 5 byte-by-byte, 5 <code>/slow</code>, and 30
+normal;</li>
+<li>every group was answered correctly;</li>
+<li>the slowest normal <code>/hello</code> was under 3 ms.</li>
+</ul></li>
+<li><strong>Every kind of client is now cheap for the loop:</strong>
+<ul>
+<li>an <strong>idle</strong> client is never visited (Exp A/B);</li>
+<li>a <strong>fragmented</strong> or <strong>byte-by-byte</strong>
+client is visited only when bytes arrive, and its progress waits in its
+<code>Connection</code> (Exp C);</li>
+<li>none of them can hold the thread.</li>
+</ul></li>
+<li><strong>Month 2 gets the same answers, with 211 threads.</strong>
+Its <code>/slow</code> really sleeps 5 s, which is fine there because
+only that client’s own thread sleeps.</li>
+<li><strong>What <em>could</em> still block the loop: our own
+code.</strong> A handler that sleeps, does heavy computation, or makes a
+slow database call holds the one thread, and <code>poll()</code> can’t
+help with that. That’s why <code>/slow</code> doesn’t sleep in
+event-loop mode. If it did, every <code>/hello</code> here would wait ~5
+s, as in Week 2 Exp E.
+<ul>
+<li>The real fix is to send slow work to worker threads (<strong>Month
+5</strong>).</li>
+</ul></li>
+</ul>
+<details>
+<summary>
+Raw output
+</summary>
+<pre class="text"><code>================ D1: loop, log -&gt; /dev/null
+[  0.18 s] 200 idle connections open (sending nothing)
+[  0.19 s] started 5 fragmented + 5 byte-by-byte + 5 GET /slow clients
+[  2.21 s]   fragmented           5 / 5 correct
+[  2.21 s]   slow (byte by byte)  5 / 5 correct
+[  2.21 s]   GET /slow            5 / 5 correct
+[  2.21 s] 30 normal GET /hello during all this: typical 1.2 ms, slowest 2.8 ms
+[  2.21 s] 200 idle connections closed
+
+================ D2: loop again (repeat)
+[  2.22 s]   fragmented           5 / 5 correct
+[  2.22 s]   slow (byte by byte)  5 / 5 correct
+[  2.22 s]   GET /slow            5 / 5 correct
+[  2.22 s] 30 normal GET /hello during all this: typical 1.4 ms, slowest 2.0 ms
+
+================ D3: Month 2 for comparison (./build/pulse 8080)
+[  0.18 s] 200 idle connections open (sending nothing)
+[  0.20 s] started 5 fragmented + 5 byte-by-byte + 5 GET /slow clients
+--- Month 2 threads mid-run: Threads:   211
+[  5.25 s]   fragmented           5 / 5 correct
+[  5.25 s]   slow (byte by byte)  5 / 5 correct
+[  5.25 s]   GET /slow            5 / 5 correct
+[  5.25 s] 30 normal GET /hello during all this: typical 1.2 ms, slowest 16.3 ms
+[  5.25 s] 200 idle connections closed</code></pre>
+</details>
+<hr />
+<h1 id="week-3-summary">Week 3 summary</h1>
+<div class="key">
+<p><b>In one line:</b> Pulse now serves every kind of client with <b>one
+thread, about 0.1 KB of its own memory per client, and 0% CPU when
+idle</b>. The Week 2 busy loop had 1 thread but used 100% CPU, and Month
+2 used 2,001 threads for 2,000 clients.</p>
+</div>
+<p><strong>The chain, start to finish:</strong></p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>Goal</th>
+<th>Question</th>
+<th>Answer (measured)</th>
+<th>What it changed in Pulse</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>One thread, no stuck clients (Month 3)</td>
+<td>Week 2’s loop never got stuck, but used 100% CPU. Can one thread
+<em>wait</em> without spinning?</td>
+<td>Yes: <code>poll()</code> sleeps until the kernel says which sockets
+are ready</td>
+<td><code>run_poll_loop()</code> replaces the busy loop</td>
+</tr>
+<tr>
+<td>A silent client must not hurt anyone (Exp A)</td>
+<td>Does <code>curl</code> still get answered, and at what cost?</td>
+<td>0.8 ms, 1 thread, <strong>0% CPU</strong> (Month 1: timed out; busy:
+99%)</td>
+<td>silent client’s <code>revents == 0</code> →
+<code>continue</code></td>
+</tr>
+<tr>
+<td>Clients must be cheap (Exp B)</td>
+<td>What does an idle client cost now?</td>
+<td><strong>1 fd + ~7 KB in the kernel</strong>, no thread (Month 2: 1
+thread + ~48 KB)</td>
+<td>one <code>Connection</code> in a <code>std::map</code> instead of a
+thread stack</td>
+</tr>
+<tr>
+<td>Slow senders must not slow others (Exp C)</td>
+<td>Does a byte-by-byte trickle hurt fast requests?</td>
+<td>No: <code>/health</code> 0.8 ms. 40 cheap wake-ups per 40-byte
+request</td>
+<td><code>Incomplete</code> → stay in <code>Reading</code>, bytes wait
+in <code>input_buffer</code></td>
+</tr>
+<tr>
+<td>Nothing should block the loop (Exp D)</td>
+<td>Everything at once?</td>
+<td>All 15 special clients correct, <code>/hello</code> slowest &lt; 3
+ms</td>
+<td><code>/slow</code> must not sleep in event-loop mode</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Week 3 success criteria (from the spec),
+checked:</strong></p>
+<ol type="1">
+<li><em>Why non-blocking alone busy-polls:</em> <code>busy</code> stayed
+at 99.7% CPU with 2,000 idle clients, because it asks every socket
+nonstop.</li>
+<li><em>What I/O multiplexing / <code>poll()</code> is:</em> one call
+that watches all sockets at once and sleeps until one is ready. Pulse
+sat in <code>do_sys_poll</code> at 0%.</li>
+<li><em><code>POLLIN</code> / <code>POLLOUT</code>:</em> “has data or a
+new client” / “has room to send”. Pulse asks one or the other depending
+on the connection’s state.</li>
+<li><em>Why <code>POLLOUT</code> only when needed:</em> a socket almost
+always has room to send, so asking all the time would make
+<code>poll()</code> return at once, every time, and become the busy loop
+again.</li>
+<li><em>Why <code>poll()</code> + non-blocking go together:</em>
+<code>poll()</code> says “ready”, not “finished”. Each read or write
+must still stop at EAGAIN, so non-blocking sockets keep a partial read
+or write from getting stuck (Exp C: 1 byte per wake-up).</li>
+<li><em>Why a blocking handler still freezes the loop:</em>
+<code>poll()</code> only waits on <strong>sockets</strong>. A
+<code>sleep()</code> in our own code holds the one thread (Week 2 Exp E:
+4.79 s), which is why <code>/slow</code> doesn’t sleep here.</li>
+</ol>
+<p><strong>What Week 3 did <em>not</em> solve:</strong></p>
+<ul>
+<li><strong>Every round, <code>poll()</code> gets the whole list
+again.</strong> With 2,000 clients, Pulse rebuilds and passes 2,001
+<code>pollfd</code>s, and the kernel checks all of them, even if only
+one is ready. That’s fine at this size. Week 4 compares it with
+<code>select()</code>, and <strong>Month 4 (<code>epoll</code>)</strong>
+removes this cost.</li>
+<li><strong>One thread runs all the handlers.</strong> Slow or heavy
+handler code still freezes everyone, which needs worker threads
+(<strong>Month 5</strong>).</li>
+<li><strong>fds don’t go away.</strong> Each client is still one fd, so
+<code>ulimit -n</code> (10,240) is still the hard ceiling.</li>
+</ul>
+<p><em>Setup used for these runs:</em> WSL2 Ubuntu, Release build of the
+current code in <code>~/pw3/build</code>, Month 1 built from commit
+<code>dc0ce76</code>. All servers were run back to back in one session
+(2026-11-24) with logs to <code>/dev/null</code> unless stated.</p>
+</body>
+</html>

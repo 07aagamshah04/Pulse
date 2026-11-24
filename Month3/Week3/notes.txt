@@ -1,0 +1,32 @@
+MONTH 3 / WEEK 3 — PREDICTIONS SCRATCHPAD
+
+The full plan, every command explained, and all results live in notes.html.
+This file is only for writing predictions BEFORE running each experiment.
+
+
+EXPERIMENT A — silent nc + curl /hello, on 4 servers
+                    curl answered?   threads   state/WCHAN          %CPU
+  Month 1           ____             ____      ____                 ____
+  Month 2           ____             ____      ____                 ____
+  Month 3 busy      ____             ____      ____                 ____
+  Month 3 loop      ____             ____      ____                 ____
+
+
+EXPERIMENT B — hold_connections.py, 100 / 500 / 1000 / 2000 idle clients
+  1. threads at 1000 clients:   Month 2 ____    Month 3 ____
+  2. open fds at 1000 clients:  Month 2 ____    Month 3 ____   (same or different? why?)
+  3. system memory per conn:    Month 2 ~49 KB  Month 3 ____   (MemAvailable row; Month 2's VmRSS alone was ~11 KB)
+  4. Pulse CPU while idle:      Month 2 ____ %  Month 3 ____ %
+  5. AFTER: back to BEFORE?
+
+
+EXPERIMENT C — 5 clients sending one byte every 0.1 s
+  1. slow clients correct: ____ / 5
+  2. fast /health while they trickle in: typical ____ ms, slowest ____ ms
+  3. How many times does poll() wake Pulse for ONE slow client's request?
+
+
+EXPERIMENT D — mixed workload (200 idle + fragmented + byte-by-byte + /slow + 30 timed /hello)
+  1. every group 5 / 5?
+  2. 30 normal /hello: typical ____ ms, slowest ____ ms
+  3. Could any one connection block the loop? Which kind of thing still could?

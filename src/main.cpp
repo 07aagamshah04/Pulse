@@ -44,8 +44,10 @@
 namespace
 {
     /* MONTH 2 / WEEK 3: now takes the ServerStats by reference, so the
-       /stats handler below can capture it. */
-    Router build_router(ServerStats &stats)
+       /stats handler below can capture it.
+       MONTH 3 / WEEK 3: `event_loop` = true when the router is for the
+       one-thread EventLoopServer — only GET /slow behaves differently. */
+    Router build_router(ServerStats &stats, bool event_loop)
     {
         Router router;   // Month 1 / Week 2: starts with zero routes registered
 
@@ -107,10 +109,27 @@ namespace
            Thread-safety note (doc Part 5): many threads may be inside this
            lambda at the same time (several /slow requests at once). That's
            fine — it touches nothing shared, only its own locals. */
-        router.add_route("GET", "/slow", [](const HttpRequest&) {
-            std::this_thread::sleep_for(std::chrono::seconds(5));
-            return HttpResponse::ok("Slow response from Pulse (slept 5 s)");
-        });
+        /* MONTH 3 / WEEK 3 — but NOT in the event loop. There, the handler
+           runs on the ONE thread that serves everybody, so sleep(5) freezes
+           every client for 5 s (Week 2, Experiment E: /hello waited 4.8 s).
+           poll() can't help: the thread isn't waiting in a socket call, it's
+           stuck in our own code. The Month 3 spec says don't let /slow sleep
+           inside the event loop, so in loop/busy mode it answers at once and
+           says why. (Running slow work without freezing the loop needs worker
+           threads — Month 5.) */
+        if (event_loop)
+        {
+            router.add_route("GET", "/slow", [](const HttpRequest&) {
+                return HttpResponse::ok("/slow does not sleep in event-loop mode: a sleep here would freeze every client (Month 3 / Week 2, Experiment E)");
+            });
+        }
+        else
+        {
+            router.add_route("GET", "/slow", [](const HttpRequest&) {
+                std::this_thread::sleep_for(std::chrono::seconds(5));
+                return HttpResponse::ok("Slow response from Pulse (slept 5 s)");
+            });
+        }
 
         /* MONTH 2 / WEEK 3 — GET /stats: the shared counters, as text.
 
@@ -198,16 +217,20 @@ int main(int argc, char *argv[])
        program's own name ("./pulse"), argv[1] is "8080". */
     /* MONTH 3 / WEEK 2: an optional second argument picks the server:
          ./pulse 8080        -> Month 2 TcpServer, one thread per connection (unchanged)
-         ./pulse 8080 loop   -> Month 3 EventLoopServer, one thread for everyone */
+         ./pulse 8080 loop   -> Month 3 EventLoopServer, one thread for everyone
+       MONTH 3 / WEEK 3: `loop` now means the poll() event loop; the Week 2
+       busy loop is kept as `busy`, for comparison:
+         ./pulse 8080 busy   -> Month 3 EventLoopServer, Week 2 busy loop (~100% CPU idle) */
     if (argc != 2 && argc != 3)
     {
-        std::cerr << "Usage: " << argv[0] << " <port> [loop]\n";
+        std::cerr << "Usage: " << argv[0] << " <port> [loop|busy]\n";
         return 1; // a non-zero return from main() tells the shell "this program failed"
     }
-    bool use_event_loop = (argc == 3 && std::string(argv[2]) == "loop");
+    std::string mode_arg = (argc == 3) ? argv[2] : "";
+    bool use_event_loop = (mode_arg == "loop" || mode_arg == "busy");
     if (argc == 3 && !use_event_loop)
     {
-        std::cerr << "Unknown mode: " << argv[2] << " (the only option is \"loop\")\n";
+        std::cerr << "Unknown mode: " << argv[2] << " (options: \"loop\" or \"busy\")\n";
         return 1;
     }
 
@@ -274,10 +297,12 @@ int main(int argc, char *argv[])
         if (use_event_loop)
         {
             // MONTH 3 / WEEK 2 — one thread, a Connection per client (event_loop_server.cpp)
-            EventLoopServer server(static_cast<uint16_t>(port), build_router(stats), stats);
+            // MONTH 3 / WEEK 3 — `loop` = poll() event loop, `busy` = Week 2's busy loop
+            LoopMode mode = (mode_arg == "busy") ? LoopMode::Busy : LoopMode::Poll;
+            EventLoopServer server(static_cast<uint16_t>(port), build_router(stats, true), stats, mode);
             server.run(); // never returns
         }
-        TcpServer server(static_cast<uint16_t>(port), build_router(stats), stats);
+        TcpServer server(static_cast<uint16_t>(port), build_router(stats, false), stats);
         server.run(); // blocks forever — see tcp_server.cpp
     }
     /* MONTH 2 / WEEK 2: this catch now only sees errors thrown on the MAIN
