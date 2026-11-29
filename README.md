@@ -1,12 +1,12 @@
 # Pulse
 
-A multi-threaded HTTP/1.1 server built from scratch in C++17 on Linux/POSIX sockets, as a systems-programming learning project. No networking frameworks: every socket call (`socket`, `bind`, `listen`, `accept`, `read`, `write`, `close`) is made directly.
+An HTTP/1.1 server built from scratch in C++17 on Linux/POSIX sockets, as a systems-programming learning project. No networking frameworks: every socket call (`socket`, `bind`, `listen`, `accept`, `read`, `write`, `close`, `poll`) is made directly.
 
 | Month | Architecture | Status |
 |---|---|---|
 | 1 | Single-threaded, blocking: one client at a time | Done ([`Month1/`](Month1/)) |
-| 2 | **Thread-per-connection**: one thread per client, thread-safe shared statistics | **Done** ([`Month2/`](Month2/)) |
-| 3 | Non-blocking I/O | Planned |
+| 2 | **Thread-per-connection**: one thread per client, thread-safe shared statistics | Done ([`Month2/`](Month2/)) |
+| 3 | **Single-threaded event loop**: non-blocking sockets, per-connection state machine, `poll()` | **Done** ([`Month3/`](Month3/)) |
 | 4 | `epoll` event loop | Planned |
 | 5 | Controlled worker pool | Planned |
 
@@ -35,9 +35,15 @@ Pulse prints its mode at startup: `Pulse listening on port 8080... (stats mode: 
 
 ## Run
 
+One binary, three servers, so they can be compared side by side:
+
 ```bash
-./build/pulse 8080
+./build/pulse 8080          # Month 2: thread per connection
+./build/pulse 8080 loop     # Month 3: one thread, poll() event loop
+./build/pulse 8080 busy     # Month 3, Week 2: one thread, busy loop (100% CPU when idle; kept only for comparison)
 ```
+
+For benchmarks, build with `-DCMAKE_BUILD_TYPE=Release` and send the log to `/dev/null`.
 
 ## API
 
@@ -47,7 +53,8 @@ Pulse prints its mode at startup: `Pulse listening on port 8080... (stats mode: 
 | GET | `/hello` | `200 OK`: `Hello from Pulse!` |
 | GET | `/health` | `200 OK`: `OK` |
 | POST | `/echo` | `200 OK`: the request body, echoed back |
-| GET | `/slow` | `200 OK` after a **5-second** sleep: a deliberately slow handler, to show it doesn't block other clients |
+| GET | `/slow` | `200 OK` after a **5-second** sleep: a deliberately slow handler, to show it doesn't block other clients. **In event-loop mode it answers at once**: a sleep there would freeze every client |
+| GET | `/big` | `200 OK`: 16 MiB of `x`, to exercise partial writes (Month 3) |
 | GET | `/stats` | `200 OK`: server statistics (connections, active connections, requests, 2xx / 4xx / 5xx counts) |
 | GET | `/fail` | `500 Internal Server Error`: a handler that always throws, to test error handling |
 | any other path | | `404 Not Found` |
@@ -70,7 +77,40 @@ grep Threads /proc/$(pgrep -x pulse)/status              # 1 + number of open co
 ls /proc/$(pgrep -x pulse)/fd                            # 0,1,2 + listening socket (3) + one per client
 ```
 
-## Architecture (Month 2)
+## Architecture (Month 3): `./build/pulse 8080 loop`
+
+```
+                       ONE thread  (EventLoopServer::run_poll_loop)
+                              │
+   socket() → bind() → listen() → fcntl(O_NONBLOCK)      once, at startup
+                              │
+          ┌─────────────────► │ 1. build the pollfd list
+          │                   │      door (listening socket) → POLLIN   (left out while accept() hits EMFILE)
+          │                   │      each Connection: Reading → POLLIN, Writing → POLLOUT
+          │                   ▼
+          │              2. poll(list, -1)     ← the ONLY place the thread waits (0% CPU when idle)
+          │                   │
+          │                   ▼ 3. visit ONLY the fds with revents ≠ 0
+          │      door ready → accept() until EAGAIN, each client: fcntl(O_NONBLOCK), new Connection
+          │      Reading    → handle_read():  read() until EAGAIN → input_buffer → HttpParser::parse()
+          │                     Incomplete → stay Reading     Malformed / > 1 MiB → 400
+          │                     Complete   → Router → handler → output_buffer → state Writing
+          │      Writing    → handle_write(): write() from bytes_written until EAGAIN or done
+          │                     done / client gone (EPIPE, ECONNRESET) → state Closed
+          │                   │
+          │                   ▼ 4. erase every Closed Connection (its Socket destructor closes the fd)
+          └───────────────────┘
+
+   std::map<int, Connection>   one entry per client: socket, input_buffer, output_buffer,
+                               bytes_written, state (Reading → Writing → Closed)
+```
+
+- **No thread per client.** A client's progress lives in its `Connection`, not on a thread's stack, so one thread can switch between thousands of half-finished requests.
+- **Never wait on one client.** Every socket is non-blocking: `read()`/`write()`/`accept()` return `EAGAIN` instead of waiting, and the loop moves on.
+- **Never spin.** `poll()` sleeps until the kernel says which sockets are ready. `POLLOUT` is asked for only while there is something to write, and the listening socket is left out while `accept()` can't succeed. Both are things that are always "ready", which would make `poll()` return at once, forever.
+- **The catch:** the one thread also runs every handler, so a handler that blocks (sleep, heavy computation) freezes every client. That's why `/slow` doesn't sleep in this mode.
+
+## Architecture (Month 2): `./build/pulse 8080`
 
 ```
                          Main thread  (TcpServer::run)
@@ -130,6 +170,8 @@ Everything a worker touches, and why it's safe:
 | `close()` | Releases the fd. Done by `Socket`'s destructor (RAII), on every exit path |
 | `clone()` | Creates each worker thread (called for us by `std::thread` → `pthread_create`) |
 | `signal(SIGPIPE, SIG_IGN)` | Makes writing to a vanished client return an error instead of killing the whole process |
+| `fcntl(F_GETFL / F_SETFL, O_NONBLOCK)` | Month 3: makes a socket non-blocking: `read`/`write`/`accept` return `EAGAIN` instead of waiting |
+| `poll()` | Month 3: sleeps until at least one of the listed sockets is ready, then says which (`revents`) |
 
 ## Deliberate simplifications
 
@@ -140,6 +182,9 @@ These are decisions, not gaps that were missed:
 - **`Connection: close` on every response.** No keep-alive or pipelining: one request per connection.
 - **A 1 MiB cap on a request** (`kMaxRequestSize`), so one client can't grow memory without limit.
 - **No TLS, no HTTP/2, no database, nothing distributed.** Later-month territory.
+- **Month 3: no idle timeout.** A client that connects and never sends anything keeps its fd forever. It costs no CPU, but enough of them could use up the fd limit.
+- **Month 3: one thread runs every handler.** Slow or heavy handler work freezes the loop. Worker threads for that are Month 5.
+- **Month 3: `poll()`, not `epoll`.** Each round hands the kernel the whole list of connections. That's fine for idle connections, but costly when many are open *and* traffic flows (see Results). `epoll` is Month 4.
 
 ## Results
 
@@ -178,4 +223,26 @@ All numbers were measured on one laptop (Ryzen 5 5600H, 6 cores / 12 threads, Pu
 
 **In one line:** Month 2 didn't make Pulse faster. It made Pulse **not get stuck**, at the price of a thread per connection. Months 3–5 aim to keep the first without paying the second.
 
-Full details and raw data: [`Month2/Week2/notes.html`](Month2/Week2/notes.html), [`Month2/Week3/notes.html`](Month2/Week3/notes.html), [`Month2/Week4/notes.html`](Month2/Week4/notes.html). The Month 1 baseline: [`Month1/Week4/test_explain.html`](Month1/Week4/test_explain.html).
+### Month 3: one thread, `poll()` event loop
+
+All numbers are from one session (2026-11-27), Release builds, logs to `/dev/null`.
+
+| | Month 1 | Month 2 | Month 3 (`poll`) |
+|---|---|---|---|
+| `/hello` while a silent client is connected | **never answered** (timed out) | 1.6 ms | **0.8 ms** |
+| Threads at 2,000 idle clients | – | 2,001 | **1** |
+| Open fds at 2,000 idle clients | – | 2,005 | 2,005 (one per client, same as Month 2) |
+| Whole-system memory per idle client | – | ~48 KB | **~5–7 KB** |
+| CPU while 2,000 clients are idle | – | 0% | **0%** (Week 2's busy loop: 99.7%) |
+| Most idle clients | 1 | **~4,280** (thread limit: the session's cgroup `pids.max` = 4,288) | fd limit (`ulimit -n` 10,240) |
+| `/hello` req/s, one `ab` (`ab` at 99% CPU) | ~5,400 | ~3,700 | ~4,300 |
+| `/hello` req/s, three `ab`s at once (the server's real limit) | ~7,700 (1 core full) | ~7,400 | ~7,300 (1 core full) |
+| Slowest request, 200 clients at once | **~1,070 ms** (listen queue overflow) | 65–105 ms | **53–70 ms** |
+| `/hello` time with 0 / 2,000 / 5,000 idle clients connected | – | 0.75 / 0.81 ms / (crashed) | 0.58 / **3.2 / 11.7 ms** |
+
+- **Month 3 kept Month 2's "nobody gets stuck" and dropped the thread per client.** Memory per idle client went from ~48 KB to ~5–7 KB, with one thread no matter how many clients.
+- **It is not faster for quick requests.** All three top out around 7,300–7,800 req/s on `/hello`. Month 1 and Month 3 are each limited by their one thread.
+- **Its weak spot is `poll()` itself.** Each request takes 2 `poll()` calls, and each call makes the kernel check *every* connection. With 5,000 idle clients connected, Pulse spent **~11 ms of CPU per request, 95% of it inside the kernel**. That's the reason for Month 4 (`epoll`).
+- **Running out of fds used to send `poll()` into a 100% CPU spin** (the waiting client keeps the listening socket "ready"). It's fixed by leaving the listening socket out of the `poll()` list until an fd is free: 0% CPU, one retry per second.
+
+Full details and raw data: [`Month3/Week3/notes.html`](Month3/Week3/notes.html), [`Month3/Week4/notes.html`](Month3/Week4/notes.html), [`Month2/Week2/notes.html`](Month2/Week2/notes.html), [`Month2/Week3/notes.html`](Month2/Week3/notes.html), [`Month2/Week4/notes.html`](Month2/Week4/notes.html). The Month 1 baseline: [`Month1/Week4/test_explain.html`](Month1/Week4/test_explain.html).

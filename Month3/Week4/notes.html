@@ -1,0 +1,1579 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Pulse Month 3 Week 4</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+    /* CSS for syntax highlighting */
+    pre > code.sourceCode { white-space: pre; position: relative; }
+    pre > code.sourceCode > span { line-height: 1.25; }
+    pre > code.sourceCode > span:empty { height: 1.2em; }
+    .sourceCode { overflow: visible; }
+    code.sourceCode > span { color: inherit; text-decoration: inherit; }
+    div.sourceCode { margin: 1em 0; }
+    pre.sourceCode { margin: 0; }
+    @media screen {
+    div.sourceCode { overflow: auto; }
+    }
+    @media print {
+    pre > code.sourceCode { white-space: pre-wrap; }
+    pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
+    }
+    pre.numberSource code
+      { counter-reset: source-line 0; }
+    pre.numberSource code > span
+      { position: relative; left: -4em; counter-increment: source-line; }
+    pre.numberSource code > span > a:first-child::before
+      { content: counter(source-line);
+        position: relative; left: -1em; text-align: right; vertical-align: baseline;
+        border: none; display: inline-block;
+        -webkit-touch-callout: none; -webkit-user-select: none;
+        -khtml-user-select: none; -moz-user-select: none;
+        -ms-user-select: none; user-select: none;
+        padding: 0 4px; width: 4em;
+        color: #aaaaaa;
+      }
+    pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+    div.sourceCode
+      {   }
+    @media screen {
+    pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+    }
+    code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+    code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+    code span.at { color: #7d9029; } /* Attribute */
+    code span.bn { color: #40a070; } /* BaseN */
+    code span.bu { color: #008000; } /* BuiltIn */
+    code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+    code span.ch { color: #4070a0; } /* Char */
+    code span.cn { color: #880000; } /* Constant */
+    code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+    code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+    code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+    code span.dt { color: #902000; } /* DataType */
+    code span.dv { color: #40a070; } /* DecVal */
+    code span.er { color: #ff0000; font-weight: bold; } /* Error */
+    code span.ex { } /* Extension */
+    code span.fl { color: #40a070; } /* Float */
+    code span.fu { color: #06287e; } /* Function */
+    code span.im { color: #008000; font-weight: bold; } /* Import */
+    code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+    code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+    code span.op { color: #666666; } /* Operator */
+    code span.ot { color: #007020; } /* Other */
+    code span.pp { color: #bc7a00; } /* Preprocessor */
+    code span.sc { color: #4070a0; } /* SpecialChar */
+    code span.ss { color: #bb6688; } /* SpecialString */
+    code span.st { color: #4070a0; } /* String */
+    code span.va { color: #19177c; } /* Variable */
+    code span.vs { color: #4070a0; } /* VerbatimString */
+    code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+  </style>
+  <style>
+      @page { margin: 1in; }
+      body {
+        font-family: -apple-system, "Segoe UI", Calibri, Arial, sans-serif;
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 2em 1em;
+        line-height: 1.55;
+        color: #1a1a1a;
+        font-size: 15px;
+      }
+      h1 { font-size: 1.7em; border-bottom: 2px solid #333; padding-bottom: 0.2em; margin-top: 1.6em; }
+      h2 { font-size: 1.3em; border-bottom: 1px solid #ccc; padding-bottom: 0.15em; margin-top: 1.4em; }
+      h3 { font-size: 1.08em; margin-top: 1.2em; }
+      pre {
+        background: #f4f4f4;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        padding: 0.8em 1em;
+        overflow-x: auto;
+        font-size: 0.85em;
+      }
+      code {
+        background: #f0f0f0;
+        padding: 0.1em 0.3em;
+        border-radius: 3px;
+        font-size: 0.9em;
+      }
+      pre code { background: none; padding: 0; }
+      table { border-collapse: collapse; margin: 1em 0; }
+      th, td { border: 1px solid #ccc; padding: 0.4em 0.8em; }
+      blockquote { border-left: 3px solid #999; margin-left: 0; padding-left: 1em; color: #444; }
+      #TOC { background: #f9f9f9; border: 1px solid #ddd; padding: 1em 1.5em; border-radius: 4px; }
+      hr { border: none; border-top: 1px solid #ccc; margin: 2em 0; }
+      .analogy {
+        background: #eef6ff;
+        border-left: 4px solid #3b82f6;
+        padding: 0.7em 1.1em;
+        margin: 1em 0;
+        border-radius: 0 4px 4px 0;
+      }
+      .example {
+        background: #f6fff0;
+        border-left: 4px solid #4caf50;
+        padding: 0.7em 1.1em;
+        margin: 1em 0;
+        border-radius: 0 4px 4px 0;
+      }
+      .analogy p:first-child, .example p:first-child { margin-top: 0; }
+      .analogy p:last-child, .example p:last-child { margin-bottom: 0; }
+  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Pulse — Month 3, Week 4: Experiments &amp;
+Results</h1>
+</header>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#what-we-built-this-week"
+id="toc-what-we-built-this-week">What we built this week</a></li>
+<li><a href="#how-to-run-the-tests-yourself"
+id="toc-how-to-run-the-tests-yourself">How to run the tests
+yourself</a></li>
+<li><a href="#experiment-a-idle-connection-scaling-month-2-vs-month-3"
+id="toc-experiment-a-idle-connection-scaling-month-2-vs-month-3">Experiment
+A — Idle connection scaling, Month 2 vs Month 3</a>
+<ul>
+<li><a href="#why-we-run-this" id="toc-why-we-run-this">Why we run
+this</a></li>
+<li><a href="#what-we-saw" id="toc-what-we-saw">What we saw</a></li>
+<li><a href="#what-it-means" id="toc-what-it-means">What it
+means</a></li>
+</ul></li>
+<li><a href="#experiment-b-responsiveness-with-many-idle-clients"
+id="toc-experiment-b-responsiveness-with-many-idle-clients">Experiment B
+— Responsiveness with many idle clients</a>
+<ul>
+<li><a href="#why-we-run-this-1" id="toc-why-we-run-this-1">Why we run
+this</a></li>
+<li><a href="#how" id="toc-how">How</a></li>
+<li><a href="#what-we-saw-1" id="toc-what-we-saw-1">What we saw</a></li>
+<li><a href="#what-it-means-1" id="toc-what-it-means-1">What it
+means</a></li>
+</ul></li>
+<li><a href="#experiment-c-throughput-month-1-vs-month-2-vs-month-3"
+id="toc-experiment-c-throughput-month-1-vs-month-2-vs-month-3">Experiment
+C — Throughput: Month 1 vs Month 2 vs Month 3</a>
+<ul>
+<li><a href="#why-we-run-this-2" id="toc-why-we-run-this-2">Why we run
+this</a></li>
+<li><a href="#how-1" id="toc-how-1">How</a></li>
+<li><a href="#what-we-saw-2" id="toc-what-we-saw-2">What we saw</a></li>
+<li><a href="#what-it-means-2" id="toc-what-it-means-2">What it
+means</a></li>
+</ul></li>
+<li><a
+href="#experiment-d-descriptors-the-emfile-trap-and-misbehaving-clients"
+id="toc-experiment-d-descriptors-the-emfile-trap-and-misbehaving-clients">Experiment
+D — Descriptors, the EMFILE trap, and misbehaving clients</a>
+<ul>
+<li><a href="#why-we-run-this-3" id="toc-why-we-run-this-3">Why we run
+this</a></li>
+<li><a href="#d1-descriptor-behavior" id="toc-d1-descriptor-behavior">D1
+— Descriptor behavior</a></li>
+<li><a href="#d2-the-emfile-trap-before-and-after-the-fix"
+id="toc-d2-the-emfile-trap-before-and-after-the-fix">D2 — The EMFILE
+trap, before and after the fix</a></li>
+<li><a href="#d3-misbehaving-clients-edge_cases.py"
+id="toc-d3-misbehaving-clients-edge_cases.py">D3 — Misbehaving clients
+(<code>edge_cases.py</code>)</a></li>
+</ul></li>
+<li><a href="#experiment-e-select-vs-poll"
+id="toc-experiment-e-select-vs-poll">Experiment E —
+<code>select()</code> vs <code>poll()</code></a>
+<ul>
+<li><a href="#why-we-run-this-4" id="toc-why-we-run-this-4">Why we run
+this</a></li>
+<li><a href="#what-we-saw-3" id="toc-what-we-saw-3">What we saw</a></li>
+<li><a href="#what-it-means-3" id="toc-what-it-means-3">What it
+means</a></li>
+</ul></li>
+<li><a href="#month-3-report-the-specs-section-10-table-measured"
+id="toc-month-3-report-the-specs-section-10-table-measured">Month 3
+report (the spec’s section 10 table, measured)</a></li>
+<li><a href="#week-4-summary" id="toc-week-4-summary">Week 4
+summary</a></li>
+</ul>
+</nav>
+<style>
+details { background:#fafafa; border:1px solid #ddd; border-radius:6px; padding:0.3em 1.2em 1em; margin:1.2em 0; }
+summary { cursor:pointer; font-weight:600; padding:0.6em 0; }
+.key { background:#fff8e1; border-left:4px solid #f0c040; padding:0.8em 1.2em; margin:1.2em 0; }
+</style>
+<div class="key">
+<p><b>The week in four lines:</b><br> 1. <b>Fixed a real bug:</b>
+running out of fds sent Pulse into a <b>100% CPU</b> busy loop. Now it
+stays at <b>0%</b> (Exp D).<br> 2. <b>Month 3 is not faster than Month
+1:</b> all three servers top out at ~7,300–7,800 <code>/hello</code>/s.
+Month 3’s win is <b>1 thread and ~6 KB per client</b> (Exp A, C).<br> 3.
+<b>Found <code>poll()</code>’s limit in numbers:</b> with 5,000 idle
+clients connected, each request costs <b>~11 ms of CPU, 95% of it in the
+kernel</b>. That’s the reason for <code>epoll</code> (Exp B).<br> 4.
+<b><code>select()</code> can’t even hold Pulse’s fds:</b> fd 1500 →
+killed by glibc, or silent memory corruption (Exp E).</p>
+</div>
+<h1 id="what-we-built-this-week">What we built this week</h1>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>File</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a
+href="../../src/event_loop_server.cpp">src/event_loop_server.cpp</a>, <a
+href="../../include/event_loop_server.hpp">include/event_loop_server.hpp</a></td>
+<td><strong>The EMFILE fix:</strong> new <code>door_paused_</code>. When
+<code>accept()</code> fails (no free fd), the door is asked about
+<strong>nothing</strong> (<code>events = 0</code>) and
+<code>poll()</code> gets a 1 s timeout. The door is watched again when a
+connection closes or the second is up</td>
+</tr>
+<tr>
+<td><code>Month3/Week4/emfile_trap.py</code></td>
+<td>Exp D: overloads a Pulse started with <code>ulimit -n 64</code>, and
+measures CPU, sleeps/s and state</td>
+</tr>
+<tr>
+<td><code>Month3/Week4/edge_cases.py</code></td>
+<td>Exp D: 11 misbehaving clients (vanish at every stage, garbage, too
+big, 404, 405), each followed by a normal <code>/hello</code>, then an
+fd-leak check</td>
+</tr>
+<tr>
+<td><code>Month3/Week4/responsiveness.py</code></td>
+<td>Exp B: holds N idle clients, times 3,000 <code>/hello</code>s one by
+one, and measures Pulse’s CPU per request (our code vs kernel)</td>
+</tr>
+<tr>
+<td><code>Month3/Week4/select_experiment.cpp</code></td>
+<td>Exp E: standalone <code>select()</code> vs <code>poll()</code> and
+the 1,024 wall. Not part of Pulse</td>
+</tr>
+<tr>
+<td><a href="../../README.md">README.md</a></td>
+<td>Month 3 = done: architecture diagram, syscalls, known limits,
+results table</td>
+</tr>
+</tbody>
+</table>
+<p>Unchanged: <code>Month2/Week4/hold_connections.py</code> (Exp A),
+<code>Month2/Week4/bench.sh</code> (Exp C).</p>
+<p><strong>How these were run:</strong> all on 2026-11-27, in one
+sitting. Release builds of the current code (<code>~/pw3/build</code>)
+and of Month 1 (commit <code>dc0ce76</code>). For the “before” side of
+the EMFILE test, a copy of the Week 3 binary (<code>~/pw3/w3bin</code>)
+was used. Logs went to <code>/dev/null</code> unless stated.</p>
+<hr />
+<h1 id="how-to-run-the-tests-yourself">How to run the tests
+yourself</h1>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">cmake</span> <span class="at">-S</span> . <span class="at">-B</span> build <span class="at">-DCMAKE_BUILD_TYPE</span><span class="op">=</span>Release <span class="kw">&amp;&amp;</span> <span class="fu">cmake</span> <span class="at">--build</span> build</span></code></pre></div>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Exp</th>
+<th>T1: Pulse</th>
+<th>T2: client</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td><code>./build/pulse 8080 &gt; /dev/null 2&gt;&amp;1</code>, then
+again with <code>loop</code></td>
+<td><code>python3 Month2/Week4/hold_connections.py --counts 100 500 1000 2000</code></td>
+</tr>
+<tr>
+<td>B</td>
+<td>same two servers</td>
+<td><code>python3 Month3/Week4/responsiveness.py --idle 0 1000 2000 5000</code></td>
+</tr>
+<tr>
+<td>C</td>
+<td>Month 1, Month 2, Month 3 (<code>loop</code>), one after
+another</td>
+<td><code>bash Month2/Week4/bench.sh month3 8080 20000 1 10 50 100 200</code>
+(label = which server)</td>
+</tr>
+<tr>
+<td>D</td>
+<td><code>(ulimit -n 64; exec ./build/pulse 8080 loop &gt; /tmp/pulse.log 2&gt;&amp;1)</code></td>
+<td><code>python3 Month3/Week4/emfile_trap.py</code>, then (normal
+Pulse) <code>python3 Month3/Week4/edge_cases.py</code></td>
+</tr>
+<tr>
+<td>E</td>
+<td>–</td>
+<td><code>g++ -std=c++17 -O2 Month3/Week4/select_experiment.cpp -o sel &amp;&amp; ./sel</code>
+(and again with <code>-U_FORTIFY_SOURCE</code>)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h1
+id="experiment-a-idle-connection-scaling-month-2-vs-month-3">Experiment
+A — Idle connection scaling, Month 2 vs Month 3</h1>
+<h3 id="why-we-run-this">Why we run this</h3>
+<p>Week 3 measured this once. The spec wants it in the final Month 3
+report, measured again <strong>in the same session</strong> as the
+benchmark. It also checks the spec’s warning: <em>“Do not assume memory
+usage is zero or that file descriptors disappear.”</em></p>
+<h3 id="what-we-saw">What we saw</h3>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+</colgroup>
+<thead>
+<tr>
+<th>Idle clients</th>
+<th>Month 2 threads</th>
+<th>Month 3 threads</th>
+<th>fds (both)</th>
+<th>Month 2 memory / client</th>
+<th>Month 3 memory / client</th>
+<th>CPU (both)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>100</td>
+<td>101</td>
+<td><strong>1</strong></td>
+<td>105</td>
+<td>–</td>
+<td>4.8 KB</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>500</td>
+<td>501</td>
+<td><strong>1</strong></td>
+<td>505</td>
+<td>44.5 KB</td>
+<td>7.0 KB</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>1,000</td>
+<td>1,001</td>
+<td><strong>1</strong></td>
+<td>1,005</td>
+<td>48.3 KB</td>
+<td>5.3 KB</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>2,000</td>
+<td>2,001</td>
+<td><strong>1</strong></td>
+<td>2,005</td>
+<td>49.7 KB</td>
+<td>7.2 KB</td>
+<td>0%</td>
+</tr>
+</tbody>
+</table>
+<p>(Memory = whole-system MemAvailable used per client. Pulse’s own
+VmRSS: Month 2 ~11.5 KB/client, Month 3 ~0.1 KB.)</p>
+<h3 id="what-it-means">What it means</h3>
+<ul>
+<li><strong>The same picture as Week 3, so it’s repeatable:</strong> 1
+thread instead of N+1, and ~5–7 KB per client instead of ~45–50 KB.</li>
+<li><strong>fds don’t disappear.</strong> Exactly 1 per client in both
+servers. A non-blocking socket is still a socket.</li>
+<li><strong>Memory isn’t zero either.</strong> The ~6 KB that’s left is
+the kernel’s own socket bookkeeping. Pulse’s <code>Connection</code>
+adds only ~0.1 KB.</li>
+<li>Everything went back to the BEFORE numbers afterwards (raw output),
+so there are no leaks.</li>
+</ul>
+<details>
+<summary>
+Raw output
+</summary>
+<pre class="text"><code>################ EXPERIMENT A — month2
+===== N = 500 held connections =====
+threads                    1         501           1             500       1.0
+open fds                   5         505           5             500       1.0
+VmRSS kB                4728       10360        5208            5632      11.3 kB
+MemAvailable kB      3195064     3172816     3193764          -22248      44.5 kB used
+Pulse CPU while all 500 were idle: 0.0%  (100% = one whole core)
+===== N = 1000 held connections =====
+threads                    1        1001           1            1000       1.0
+open fds                   5        1005           5            1000       1.0
+VmRSS kB                5208       16344        5404           11136      11.1 kB
+MemAvailable kB      3193764     3145488     3195620          -48276      48.3 kB used
+Pulse CPU while all 1000 were idle: 0.0%  (100% = one whole core)
+===== N = 2000 held connections =====
+threads                    1        2001           1            2000       1.0
+open fds                   5        2005           5            2000       1.0
+VmRSS kB                5404       28316        5596           22912      11.5 kB
+MemAvailable kB      3195620     3096296     3191436          -99324      49.7 kB used
+Pulse CPU while all 2000 were idle: 0.0%  (100% = one whole core)
+(the N = 100 block scrolled off the terminal)
+
+################ EXPERIMENT A — loop
+===== N = 100 held connections =====
+threads                    1           1           1               0       0.0
+open fds                   5         105           5             100       1.0
+VmRSS kB                3840        3840        3840               0       0.0 kB
+MemAvailable kB      3196580     3196104     3195824            -476       4.8 kB used
+Pulse CPU while all 100 were idle: 0.0%  (100% = one whole core)
+===== N = 500 held connections =====
+threads                    1           1           1               0       0.0
+open fds                   5         505           5             500       1.0
+VmRSS kB                3840        3968        3968             128       0.3 kB
+MemAvailable kB      3195824     3192332     3194500           -3492       7.0 kB used
+Pulse CPU while all 500 were idle: 0.0%  (100% = one whole core)
+===== N = 1000 held connections =====
+threads                    1           1           1               0       0.0
+open fds                   5        1005           5            1000       1.0
+VmRSS kB                3968        3968        3968               0       0.0 kB
+MemAvailable kB      3194500     3189228     3197232           -5272       5.3 kB used
+Pulse CPU while all 1000 were idle: 0.0%  (100% = one whole core)
+===== N = 2000 held connections =====
+threads                    1           1           1               0       0.0
+open fds                   5        2005           5            2000       1.0
+VmRSS kB                3968        4096        4096             128       0.1 kB
+MemAvailable kB      3197232     3182892     3195200          -14340       7.2 kB used
+Pulse CPU while all 2000 were idle: 0.0%  (100% = one whole core)</code></pre>
+</details>
+<hr />
+<h1 id="experiment-b-responsiveness-with-many-idle-clients">Experiment B
+— Responsiveness with many idle clients</h1>
+<h3 id="why-we-run-this-1">Why we run this</h3>
+<p>The Week 4 doc, Part 4, made a prediction: every <code>poll()</code>
+round makes the kernel check <strong>every</strong> connection, even
+when only one is active. Idle clients cost 0% CPU while
+<strong>nothing</strong> happens (Exp A). <strong>But what do they cost
+when traffic is flowing?</strong> If the prediction is right, each
+<code>/hello</code> should cost Month 3 more CPU and more time the more
+idle clients are connected. Month 2 should not care, because its idle
+threads are just asleep.</p>
+<h3 id="how">How</h3>
+<p><code>responsiveness.py</code>: hold N idle clients, then send 3,000
+<code>/hello</code>s <strong>one at a time</strong>, timing each, and
+read Pulse’s CPU time before and after. In a second run the CPU is split
+into <em>user</em> (Pulse’s own code) and <em>kernel</em> (syscalls).
+Last, <code>strace -c</code> counted the syscalls per request.</p>
+<h3 id="what-we-saw-1">What we saw</h3>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+</colgroup>
+<thead>
+<tr>
+<th>Idle clients connected</th>
+<th>Month 2: <code>/hello</code> p50</th>
+<th>Month 2: CPU / request</th>
+<th>Month 3: <code>/hello</code> p50</th>
+<th>Month 3: CPU / request</th>
+<th>of which in the kernel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>0.75 ms</td>
+<td>0.21 ms</td>
+<td><strong>0.58 ms</strong></td>
+<td>0.28 ms</td>
+<td>0.24 ms</td>
+</tr>
+<tr>
+<td>1,000</td>
+<td>0.80 ms</td>
+<td>0.26 ms</td>
+<td>1.67 ms</td>
+<td>1.72 ms</td>
+<td>–</td>
+</tr>
+<tr>
+<td>2,000</td>
+<td>0.81 ms</td>
+<td>0.26 ms</td>
+<td><strong>3.22 ms</strong></td>
+<td><strong>3.28 ms</strong></td>
+<td>3.13 ms (95%)</td>
+</tr>
+<tr>
+<td>5,000</td>
+<td><strong>crashed: couldn’t create threads</strong></td>
+<td>–</td>
+<td><strong>11.7 ms</strong></td>
+<td><strong>11.8 ms</strong></td>
+<td>11.2 ms (95%)</td>
+</tr>
+</tbody>
+</table>
+<p><code>strace</code> with 2,000 idle clients: <strong>2
+<code>poll()</code> calls per <code>/hello</code></strong> (1,000 extra
+<code>poll()</code> calls for 500 requests).</p>
+<h3 id="what-it-means-1">What it means</h3>
+<ul>
+<li><strong>The prediction was right, and the effect is big.</strong>
+Month 3’s CPU per request grew almost in a straight line with the number
+of idle clients: 0.28 → 1.7 → 3.3 → 11.8 ms. At 5,000 idle clients Pulse
+could only serve <strong>~85 <code>/hello</code>/s</strong>, one at a
+time, using a whole core.</li>
+<li><strong>It’s the kernel, not our code.</strong> 95% of that time is
+<em>kernel</em> time. Our own code rebuilding the 5,000-entry list costs
+only ~0.6 ms. Each <code>/hello</code> takes 2 <code>poll()</code>
+rounds:
+<ol type="1">
+<li>one to see the door is ready;</li>
+<li>one to see the request arrived.</li>
+</ol>
+In each round the kernel goes through all 5,001 sockets: looks each one
+up, asks it “ready?”, and hooks Pulse onto its wait list, then unhooks
+all 5,001 when Pulse wakes up. That’s about <strong>1 µs per socket per
+round</strong>.</li>
+<li><strong>Month 2 doesn’t care how many idle clients there
+are</strong> (0.75 → 0.81 ms). Its idle threads are asleep in their own
+<code>read()</code>, and nobody looks at them.</li>
+<li><strong>…until it runs out of threads.</strong> At 5,000 Month 2
+failed:
+<code>could not start a thread for this connection: Resource temporarily unavailable</code>
+×724. The limit wasn’t fds or memory. It was the cgroup’s
+<strong><code>pids.max</code> = 4,288</strong> tasks (threads count as
+tasks) for the way these tests were launched. (In your own terminal the
+cap is the user’s <code>pids.max</code> = 9,433.)</li>
+<li><strong>So both designs have a ceiling, for different
+reasons:</strong> Month 2 runs out of threads, and Month 3 gets slower
+the more connections are open. Month 4’s <code>epoll</code> is built for
+exactly this. It registers each socket once and returns only the ready
+ones, so the cost per round no longer depends on how many idle clients
+there are.</li>
+</ul>
+<details>
+<summary>
+Raw output
+</summary>
+<pre class="text"><code>################ EXPERIMENT B — month2
+Pulse PID 4123, port 8080, 3000 sequential GET /hello per row
+  idle  threads   p50 ms   p99 ms   max ms    req/s  Pulse CPU/request  wrong
+     0        1    0.746    1.131     1.70     1465           210.0 us      0
+  1000     1001    0.797    1.177    17.25     1211           263.3 us      0
+  2000     2001    0.805    1.121     1.84     1216           256.7 us      0
+Traceback (most recent call last):
+  ...
+ConnectionResetError: [Errno 104] Connection reset by peer        &lt;- at 5000 idle
+
+######## Month 2 at 5000 again, log kept
+    724 could not start a thread for this connection: Resource temporarily unavailable — dropping it
+limits:  ulimit -n 10240 | threads-max 28587 | cgroup /init.scope pids.max: 4288 | user-1000.slice pids.max: 9433
+
+################ EXPERIMENT B — loop
+  idle  threads   p50 ms   p99 ms   max ms    req/s  Pulse CPU/request  wrong
+     0        1    0.579    1.022     2.00     1627           276.7 us      0
+  1000        1    1.668    2.546    14.44      576          1720.0 us      0
+  2000        1    3.220    4.351     8.50      304          3280.0 us      0
+  5000        1   10.338   16.060    34.96       93         10803.3 us      0
+
+######## loop, user vs kernel split (1000 requests per row)
+  idle  threads   p50 ms   p99 ms   max ms    req/s  CPU per request (user = our code, kernel = syscalls)
+     0        1    0.560    1.024     2.44     1679       290 us =    50 user +   240 kernel
+  2000        1    3.238    4.241     4.77      304      3290 us =   160 user +  3130 kernel
+  5000        1   11.709   15.648    25.03       85     11790 us =   590 user + 11200 kernel
+
+######## strace -c, Pulse started under strace (attaching is blocked here), 2000 idle
+===== 2000 idle + 0 requests
+ calls  syscall
+  4002  fcntl
+  2014  accept   (14 errors = EAGAIN)
+  1141  read
+    17  poll
+===== 2000 idle + 500 requests
+  1017  poll        &lt;- 1000 more = 2 per request (~1 ms each under strace)
+  5002  fcntl
+  3014  accept   (514 errors = EAGAIN: &quot;nobody else waiting&quot;)
+  2264  read     (500 errors = EAGAIN after each request)</code></pre>
+</details>
+<hr />
+<h1
+id="experiment-c-throughput-month-1-vs-month-2-vs-month-3">Experiment C
+— Throughput: Month 1 vs Month 2 vs Month 3</h1>
+<h3 id="why-we-run-this-2">Why we run this</h3>
+<p>The spec’s benchmark, and the Week 4 doc’s question: <strong>for
+quick <code>/hello</code>s, where does Month 3 land?</strong> Month 1
+does no extra work. Month 2 creates a thread per request. Month 3 does
+<code>poll()</code> rounds, <code>fcntl</code>, and map inserts and
+erases. It also asks whether the number we see is
+<strong>Pulse’s</strong> limit or
+<strong><code>ab</code>’s</strong>.</p>
+<h3 id="how-1">How</h3>
+<ol type="1">
+<li><code>bench.sh</code> (<code>ab -n 20000</code>, 5 concurrency
+levels): Month 1 → 2 → 3, then the whole round again.</li>
+<li>Because <code>ab</code> showed 99% CPU, a second test ran <strong>3
+<code>ab</code>s at the same time</strong> (<code>-c 30</code> each)
+against each server, twice, to take the load tool out of the way.</li>
+</ol>
+<h3 id="what-we-saw-2">What we saw</h3>
+<p><strong>One <code>ab</code></strong> (round 2; round 1 within
+±5%):</p>
+<table>
+<thead>
+<tr>
+<th>Clients at once</th>
+<th>1</th>
+<th>10</th>
+<th>50</th>
+<th>100</th>
+<th>200</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Month 1 req/s</td>
+<td>2,000</td>
+<td>4,624</td>
+<td>5,427</td>
+<td>5,497</td>
+<td>5,476</td>
+</tr>
+<tr>
+<td>Month 2 req/s</td>
+<td>1,452</td>
+<td>3,134</td>
+<td>3,701</td>
+<td>3,715</td>
+<td>3,684</td>
+</tr>
+<tr>
+<td>Month 3 req/s</td>
+<td>1,787</td>
+<td>4,214</td>
+<td>4,247</td>
+<td>4,303</td>
+<td>4,762</td>
+</tr>
+<tr>
+<td><code>ab</code>’s own CPU</td>
+<td>51–71%</td>
+<td><strong>98–99%</strong></td>
+<td>98–99%</td>
+<td>98–99%</td>
+<td>98–99%</td>
+</tr>
+<tr>
+<td>Month 1 slowest</td>
+<td>17 ms</td>
+<td>4 ms</td>
+<td>13 ms</td>
+<td>41 ms</td>
+<td><strong>1,067 ms</strong></td>
+</tr>
+<tr>
+<td>Month 2 slowest</td>
+<td>2 ms</td>
+<td>17 ms</td>
+<td>29 ms</td>
+<td>42 ms</td>
+<td>105 ms</td>
+</tr>
+<tr>
+<td>Month 3 slowest</td>
+<td>2 ms</td>
+<td>4 ms</td>
+<td>17 ms</td>
+<td>30 ms</td>
+<td><strong>53 ms</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Three <code>ab</code>s at once</strong> (two runs each):</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th></th>
+<th>Combined req/s</th>
+<th>Pulse CPU</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Month 1</td>
+<td><strong>7,669 / 7,805</strong></td>
+<td>98% (its one core is full)</td>
+</tr>
+<tr>
+<td>Month 2</td>
+<td>7,403 / 7,448</td>
+<td>108% (many threads, but the main thread’s accept loop limits
+it)</td>
+</tr>
+<tr>
+<td>Month 3</td>
+<td>7,358 / 7,179</td>
+<td>98% (its one core is full)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="what-it-means-2">What it means</h3>
+<ul>
+<li><strong>With one <code>ab</code>, the table mostly measures
+<code>ab</code>.</strong> At 99% CPU it can’t send faster, so the
+differences come from how much work each server makes <code>ab</code>
+wait for. Month 1 looked 25% faster than Month 3, and that’s
+misleading.</li>
+<li><strong>With the load tool out of the way, all three land within
+~7%: about 7,200–7,800 req/s.</strong> Month 1 and Month 3 are each
+limited by <strong>one full core</strong>. Month 3 does a bit more per
+request: 2 <code>poll()</code> rounds, 2 <code>fcntl</code> calls, and
+an extra <code>EAGAIN</code> from <code>read</code> and
+<code>accept</code> (Exp B’s <code>strace</code>). So it’s slightly
+slower than Month 1. <strong>Month 3 is not a speed
+upgrade.</strong></li>
+<li><strong>Month 3 never makes anyone wait seconds.</strong> At 200
+clients, Month 1’s slowest request took <strong>1,067 ms</strong>: its
+one thread was busy, the listen queue overflowed, and a client had to
+retry its connection a second later. Month 3 accepts <em>everyone
+waiting</em> every round (<code>accept</code> until
+<code>EAGAIN</code>), so its slowest was 53–70 ms.</li>
+<li><strong>Month 2 is the slowest with one <code>ab</code></strong>
+because it creates and destroys a thread for every request. That’s
+~19,000 context switches/s, against ~6,500 for Month 3.</li>
+<li>This matches the spec: <em>“Do not optimize just to increase
+requests per second.”</em> Month 3’s win is <strong>resources</strong>
+(Exp A), not speed.</li>
+</ul>
+<details>
+<summary>
+Raw output: bench.sh, both rounds
+</summary>
+<pre class="text"><code>################ ROUND 1
+label        c     req/s   p50   p95   p99    max failed   main%   proc%  peakThr   peakRSS      cs/s    ab%
+month1       1    2026.3     0     1     1      7      0     45%     45%        1      3840     10611    72%
+month1      10    4558.8     2     3     3     12      0     47%     47%        1      3840      3988    99%
+month1      50    5174.3     9    12    15     23      0     44%     44%        1      3840      1619    98%
+month1     100    5124.4    19    24    27     32      0     41%     41%        1      3840      1253    98%
+month1     200    5449.2    31    38    41   1075      0     42%     42%        1      3840      1130    98%
+month2       1    1424.1     1     1     1     18      0     26%     28%        2      4096     10603    51%
+month2      10    3155.3     3     4     4     21      0     50%     86%       10      4472     18269    99%
+month2      50    3670.7    13    15    16     28      0     61%    113%       41      5200     19755    99%
+month2     100    3667.1    27    30    31     33      0     63%    117%       86      5748     19471    99%
+month2     200    3687.4    54    59    60     65      0     64%    118%      178      6624     19208    99%
+month3       1    1776.5     0     1     1      4      0     49%     49%        1      3840      8602    63%
+month3      10    4239.0     2     3     3      7      0     62%     62%        1      3840      6514    98%
+month3      50    4226.0    12    13    15     17      0     61%     61%        1      3840      6563    99%
+month3     100    4306.6    23    26    27     30      0     67%     67%        1      3840      6537    99%
+month3     200    4791.1    41    47    62     70      0     80%     80%        1      3840      4750    99%
+################ ROUND 2
+month1       1    2000.3     0     1     1     17      0     44%     44%        1      3840     10121    71%
+month1      10    4623.8     2     3     3      4      0     47%     47%        1      3840      3980    98%
+month1      50    5426.5     9    11    12     13      0     45%     45%        1      3840      1677    98%
+month1     100    5496.7    18    20    22     41      0     43%     43%        1      3840      1294    98%
+month1     200    5476.0    32    39    43   1067      0     42%     42%        1      3840      1120    98%
+month2       1    1452.0     1     1     1      2      0     26%     28%        2      4352     10910    51%
+month2      10    3133.6     3     4     4     17      0     49%     84%        9      4560     18171    99%
+month2      50    3700.6    13    15    17     29      0     62%    117%       45      5380     19891    99%
+month2     100    3715.0    26    30    34     42      0     64%    119%       83      5776     19746    99%
+month2     200    3684.2    53    60    63    105      0     64%    121%      152      6740     19248    99%
+month3       1    1787.1     0     1     1      2      0     49%     49%        1      3840      8536    62%
+month3      10    4213.7     2     3     3      4      0     60%     60%        1      3840      6494    99%
+month3      50    4246.8    12    14    15     17      0     61%     61%        1      3840      6503    99%
+month3     100    4302.9    23    26    27     30      0     66%     66%        1      3840      6508    99%
+month3     200    4762.0    41    47    49     53      0     80%     80%        1      3840      4792    99%</code></pre>
+</details>
+<details>
+<summary>
+Raw output: three ab’s at once
+</summary>
+<pre class="text"><code>month1   combined   7669 req/s   (each ab: 2583.03 2581.68 2581.74 )  failed 0   Pulse CPU 98%
+month2   combined   7403 req/s   (each ab: 2489.00 2488.06 2488.50 )  failed 0   Pulse CPU 108%
+month3   combined   7358 req/s   (each ab: 2472.13 2473.60 2472.87 )  failed 0   Pulse CPU 98%
+month1   combined   7805 req/s   (each ab: 2624.33 2625.61 2625.22 )  failed 0   Pulse CPU 98%
+month2   combined   7448 req/s   (each ab: 2503.75 2504.48 2503.10 )  failed 0   Pulse CPU 108%
+month3   combined   7179 req/s   (each ab: 2411.49 2414.96 2416.22 )  failed 0   Pulse CPU 98%</code></pre>
+<p>(each <code>ab -n 15000 -c 30</code>, all three started together;
+combined = 45,000 / wall time)</p>
+</details>
+<hr />
+<h1
+id="experiment-d-descriptors-the-emfile-trap-and-misbehaving-clients">Experiment
+D — Descriptors, the EMFILE trap, and misbehaving clients</h1>
+<h3 id="why-we-run-this-3">Why we run this</h3>
+<p>The Week 4 doc, Part 5, listed the gaps in the loop. Some paths are
+written but were never tested: disconnects at every stage, and garbage.
+One is a real bug: <strong>running out of fds</strong>, where
+<code>poll()</code> keeps reporting the door as ready, and Pulse
+busy-loops again. <strong>Is the loop solid, and does the fix
+work?</strong></p>
+<h3 id="d1-descriptor-behavior">D1 — Descriptor behavior</h3>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th></th>
+<th>threads (<code>ps -T</code>)</th>
+<th>open fds</th>
+<th><code>ss</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>idle</td>
+<td>1</td>
+<td>5 (0, 1, 2, the door = fd 3, and a terminal fd from WSL)</td>
+<td><code>LISTEN … users:(("pulse",pid=441,fd=3))</code></td>
+</tr>
+<tr>
+<td>300 idle clients</td>
+<td><strong>1</strong></td>
+<td><strong>305</strong></td>
+<td>300 established connections</td>
+</tr>
+<tr>
+<td>after they close</td>
+<td>1</td>
+<td><strong>5</strong></td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<p>The thread count stays at 1, fds grow by exactly 1 per client, and
+they go back to the baseline afterwards. All three spec checks pass.</p>
+<h3 id="d2-the-emfile-trap-before-and-after-the-fix">D2 — The EMFILE
+trap, before and after the fix</h3>
+<p>Pulse started with <code>ulimit -n 64</code>, then 80 idle clients,
+so 16+ can’t be <code>accept()</code>ed and wait in the listen
+queue:</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Phase</th>
+<th>Week 3 code (before)</th>
+<th>Week 4 code (after)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0. nothing connected</td>
+<td>0.0% CPU, <code>S do_sys_poll</code></td>
+<td>0.0%, <code>S do_sys_poll</code></td>
+</tr>
+<tr>
+<td>1. 80 clients, fds full (64)</td>
+<td><strong>100.3% CPU, <code>R</code>, 0 sleeps/s</strong></td>
+<td><strong>0.0%, <code>S do_sys_poll</code>, 1 sleep/s</strong></td>
+</tr>
+<tr>
+<td>2. 10 closed (10 fds freed)</td>
+<td><strong>100.3%, <code>R</code></strong></td>
+<td>0.0%, <code>S</code>. Pulse took 10 more from the queue, then paused
+again</td>
+</tr>
+<tr>
+<td>3. all closed</td>
+<td>0.0%</td>
+<td>0.0%</td>
+</tr>
+<tr>
+<td><code>/hello</code> afterwards</td>
+<td>OK</td>
+<td>OK</td>
+</tr>
+</tbody>
+</table>
+<p>New log lines:</p>
+<pre class="text"><code>accept: Too many open files -&gt; pausing the door until an fd is free (logged once until accept() works again)
+an fd was freed -&gt; watching the door again</code></pre>
+<p><strong>What it means:</strong></p>
+<ul>
+<li><strong>The bug was real.</strong> With its fds full, the Week 3
+code sat at <strong>100% CPU in state <code>R</code>, never
+sleeping</strong>, with nothing useful to do. It’s Week 2’s busy loop,
+caused this time by the door: a waiting client keeps it “ready”,
+<code>poll()</code> returns at once, and <code>accept()</code> fails,
+over and over.</li>
+<li><strong>The fix works.</strong> Leaving the door out of the
+<code>poll()</code> list while <code>accept()</code> can’t succeed puts
+Pulse back to <strong>sleep in <code>do_sys_poll</code> at 0%</strong>.
+It wakes about <strong>once a second</strong> to retry (the 1 s
+timeout), and right away when a connection closes. It’s the same rule as
+<code>POLLOUT</code>: <strong>never ask <code>poll()</code> about
+something that’s always “ready” but that you can’t act on.</strong></li>
+<li>Clients over the limit still have to wait in the queue. Nothing can
+serve them without a free fd. But Pulse no longer burns a core while
+they wait.</li>
+</ul>
+<h3 id="d3-misbehaving-clients-edge_cases.py">D3 — Misbehaving clients
+(<code>edge_cases.py</code>)</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Case</th>
+<th>Pulse answered / did</th>
+<th><code>/hello</code> right after</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>disconnect before sending anything</td>
+<td>closed it (“client closed before completing a request”)</td>
+<td>OK</td>
+</tr>
+<tr>
+<td>disconnect mid-request (<code>GET /hel</code>)</td>
+<td>closed it</td>
+<td>OK</td>
+</tr>
+<tr>
+<td>disconnect mid-<code>/big</code> (16 MiB), normal close</td>
+<td><code>write: Broken pipe</code> (<strong>EPIPE</strong>) →
+closed</td>
+<td>OK</td>
+</tr>
+<tr>
+<td>disconnect mid-<code>/big</code>, TCP reset</td>
+<td><code>write: Connection reset by peer</code>
+(<strong>ECONNRESET</strong>) → closed</td>
+<td>OK</td>
+</tr>
+<tr>
+<td><code>HELLO</code></td>
+<td>400 Bad Request</td>
+<td>OK</td>
+</tr>
+<tr>
+<td><code>GET /hello FTP/1.0</code></td>
+<td>400</td>
+<td>OK</td>
+</tr>
+<tr>
+<td>header line without <code>:</code></td>
+<td>400</td>
+<td>OK</td>
+</tr>
+<tr>
+<td><code>Content-Length: abc</code></td>
+<td>400</td>
+<td>OK</td>
+</tr>
+<tr>
+<td>1.1 MiB request, never finished</td>
+<td>400 (“Request exceeded 1048576 bytes”)</td>
+<td>OK</td>
+</tr>
+<tr>
+<td><code>GET /nope</code></td>
+<td>404</td>
+<td>OK</td>
+</tr>
+<tr>
+<td><code>DELETE /hello</code></td>
+<td>405</td>
+<td>OK</td>
+</tr>
+</tbody>
+</table>
+<p><strong>11 / 11 passed. Pulse still alive, open fds 5 before and 5
+after: no leak.</strong></p>
+<p><strong>What it means:</strong></p>
+<ul>
+<li><strong>Every exit path ends in <code>Closed</code> → erased → fd
+closed.</strong> Whether a client vanishes before, during, or after its
+request, <code>remove_closed_connections()</code> cleans it up.</li>
+<li><strong>The two <code>/big</code> cases are the dangerous
+ones.</strong> Pulse had sent 1.3 MB of 16 MB when the client vanished,
+and the next <code>write()</code> got <code>EPIPE</code> /
+<code>ECONNRESET</code>. Without <code>signal(SIGPIPE, SIG_IGN)</code>
+(main.cpp, since Month 2 Week 2), that <code>write()</code> would have
+<strong>killed the whole server</strong>, along with every other client
+on the one thread.</li>
+<li>Garbage and oversized requests get a proper <code>400</code> and
+don’t affect anyone else.</li>
+</ul>
+<details>
+<summary>
+Raw output (D1, D2, D3)
+</summary>
+<pre class="text"><code>================ descriptor behavior, idle
+LISTEN 0  128  0.0.0.0:8080  0.0.0.0:*  users:((&quot;pulse&quot;,pid=441,fd=3))
+fds: 5
+    0 -&gt; /dev/null
+    1 -&gt; /tmp/edge.log
+    2 -&gt; /tmp/edge.log
+    3 -&gt; socket:[11212]
+    7 -&gt; /dev/ptmx
+    PID    SPID TTY          TIME CMD
+    441     441 pts/0    00:00:00 pulse
+================ with 300 idle clients
+fds: 305
+    PID    SPID TTY          TIME CMD
+    441     441 pts/0    00:00:00 pulse
+established server-side TCP connections: 300
+after they close -&gt; fds: 5
+
+================ w3bin binary (Week 3, BEFORE the fix)
+Pulse PID 320, its fd limit (ulimit -n): 64
+phase                                            CPU  sleeps/s   fds   state seen (R/S + wchan)
+0. nothing connected                            0.0%       0.0     4   S do_sys_poll
+1. 80 idle clients (over the limit)           100.3%       0.0    64   R 0
+2. 10 of them closed (10 fds freed)           100.3%       0.0    64   R 0
+3. all closed                                   0.0%       0.0     4   S do_sys_poll
+afterwards, GET /hello -&gt; Hello from Pulse!
+
+================ build binary (Week 4, AFTER the fix)
+Pulse PID 405, its fd limit (ulimit -n): 64
+phase                                            CPU  sleeps/s   fds   state seen (R/S + wchan)
+0. nothing connected                            0.0%       0.0     4   S do_sys_poll
+1. 80 idle clients (over the limit)             0.0%       1.0    64   S do_sys_poll
+2. 10 of them closed (10 fds freed)             0.0%       1.3    64   S do_sys_poll
+3. all closed                                   0.0%       0.0     4   S do_sys_poll
+afterwards, GET /hello -&gt; Hello from Pulse!
+
+================ edge cases
+Pulse PID 441, open fds before: 5
+case                                       Pulse answered / did                         ok   /hello after
+disconnect before sending anything         client closed with 0 bytes sent              yes  OK
+disconnect mid-request (&#39;GET /hel&#39;)        client closed after &#39;GET /hel&#39;               yes  OK
+disconnect mid-response (/big, close)      client read 65536 bytes of /big, then close() yes  OK
+disconnect mid-response (/big, RST)        client read 65536 bytes of /big, then RST    yes  OK
+garbage: &#39;HELLO&#39;                           HTTP/1.1 400 Bad Request                     yes  OK
+bad version: &#39;GET /hello FTP/1.0&#39;          HTTP/1.1 400 Bad Request                     yes  OK
+header line without &#39;:&#39;                    HTTP/1.1 400 Bad Request                     yes  OK
+Content-Length: abc                        HTTP/1.1 400 Bad Request                     yes  OK
+request &gt; 1 MiB, never finished            HTTP/1.1 400 Bad Request                     yes  OK
+unknown path: GET /nope                    HTTP/1.1 404 Not Found                       yes  OK
+wrong method: DELETE /hello                HTTP/1.1 405 Method Not Allowed              yes  OK
+11 / 11 cases passed
+Pulse still alive: yes   open fds after: 5 (before: 5)  -&gt; no leak
+
+--- Pulse log, the /big and malformed cases
+[fd 4] parser: Complete (30 bytes): GET /big HTTP/1.1
+[fd 4] partial write: write() took 1297728 of 16777306 bytes offered -&gt; bytes_written 1297728 / 16777306
+[fd 4] write: Broken pipe
+[fd 4] parser: Complete (30 bytes): GET /big HTTP/1.1
+[fd 4] partial write: write() took 1297728 of 16777306 bytes offered -&gt; bytes_written 1297728 / 16777306
+[fd 4] write: Connection reset by peer
+[fd 4] parser: Malformed (9 bytes) — responding 400 Bad Request.
+[fd 4] Request exceeded 1048576 bytes without completing — responding 400 Bad Request.</code></pre>
+</details>
+<hr />
+<h1 id="experiment-e-select-vs-poll">Experiment E —
+<code>select()</code> vs <code>poll()</code></h1>
+<h3 id="why-we-run-this-4">Why we run this</h3>
+<p>To see the Week 4 doc’s Parts 1–3 happen for real instead of taking
+them on trust: <code>select()</code> <strong>overwrites</strong> what
+you give it, and it <strong>can’t handle fd numbers of 1,024 or
+more</strong>. Week 3’s Pulse reached fd 2004.</p>
+<h3 id="what-we-saw-3">What we saw</h3>
+<p>Three connected sockets, fd 5 (A), fd 8 (B), fd 10 (C). Only B has
+data:</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th></th>
+<th>Before the call</th>
+<th>After the call</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>select()</code> read bitmap</td>
+<td>5=1, 8=1, 10=1</td>
+<td>5=<strong>0</strong>, 8=1, 10=<strong>0</strong></td>
+</tr>
+<tr>
+<td><code>select()</code> timeout</td>
+<td>2 s 0 µs</td>
+<td>1 s 999,993 µs (overwritten)</td>
+</tr>
+<tr>
+<td><code>poll()</code> <code>events</code></td>
+<td>POLLIN ×3</td>
+<td>POLLIN ×3 (<strong>untouched</strong>)</td>
+</tr>
+<tr>
+<td><code>poll()</code> <code>revents</code></td>
+<td>0 ×3</td>
+<td>0, <strong>POLLIN</strong>, 0</td>
+</tr>
+<tr>
+<td><code>select()</code> asking “writable?” for all 3</td>
+<td>–</td>
+<td><strong>3 at once</strong>, with nothing to write</td>
+</tr>
+</tbody>
+</table>
+<p><code>sizeof(fd_set)</code> = <strong>128 bytes = 1,024
+bits</strong>. <code>sizeof(pollfd)</code> = <strong>8
+bytes</strong>.</p>
+<p>The same socket moved to <strong>fd 1500</strong>
+(<code>dup2</code>):</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th></th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>poll()</code> on fd 1500</td>
+<td>works: <code>revents = POLLIN</code></td>
+</tr>
+<tr>
+<td><code>FD_SET(1500)</code>, normal build
+(<code>_FORTIFY_SOURCE=3</code>)</td>
+<td><strong>killed</strong>:
+<code>*** bit out of range 0 - FD_SETSIZE on fd_set ***: terminated</code>
+(SIGABRT)</td>
+</tr>
+<tr>
+<td><code>FD_SET(1500)</code>, built with
+<code>-U_FORTIFY_SOURCE</code></td>
+<td><strong>no error at all</strong>, but it wrote <code>0x10</code>
+into <code>neighbour[59]</code>, memory <em>after</em> the
+<code>fd_set</code> (bit 1500 − 1024 = 476 → byte 59)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="what-it-means-3">What it means</h3>
+<ul>
+<li><strong><code>select()</code> destroys its input.</strong> A and C
+were wiped from the bitmap, and the timeout was rewritten. To ask again
+you must rebuild both. <code>poll()</code> keeps <code>events</code> and
+writes the answer into <code>revents</code>.</li>
+<li><strong>The <code>POLLOUT</code> trap exists in
+<code>select()</code> too.</strong> Asking “writable?” returns every
+socket at once, so the “only ask while Writing” rule doesn’t depend on
+the API.</li>
+<li><strong>The 1,024 wall is real, and it’s worse than “doesn’t
+work”.</strong> In a normal Ubuntu build, glibc <strong>kills the
+process</strong>. Without that check, <code>FD_SET</code>
+<strong>silently corrupts the memory next to the set</strong>, which is
+the worst kind of bug. A <code>select()</code> version of Pulse would
+have died during Week 3’s Experiment B (fd 2004). <code>poll()</code>
+handled fd 1500 like any other.</li>
+<li><strong>Both are readiness tools with the same cost model.</strong>
+You hand over the whole set every call, and the kernel checks all of it.
+That’s Exp B’s 11 ms per request at 5,000 clients.</li>
+<li>A small extra lesson: the first “no checking” run printed
+<em>“nothing changed?”</em>. The out-of-bounds write is undefined
+behaviour, so the optimizer assumed the neighbour memory couldn’t have
+changed and never re-read it. We needed <code>volatile</code> to see the
+corruption.</li>
+</ul>
+<details>
+<summary>
+Raw output
+</summary>
+<pre class="text"><code>===== WITH _FORTIFY_SOURCE (default Ubuntu -O2)
+PART 1 — the same question, asked with select() and with poll()
+  server-side sockets: A = fd 5, B = fd 8, C = fd 10.  Only B has data waiting.
+
+  select(max_fd + 1 = 11, &amp;readfds, NULL, NULL, &amp;timeout)
+    readfds BEFORE:         fd 5=1  fd 8=1  fd 10=1
+    timeout BEFORE:         2 s 0 us
+    returned 1 (number of ready fds)
+    readfds AFTER:          fd 5=0  fd 8=1  fd 10=0
+    timeout AFTER:          1 s 999993 us   &lt;- overwritten too (Linux: time left)
+    -&gt; A and C were ERASED from our set. To ask again, we must rebuild it from scratch.
+    sizeof(fd_set) = 128 bytes = 1024 bits = FD_SETSIZE 1024: fds 0..1023, no more
+
+  poll(pfds, 3, 2000)      (sizeof(pollfd) = 8 bytes each)
+    BEFORE  fd 5: events=POLLIN revents=0
+    BEFORE  fd 8: events=POLLIN revents=0
+    BEFORE  fd 10: events=POLLIN revents=0
+    returned 1
+    AFTER   fd 5: events=POLLIN revents=0
+    AFTER   fd 8: events=POLLIN revents=POLLIN
+    AFTER   fd 10: events=POLLIN revents=0
+    -&gt; events is untouched: the same array can be passed again as it is.
+
+  select() asking &#39;which are WRITABLE?&#39; -&gt; returned 3 at once, nothing to write on any.
+    -&gt; Week 3&#39;s POLLOUT trap, same in select(): only ask while there IS something to write.
+
+PART 2 — the 1,024 wall (Week 3 Experiment B reached fd 2004)
+  poll() on fd 1500: returned 1, revents=POLLIN   -&gt; no limit, works
+  this build: _FORTIFY_SOURCE=3 (glibc checks FD_SET&#39;s fd number)
+  FD_SET(1500, &amp;set) in a child process...
+*** bit out of range 0 - FD_SETSIZE on fd_set ***: terminated
+    child was KILLED by signal 6 (Aborted): glibc refused fd 1500 &gt;= FD_SETSIZE
+
+===== WITHOUT _FORTIFY_SOURCE (-U_FORTIFY_SOURCE)
+  poll() on fd 1500: returned 1, revents=POLLIN   -&gt; no limit, works
+  this build: no _FORTIFY_SOURCE (FD_SET does no checking at all)
+  FD_SET(1500, &amp;set) in a child process...
+    child: no crash, but FD_SET wrote 0x10 into neighbour[59] — memory
+           that ISN&#39;T the fd_set (bit 1500 - 1024 = 476 -&gt; byte 59). Silent corruption.</code></pre>
+</details>
+<hr />
+<h1 id="month-3-report-the-specs-section-10-table-measured">Month 3
+report (the spec’s section 10 table, measured)</h1>
+<p>All from this session, except where noted.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Month 2</th>
+<th>Month 3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Architecture</td>
+<td>thread per connection</td>
+<td>single-threaded <code>poll()</code> event loop</td>
+</tr>
+<tr>
+<td>Threads</td>
+<td>1 + 1 per client (2,001 at 2,000)</td>
+<td><strong>1</strong>, always</td>
+</tr>
+<tr>
+<td>File descriptors</td>
+<td>1 per client</td>
+<td>1 per client (<strong>same</strong>)</td>
+</tr>
+<tr>
+<td>Per-connection thread stack</td>
+<td>yes: 8 MB reserved, ~11 KB used, + 16 KB kernel stack</td>
+<td><strong>no</strong></td>
+</tr>
+<tr>
+<td>Silent client</td>
+<td>isolated by its own thread (<code>/hello</code> 1.6 ms, Week 3)</td>
+<td>ignored by <code>poll()</code> (<code>/hello</code> 0.8 ms, 0% CPU,
+Week 3)</td>
+</tr>
+<tr>
+<td>Idle CPU (2,000 clients)</td>
+<td>0%</td>
+<td><strong>0%</strong></td>
+</tr>
+<tr>
+<td>Connection state</td>
+<td>worker’s stack + local variables</td>
+<td>explicit <code>Connection</code>
+(<code>std::map&lt;int, Connection&gt;</code>)</td>
+</tr>
+<tr>
+<td>Memory per idle client (whole system)</td>
+<td>~45–50 KB</td>
+<td><strong>~5–7 KB</strong></td>
+</tr>
+<tr>
+<td>Most idle clients here</td>
+<td>~4,280 (threads: cgroup <code>pids.max</code>)</td>
+<td>fd limit (10,240)</td>
+</tr>
+<tr>
+<td>Throughput, <code>/hello</code>, one <code>ab</code></td>
+<td>~3,700 req/s</td>
+<td>~4,300 req/s (<code>ab</code> at 99%: <code>ab</code>’s limit)</td>
+</tr>
+<tr>
+<td>Throughput, <code>/hello</code>, three <code>ab</code>s</td>
+<td>~7,400 req/s</td>
+<td>~7,300 req/s (1 core full)</td>
+</tr>
+<tr>
+<td>p50 / p99, c=100</td>
+<td>26 / 34 ms</td>
+<td>23 / 27 ms</td>
+</tr>
+<tr>
+<td>Slowest, c=200</td>
+<td>65–105 ms</td>
+<td>53–70 ms</td>
+</tr>
+<tr>
+<td><code>/hello</code> with 5,000 idle clients connected</td>
+<td>couldn’t create threads</td>
+<td>works, but <strong>11.7 ms</strong> each (<code>poll()</code>
+scanning)</td>
+</tr>
+</tbody>
+</table>
+<h1 id="week-4-summary">Week 4 summary</h1>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>Goal</th>
+<th>Question</th>
+<th>Answer (measured)</th>
+<th>What it changed in Pulse</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Understand <code>select()</code> (spec)</td>
+<td>How is it different from <code>poll()</code>, and why was it
+replaced?</td>
+<td>It overwrites its input, and fd ≥ 1024 → crash or memory corruption
+(fd 1500 tested)</td>
+<td>nothing. Confirms <code>poll()</code> was the right choice</td>
+</tr>
+<tr>
+<td>A solid loop (spec: cleanup)</td>
+<td>Is there a hidden way back to busy-looping?</td>
+<td><strong>Yes:</strong> EMFILE → 100.3% CPU, state <code>R</code></td>
+<td><code>door_paused_</code>: 0% CPU, 1 wake-up/s</td>
+</tr>
+<tr>
+<td>A solid loop (spec: tests)</td>
+<td>Do disconnects and garbage clean up?</td>
+<td>11/11, no fd leak, server alive</td>
+<td>nothing needed. The tests are now in <code>edge_cases.py</code></td>
+</tr>
+<tr>
+<td>Compare honestly (spec: benchmark)</td>
+<td>Is Month 3 faster?</td>
+<td><strong>No:</strong> ~7,300 vs ~7,400–7,800, all near one core. But
+no 1-second stalls</td>
+<td>nothing. “Don’t optimize for req/s”</td>
+</tr>
+<tr>
+<td>Know the limit (spec: why epoll)</td>
+<td>What does <code>poll()</code> cost with many connections?</td>
+<td><code>/hello</code> costs 0.28 → 11.8 ms of CPU from 0 → 5,000 idle
+clients, 95% in the kernel, 2 <code>poll()</code>s per request</td>
+<td>the motivation for <strong>Month 4</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Month 3, in one line:</strong> Pulse now serves thousands of
+clients with <strong>one thread and ~6 KB each</strong>, never gets
+stuck on a slow or silent client, and never spins. Its remaining
+weaknesses are known and measured:</p>
+<ul>
+<li><strong><code>poll()</code> scans everything</strong> (Month 4:
+<code>epoll</code>);</li>
+<li><strong>one thread runs every handler</strong> (Month 5: worker
+pool);</li>
+<li><strong>no idle timeout</strong>, which is a deliberate limit.</li>
+</ul>
+</body>
+</html>

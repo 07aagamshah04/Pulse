@@ -1,0 +1,1377 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Pulse Month 3 Week 4</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+    /* CSS for syntax highlighting */
+    pre > code.sourceCode { white-space: pre; position: relative; }
+    pre > code.sourceCode > span { line-height: 1.25; }
+    pre > code.sourceCode > span:empty { height: 1.2em; }
+    .sourceCode { overflow: visible; }
+    code.sourceCode > span { color: inherit; text-decoration: inherit; }
+    div.sourceCode { margin: 1em 0; }
+    pre.sourceCode { margin: 0; }
+    @media screen {
+    div.sourceCode { overflow: auto; }
+    }
+    @media print {
+    pre > code.sourceCode { white-space: pre-wrap; }
+    pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
+    }
+    pre.numberSource code
+      { counter-reset: source-line 0; }
+    pre.numberSource code > span
+      { position: relative; left: -4em; counter-increment: source-line; }
+    pre.numberSource code > span > a:first-child::before
+      { content: counter(source-line);
+        position: relative; left: -1em; text-align: right; vertical-align: baseline;
+        border: none; display: inline-block;
+        -webkit-touch-callout: none; -webkit-user-select: none;
+        -khtml-user-select: none; -moz-user-select: none;
+        -ms-user-select: none; user-select: none;
+        padding: 0 4px; width: 4em;
+        color: #aaaaaa;
+      }
+    pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+    div.sourceCode
+      {   }
+    @media screen {
+    pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+    }
+    code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+    code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+    code span.at { color: #7d9029; } /* Attribute */
+    code span.bn { color: #40a070; } /* BaseN */
+    code span.bu { color: #008000; } /* BuiltIn */
+    code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+    code span.ch { color: #4070a0; } /* Char */
+    code span.cn { color: #880000; } /* Constant */
+    code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+    code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+    code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+    code span.dt { color: #902000; } /* DataType */
+    code span.dv { color: #40a070; } /* DecVal */
+    code span.er { color: #ff0000; font-weight: bold; } /* Error */
+    code span.ex { } /* Extension */
+    code span.fl { color: #40a070; } /* Float */
+    code span.fu { color: #06287e; } /* Function */
+    code span.im { color: #008000; font-weight: bold; } /* Import */
+    code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+    code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+    code span.op { color: #666666; } /* Operator */
+    code span.ot { color: #007020; } /* Other */
+    code span.pp { color: #bc7a00; } /* Preprocessor */
+    code span.sc { color: #4070a0; } /* SpecialChar */
+    code span.ss { color: #bb6688; } /* SpecialString */
+    code span.st { color: #4070a0; } /* String */
+    code span.va { color: #19177c; } /* Variable */
+    code span.vs { color: #4070a0; } /* VerbatimString */
+    code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+  </style>
+  <style>
+      @page { margin: 1in; }
+      body {
+        font-family: -apple-system, "Segoe UI", Calibri, Arial, sans-serif;
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 2em 1em;
+        line-height: 1.55;
+        color: #1a1a1a;
+        font-size: 15px;
+      }
+      h1 { font-size: 1.7em; border-bottom: 2px solid #333; padding-bottom: 0.2em; margin-top: 1.6em; }
+      h2 { font-size: 1.3em; border-bottom: 1px solid #ccc; padding-bottom: 0.15em; margin-top: 1.4em; }
+      h3 { font-size: 1.08em; margin-top: 1.2em; }
+      pre {
+        background: #f4f4f4;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        padding: 0.8em 1em;
+        overflow-x: auto;
+        font-size: 0.85em;
+      }
+      code {
+        background: #f0f0f0;
+        padding: 0.1em 0.3em;
+        border-radius: 3px;
+        font-size: 0.9em;
+      }
+      pre code { background: none; padding: 0; }
+      table { border-collapse: collapse; margin: 1em 0; }
+      th, td { border: 1px solid #ccc; padding: 0.4em 0.8em; }
+      blockquote { border-left: 3px solid #999; margin-left: 0; padding-left: 1em; color: #444; }
+      #TOC { background: #f9f9f9; border: 1px solid #ddd; padding: 1em 1.5em; border-radius: 4px; }
+      hr { border: none; border-top: 1px solid #ccc; margin: 2em 0; }
+      .analogy {
+        background: #eef6ff;
+        border-left: 4px solid #3b82f6;
+        padding: 0.7em 1.1em;
+        margin: 1em 0;
+        border-radius: 0 4px 4px 0;
+      }
+      .example {
+        background: #f6fff0;
+        border-left: 4px solid #4caf50;
+        padding: 0.7em 1.1em;
+        margin: 1em 0;
+        border-radius: 0 4px 4px 0;
+      }
+      .analogy p:first-child, .example p:first-child { margin-top: 0; }
+      .analogy p:last-child, .example p:last-child { margin-bottom: 0; }
+  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Pulse — Month 3, Week 4: Concepts</h1>
+<p class="subtitle">select(), the cracks left in our event loop, and
+measuring Month 1 vs 2 vs 3 honestly</p>
+</header>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#the-whole-week-in-one-paragraph"
+id="toc-the-whole-week-in-one-paragraph">The whole week in one
+paragraph</a></li>
+<li><a href="#part-0-where-we-are" id="toc-part-0-where-we-are">Part 0 —
+Where we are</a></li>
+<li><a href="#part-1-select-the-older-way-to-ask-the-same-question"
+id="toc-part-1-select-the-older-way-to-ask-the-same-question">Part 1 —
+<code>select()</code>: the older way to ask the same question</a>
+<ul>
+<li><a href="#poll-what-pulse-uses-an-array-of-small-structs"
+id="toc-poll-what-pulse-uses-an-array-of-small-structs"><code>poll()</code>
+(what Pulse uses): an array of small structs</a></li>
+<li><a href="#select-three-bitmaps-of-fds"
+id="toc-select-three-bitmaps-of-fds"><code>select()</code>: three
+<strong>bitmaps</strong> of fds</a></li>
+<li><a href="#the-four-macros-and-pulses-loop-written-with-them"
+id="toc-the-four-macros-and-pulses-loop-written-with-them">The four
+macros, and Pulse’s loop written with them</a></li>
+<li><a href="#the-timeout-struct-timeval"
+id="toc-the-timeout-struct-timeval">The timeout:
+<code>struct timeval</code></a></li>
+</ul></li>
+<li><a
+href="#part-2-the-1024-wall-why-select-would-break-on-experiment-b"
+id="toc-part-2-the-1024-wall-why-select-would-break-on-experiment-b">Part
+2 — The 1,024 wall: why <code>select()</code> would break on Experiment
+B</a></li>
+<li><a href="#part-3-select-vs-poll-side-by-side"
+id="toc-part-3-select-vs-poll-side-by-side">Part 3 —
+<code>select()</code> vs <code>poll()</code>, side by side</a></li>
+<li><a href="#part-4-what-both-still-waste-and-why-epoll-is-next"
+id="toc-part-4-what-both-still-waste-and-why-epoll-is-next">Part 4 —
+What <em>both</em> still waste, and why <code>epoll</code> is next</a>
+<ul>
+<li><a href="#the-idea-behind-epoll-month-4-motivation-only"
+id="toc-the-idea-behind-epoll-month-4-motivation-only">The idea behind
+<code>epoll</code> (Month 4, motivation only)</a></li>
+</ul></li>
+<li><a href="#part-5-the-cracks-in-pulses-loop"
+id="toc-part-5-the-cracks-in-pulses-loop">Part 5 — The cracks in Pulse’s
+loop</a>
+<ul>
+<li><a
+href="#a.-a-client-disconnects-in-the-middle-already-handled-not-yet-tested"
+id="toc-a.-a-client-disconnects-in-the-middle-already-handled-not-yet-tested">5a.
+A client disconnects in the middle (already handled, not yet
+tested)</a></li>
+<li><a
+href="#b.-malformed-requests-already-handled-not-yet-tested-on-the-loop"
+id="toc-b.-malformed-requests-already-handled-not-yet-tested-on-the-loop">5b.
+Malformed requests (already handled, not yet tested on the
+loop)</a></li>
+<li><a
+href="#c.-the-emfile-trap-how-poll-can-busy-loop-again-not-handled"
+id="toc-c.-the-emfile-trap-how-poll-can-busy-loop-again-not-handled">5c.
+The EMFILE trap: how <code>poll()</code> can busy-loop again
+(<strong>not handled</strong>)</a></li>
+<li><a
+href="#d.-silent-clients-hold-an-fd-forever-known-limit-not-this-month"
+id="toc-d.-silent-clients-hold-an-fd-forever-known-limit-not-this-month">5d.
+Silent clients hold an fd forever (known limit, not this month)</a></li>
+</ul></li>
+<li><a href="#part-6-measuring-fairly-what-month-2-week-4-taught-us"
+id="toc-part-6-measuring-fairly-what-month-2-week-4-taught-us">Part 6 —
+Measuring fairly (what Month 2 Week 4 taught us)</a></li>
+<li><a href="#part-7-month-1-vs-month-2-vs-month-3"
+id="toc-part-7-month-1-vs-month-2-vs-month-3">Part 7 — Month 1 vs Month
+2 vs Month 3</a></li>
+<li><a href="#part-8-what-well-build-this-week"
+id="toc-part-8-what-well-build-this-week">Part 8 — What we’ll build this
+week</a></li>
+<li><a href="#part-9-the-experiments-this-week"
+id="toc-part-9-the-experiments-this-week">Part 9 — The experiments this
+week</a></li>
+<li><a href="#part-10-concept-check" id="toc-part-10-concept-check">Part
+10 — Concept check</a></li>
+</ul>
+</nav>
+<style>
+details { background:#fafafa; border:1px solid #ddd; border-radius:6px; padding:0.3em 1.2em 1em; margin:1.2em 0; }
+details[open] { padding-bottom:1.2em; }
+summary { cursor:pointer; font-weight:600; padding:0.8em 0; color:#444; }
+.big { background:#fff8e1; border:2px solid #f0c040; border-radius:8px; padding:1em 1.4em; margin:1.4em 0; font-size:1.05em; }
+</style>
+<h1 id="the-whole-week-in-one-paragraph">The whole week in one
+paragraph</h1>
+<p>After Week 3, Pulse does what Month 3 promised. <strong>One thread,
+<code>poll()</code>, 2,000 idle clients, 0% CPU, ~7 KB per
+client</strong> instead of Month 2’s ~48 KB and a thread each. Week 4
+has three jobs, and none of them is “add a big new feature”:</p>
+<ol type="1">
+<li><strong>Learn <code>select()</code></strong>, the older way of
+asking the kernel the same question <code>poll()</code> asks. Seeing
+<em>why</em> it was replaced explains <code>poll()</code>’s design, and
+seeing what <code>poll()</code> <em>still</em> does badly explains why
+Month 4 brings <code>epoll</code>.</li>
+<li><strong>Find the cracks</strong> left in Pulse’s event loop and
+close them. The biggest one: when Pulse runs out of file descriptors,
+<code>poll()</code> wakes it up over and over, <strong>so it busy-loops
+again, the exact problem Week 3 just fixed.</strong></li>
+<li><strong>Measure honestly:</strong> Month 1 vs Month 2 vs Month 3, in
+one sitting, with the same tools, and with the client’s CPU visible
+too.</li>
+</ol>
+<p><strong>How to read this doc:</strong> the main text explains each
+idea in plain words, through Pulse’s own code and numbers. Grey
+<strong>“▶ … (optional)”</strong> boxes hold extra detail.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Part</th>
+<th>The Pulse question it answers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>Where are we, and what’s left for Month 3?</td>
+</tr>
+<tr>
+<td>1</td>
+<td>What is <code>select()</code>, and how would Pulse use it?</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Why would <code>select()</code> break on Week 3’s Experiment B? (the
+1,024 wall)</td>
+</tr>
+<tr>
+<td>3</td>
+<td><code>select()</code> vs <code>poll()</code>, side by side</td>
+</tr>
+<tr>
+<td>4</td>
+<td>What do <em>both</em> still waste, and why is <code>epoll</code>
+next?</td>
+</tr>
+<tr>
+<td>5</td>
+<td>The cracks in Pulse’s loop: disconnects, bad requests, and the
+<strong>EMFILE trap</strong></td>
+</tr>
+<tr>
+<td>6</td>
+<td>Measuring fairly: what Month 2 Week 4 taught us about
+benchmarks</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Month 1 vs Month 2 vs Month 3: what we know, and what we’ll
+measure</td>
+</tr>
+<tr>
+<td>8</td>
+<td>What we’ll build this week</td>
+</tr>
+<tr>
+<td>9</td>
+<td>The experiments this week</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Concept check</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h1 id="part-0-where-we-are">Part 0 — Where we are</h1>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>Step</th>
+<th>Question</th>
+<th>Answer (measured)</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Goal</strong></td>
+<td>Serve many clients with <strong>one thread</strong>, not one thread
+each</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Week 1</strong></td>
+<td>Can the thread avoid getting stuck on one client?</td>
+<td><code>O_NONBLOCK</code>: <code>read()</code> says
+<code>EAGAIN</code> instead of waiting</td>
+<td>✔</td>
+</tr>
+<tr>
+<td><strong>Week 2</strong></td>
+<td>Where is a client’s progress kept between visits?</td>
+<td>the <code>Connection</code> + state machine (9 / 9)</td>
+<td>✔</td>
+</tr>
+<tr>
+<td><strong>Week 3</strong></td>
+<td>How does the thread know <strong>when</strong> to visit, without
+spinning?</td>
+<td><code>poll()</code>: idle CPU <strong>99.7% → 0%</strong> at 2,000
+clients</td>
+<td>✔</td>
+</tr>
+<tr>
+<td><strong>Week 4</strong></td>
+<td>Is the loop <strong>solid</strong> (no hidden way back to
+busy-looping or leaks)? How does it compare with Month 1 and 2
+<strong>under load</strong>? And what’s its limit?</td>
+<td>this week</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Week 3’s headline, from Experiment B:</p>
+<table>
+<thead>
+<tr>
+<th>At 2,000 idle clients</th>
+<th>Month 2</th>
+<th>Month 3 (<code>poll</code>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>threads</td>
+<td>2,001</td>
+<td><strong>1</strong></td>
+</tr>
+<tr>
+<td>open fds</td>
+<td>2,005</td>
+<td>2,005</td>
+</tr>
+<tr>
+<td>whole-system memory per client</td>
+<td>48.3 KB</td>
+<td><strong>7.2 KB</strong></td>
+</tr>
+<tr>
+<td>Pulse CPU while idle</td>
+<td>0.0%</td>
+<td>0.0%</td>
+</tr>
+</tbody>
+</table>
+<p>What we <strong>haven’t</strong> measured yet: how fast Month 3
+serves <strong>busy</strong> traffic (requests per second, p50/p99),
+compared with Month 1’s ~14,000 req/s and Month 2’s ~8,500 req/s. That’s
+this week’s benchmark.</p>
+<hr />
+<h1 id="part-1-select-the-older-way-to-ask-the-same-question">Part 1 —
+<code>select()</code>: the older way to ask the same question</h1>
+<p><code>select()</code> (1983, from BSD Unix) and <code>poll()</code>
+(1986, from System V Unix) answer <strong>the same question</strong>:
+<em>“Here are my sockets. Put me to sleep until one of them is ready,
+then tell me which.”</em> Both are <strong>readiness
+notification</strong>: they say <em>“you can read now without
+blocking”</em>, never <em>“the whole request is here”</em> (Week 3, Part
+5).</p>
+<p>The difference is <strong>how you describe the list</strong>.</p>
+<h3
+id="poll-what-pulse-uses-an-array-of-small-structs"><code>poll()</code>
+(what Pulse uses): an array of small structs</h3>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode cpp"><code class="sourceCode cpp"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>pollfd<span class="op">{</span> fd <span class="op">=</span> <span class="dv">3</span><span class="op">,</span> events <span class="op">=</span> POLLIN<span class="op">,</span>  revents <span class="op">=</span> <span class="op">?</span> <span class="op">}</span>   <span class="co">// the door</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>pollfd<span class="op">{</span> fd <span class="op">=</span> <span class="dv">5</span><span class="op">,</span> events <span class="op">=</span> POLLIN<span class="op">,</span>  revents <span class="op">=</span> <span class="op">?</span> <span class="op">}</span>   <span class="co">// a Reading client</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>pollfd<span class="op">{</span> fd <span class="op">=</span> <span class="dv">7</span><span class="op">,</span> events <span class="op">=</span> POLLOUT<span class="op">,</span> revents <span class="op">=</span> <span class="op">?</span> <span class="op">}</span>   <span class="co">// a Writing client</span></span></code></pre></div>
+<h3 id="select-three-bitmaps-of-fds"><code>select()</code>: three
+<strong>bitmaps</strong> of fds</h3>
+<p>An <code>fd_set</code> is a row of <strong>1,024 bits</strong>, one
+for each possible fd number 0 to 1023. Bit <em>n</em> = 1 means “I’m
+interested in fd <em>n</em>”. You pass up to three of them:</p>
+<pre><code>readfds:   0 0 0 1 0 1 0 0 0 0 ...   (bits 3 and 5)  &quot;tell me when fd 3 or fd 5 is readable&quot;
+writefds:  0 0 0 0 0 0 0 1 0 0 ...   (bit 7)         &quot;tell me when fd 7 is writable&quot;
+exceptfds: (rarely used: urgent TCP data, not errors)</code></pre>
+<p>There’s no <code>revents</code>. <strong><code>select()</code>
+overwrites the bitmaps you gave it</strong>: when it returns, only the
+bits of the <em>ready</em> fds are still 1.</p>
+<h3 id="the-four-macros-and-pulses-loop-written-with-them">The four
+macros, and Pulse’s loop written with them</h3>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Macro</th>
+<th>Means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>FD_ZERO(&amp;set)</code></td>
+<td>clear all 1,024 bits</td>
+</tr>
+<tr>
+<td><code>FD_SET(fd, &amp;set)</code></td>
+<td>set fd’s bit: “I’m interested in fd”</td>
+</tr>
+<tr>
+<td><code>FD_ISSET(fd, &amp;set)</code></td>
+<td>after <code>select()</code>: is fd’s bit still 1, meaning it’s
+ready?</td>
+</tr>
+<tr>
+<td><code>FD_CLR(fd, &amp;set)</code></td>
+<td>clear one bit</td>
+</tr>
+</tbody>
+</table>
+<p>Here is what Week 3’s <code>run_poll_loop()</code> steps 1–3 would
+look like with <code>select()</code>:</p>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode cpp"><code class="sourceCode cpp"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>fd_set readfds<span class="op">,</span> writefds<span class="op">;</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>FD_ZERO<span class="op">(&amp;</span>readfds<span class="op">);</span>                      <span class="co">// 1. build the &quot;list&quot;, from zero, EVERY round</span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>FD_ZERO<span class="op">(&amp;</span>writefds<span class="op">);</span></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>FD_SET<span class="op">(</span>listen_fd<span class="op">,</span> <span class="op">&amp;</span>readfds<span class="op">);</span>            <span class="co">//    the door -&gt; readable?</span></span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> max_fd <span class="op">=</span> listen_fd<span class="op">;</span></span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> <span class="op">(</span><span class="kw">auto</span> <span class="op">&amp;[</span>fd<span class="op">,</span> conn<span class="op">]</span> <span class="op">:</span> <span class="va">connections_</span><span class="op">)</span> <span class="op">{</span></span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> <span class="op">(</span>conn<span class="op">.</span>state <span class="op">==</span> ConnState<span class="op">::</span>Writing<span class="op">)</span> FD_SET<span class="op">(</span>fd<span class="op">,</span> <span class="op">&amp;</span>writefds<span class="op">);</span>   <span class="co">// same POLLOUT rule!</span></span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>    <span class="cf">else</span>                                  FD_SET<span class="op">(</span>fd<span class="op">,</span> <span class="op">&amp;</span>readfds<span class="op">);</span></span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>    max_fd <span class="op">=</span> <span class="bu">std::</span>max<span class="op">(</span>max_fd<span class="op">,</span> fd<span class="op">);</span></span>
+<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span>
+<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a><span class="co">// 2. sleep. First argument: &quot;the highest fd + 1&quot;: the kernel checks bits 0 .. max_fd</span></span>
+<span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> ready <span class="op">=</span> select<span class="op">(</span>max_fd <span class="op">+</span> <span class="dv">1</span><span class="op">,</span> <span class="op">&amp;</span>readfds<span class="op">,</span> <span class="op">&amp;</span>writefds<span class="op">,</span> <span class="kw">nullptr</span><span class="op">,</span> <span class="kw">nullptr</span><span class="op">);</span>   <span class="co">// nullptr = wait forever (poll&#39;s -1)</span></span>
+<span id="cb3-14"><a href="#cb3-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-15"><a href="#cb3-15" aria-hidden="true" tabindex="-1"></a><span class="co">// 3. visit the ready ones</span></span>
+<span id="cb3-16"><a href="#cb3-16" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> <span class="op">(</span>FD_ISSET<span class="op">(</span>listen_fd<span class="op">,</span> <span class="op">&amp;</span>readfds<span class="op">))</span> accept_new_clients<span class="op">();</span></span>
+<span id="cb3-17"><a href="#cb3-17" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> <span class="op">(</span><span class="kw">auto</span> <span class="op">&amp;[</span>fd<span class="op">,</span> conn<span class="op">]</span> <span class="op">:</span> <span class="va">connections_</span><span class="op">)</span> <span class="op">{</span></span>
+<span id="cb3-18"><a href="#cb3-18" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> <span class="op">(</span>FD_ISSET<span class="op">(</span>fd<span class="op">,</span> <span class="op">&amp;</span>readfds<span class="op">))</span>  handle_read<span class="op">(</span>conn<span class="op">);</span></span>
+<span id="cb3-19"><a href="#cb3-19" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> <span class="op">(</span>FD_ISSET<span class="op">(</span>fd<span class="op">,</span> <span class="op">&amp;</span>writefds<span class="op">))</span> handle_write<span class="op">(</span>conn<span class="op">);</span></span>
+<span id="cb3-20"><a href="#cb3-20" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div>
+<p>Everything Pulse learned still applies: the <code>Connection</code>,
+the state machine, <code>handle_read</code>/<code>handle_write</code>,
+and the “ask for writable only while Writing” rule. <strong>Only the way
+of writing down the list changes.</strong></p>
+<h3 id="the-timeout-struct-timeval">The timeout:
+<code>struct timeval</code></h3>
+<p><code>poll()</code> takes milliseconds (<code>-1</code> = forever,
+<code>0</code> = don’t wait). <code>select()</code> takes a pointer to a
+<code>struct timeval { seconds, microseconds }</code>:</p>
+<table>
+<thead>
+<tr>
+<th>You pass</th>
+<th>Meaning</th>
+<th><code>poll()</code> equivalent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>nullptr</code></td>
+<td>wait forever</td>
+<td><code>-1</code></td>
+</tr>
+<tr>
+<td><code>{0, 0}</code></td>
+<td>don’t wait at all, just check</td>
+<td><code>0</code></td>
+</tr>
+<tr>
+<td><code>{1, 500000}</code></td>
+<td>wait at most 1.5 s</td>
+<td><code>1500</code></td>
+</tr>
+</tbody>
+</table>
+<p>One more trap: on Linux, <code>select()</code> <strong>also
+overwrites the timeval</strong> with the time left. So, like the
+bitmaps, you have to set it again before every call.</p>
+<div class="analogy">
+<p><b>The restaurant, continued:</b> <code>poll()</code> is the waiter
+handing the kitchen a <b>list of table numbers</b>, each with a note
+(“water?” / “bill ready?”). <code>select()</code> is a <b>printed
+seating chart with exactly 1,024 seats</b>: the waiter ticks the seats
+to watch, and the kitchen hands the chart back with only the ready seats
+still ticked, so the waiter has to print a fresh chart every time. And
+table 1,025? <b>It isn’t on the chart.</b></p>
+</div>
+<hr />
+<h1
+id="part-2-the-1024-wall-why-select-would-break-on-experiment-b">Part 2
+— The 1,024 wall: why <code>select()</code> would break on Experiment
+B</h1>
+<p>An <code>fd_set</code> has room for fds <strong>0 to 1023</strong>.
+That size is fixed when glibc is compiled:
+<code>FD_SETSIZE = 1024</code>. It can’t grow at run time.</p>
+<p>Now look at Week 3’s Experiment B:</p>
+<pre class="text"><code>===== N = 2000 held connections =====
+open fds                   5        2005           5            2000       1.0</code></pre>
+<p>Pulse had 2,005 open fds, so its newest clients had <strong>fd
+numbers up to 2004</strong>. With <code>select()</code>:</p>
+<ul>
+<li><code>FD_SET(1500, &amp;readfds)</code> writes <strong>bit 1500 of a
+1,024-bit array</strong>: that’s outside the array, into whatever memory
+comes next. That’s a <strong>memory-corruption bug</strong>, not just
+“doesn’t work”.</li>
+<li>With modern glibc and <code>_FORTIFY_SOURCE</code> (on by default in
+Ubuntu’s g++ whenever you optimize, <code>-O1</code> and up), the macro
+checks this and <strong>kills the program</strong>:
+<code>*** bit out of range 0 - FD_SETSIZE on fd_set ***: terminated</code>
+(Experiment E shows both versions).</li>
+</ul>
+<p>So a <code>select()</code> Pulse would <strong>crash, or silently
+corrupt memory, at its 1,021st client</strong>, long before the 10,240
+<code>ulimit</code>. <code>poll()</code> has no such wall. Its array is
+as long as you make it, which is why Week 3 handled 2,000 clients
+without noticing.</p>
+<p>It isn’t about <em>how many</em> fds you watch, but about the
+<strong>fd number</strong>. Even a server watching only 3 sockets breaks
+if one of them happens to be fd 1,100 (say, because the process opened
+lots of files). This is the main reason real servers moved off
+<code>select()</code>.</p>
+<p>▶ We’ll <strong>see</strong> this in Experiment E with a tiny
+standalone program, not by building a whole <code>select()</code> Pulse:
+the spec says <em>“Do not build a second full server using
+<code>select()</code>.”</em></p>
+<details>
+<summary>
+▶ Why does select() look like this at all? (optional)
+</summary>
+<p>In 1983, a process could have at most 20 or so open files. A fixed
+bitmap was the simplest, smallest and fastest way to pass a set of small
+numbers to the kernel: 1,024 bits is just 128 bytes. The kernel can
+check “which of these are ready” with fast bit operations. It was a good
+design for its time. The limits only hurt once servers wanted thousands
+of connections, which is the “C10K problem” people wrote about around
+1999, and which <code>poll()</code> and later <code>epoll</code> were
+used to solve.</p>
+</details>
+<hr />
+<h1 id="part-3-select-vs-poll-side-by-side">Part 3 —
+<code>select()</code> vs <code>poll()</code>, side by side</h1>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th></th>
+<th><code>select()</code></th>
+<th><code>poll()</code> (Pulse)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>How you describe the list</td>
+<td>three bitmaps (<code>fd_set</code>): read / write / except</td>
+<td>one array of <code>pollfd {fd, events, revents}</code></td>
+</tr>
+<tr>
+<td>Biggest fd it can handle</td>
+<td><strong>1,023</strong> (<code>FD_SETSIZE</code>)</td>
+<td>any fd you can open (up to <code>ulimit -n</code>)</td>
+</tr>
+<tr>
+<td>Size it sends to the kernel</td>
+<td>always 3 × 128 bytes, scanned up to <code>max_fd</code></td>
+<td>8 bytes × number of fds (2,001 × 8 = <strong>16 KB</strong> at 2,000
+clients)</td>
+</tr>
+<tr>
+<td>Is your input destroyed?</td>
+<td><strong>yes</strong>: bitmaps and timeout overwritten → rebuild
+every call</td>
+<td>no: <code>events</code> is kept, the answer goes into
+<code>revents</code></td>
+</tr>
+<tr>
+<td>Errors / hang-ups</td>
+<td>not reported directly: shows up as “readable” and
+<code>read()</code> tells you</td>
+<td><code>POLLERR</code>, <code>POLLHUP</code>, <code>POLLNVAL</code> in
+<code>revents</code></td>
+</tr>
+<tr>
+<td>Timeout</td>
+<td><code>struct timeval</code> (µs), overwritten</td>
+<td><code>int</code> milliseconds</td>
+</tr>
+<tr>
+<td>Finding the ready ones afterwards</td>
+<td>check <code>FD_ISSET</code> for <strong>every</strong> fd</td>
+<td>check <code>revents</code> of <strong>every</strong> entry</td>
+</tr>
+<tr>
+<td>What kind of tool</td>
+<td>readiness notification</td>
+<td>readiness notification</td>
+</tr>
+</tbody>
+</table>
+<p>In Pulse’s case, the “rebuild every call” difference matters less
+than it looks: <strong><code>run_poll_loop()</code> rebuilds its
+<code>pollfd</code> list every round anyway</strong>, because connection
+states change (Reading → Writing). So the real wins of
+<code>poll()</code> for Pulse are <strong>no 1,024 wall</strong> and
+<strong>clearer error reporting</strong>.</p>
+<hr />
+<h1 id="part-4-what-both-still-waste-and-why-epoll-is-next">Part 4 —
+What <em>both</em> still waste, and why <code>epoll</code> is next</h1>
+<p>Look again at what Pulse does <strong>every round</strong> in Week 3
+with 2,000 idle clients, when <strong>one</strong>
+<code>curl /hello</code> arrives:</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Step</th>
+<th>Work done</th>
+<th>For</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Build the list</td>
+<td>2,001 <code>pollfd</code>s written</td>
+<td>1 ready socket</td>
+</tr>
+<tr>
+<td>2. <code>poll()</code></td>
+<td>16 KB copied into the kernel; the kernel checks <strong>all
+2,001</strong> sockets and hooks itself onto each one’s wait queue to
+sleep, then unhooks from all 2,001 when it wakes</td>
+<td>1 ready socket</td>
+</tr>
+<tr>
+<td>3. Visit</td>
+<td>Pulse loops over <strong>all 2,001</strong> <code>revents</code> to
+find the one that isn’t 0</td>
+<td>1 ready socket</td>
+</tr>
+</tbody>
+</table>
+<p>So every wake-up costs work <strong>proportional to the total number
+of clients</strong>, even though almost all of them are idle. Week 3’s
+Experiment C woke Pulse <strong>40 times per slow request</strong>. With
+2,000 idle clients also connected, each of those 40 wake-ups would mean
+scanning all 2,000 entries, three times.</p>
+<p>At 2,000 clients it’s still cheap. We saw 0.0% CPU while idle,
+because when nothing happens, <code>poll()</code> just sleeps. The cost
+only shows up when <strong>many connections are open AND traffic is
+flowing</strong>. That’s what this week’s Experiment B (responsiveness)
+and C (throughput) look at.</p>
+<h3 id="the-idea-behind-epoll-month-4-motivation-only">The idea behind
+<code>epoll</code> (Month 4, motivation only)</h3>
+<p>The waste comes from one thing: <strong>the kernel forgets the list
+after every call.</strong> Pulse has to hand over the whole list again,
+and the kernel has to check it all again, every time.</p>
+<p><code>epoll</code> changes the deal:</p>
+<ol type="1">
+<li><strong>Register each socket once</strong> (when it’s accepted), and
+the kernel <em>remembers</em> the list.</li>
+<li>When a packet arrives, the kernel itself puts that socket on a
+<strong>“ready” list</strong>.</li>
+<li><code>epoll_wait()</code> hands back <strong>only the ready
+sockets</strong>: 1, not 2,001.</li>
+</ol>
+<p>So the cost per wake-up depends on <strong>how many are
+ready</strong>, not on how many are connected.</p>
+<div class="analogy">
+<p><b>The restaurant:</b> <code>poll()</code>/<code>select()</code>:
+every time the waiter sits down, they hand the kitchen the <b>full list
+of 2,000 tables</b>, the kitchen checks every table, and hands back the
+whole list with one table marked. <code>epoll</code>: tables are
+<b>registered once</b> at the door; when a table rings, its number goes
+onto a <b>short “needs you” board</b>, and the waiter reads only the
+board.</p>
+</div>
+<p>We <strong>don’t</strong> build <code>epoll</code> this month (spec,
+section 5). Month 4 starts with this exact question: <em>at what number
+of connections does <code>poll()</code>’s “scan everything” start to
+hurt Pulse?</em></p>
+<hr />
+<h1 id="part-5-the-cracks-in-pulses-loop">Part 5 — The cracks in Pulse’s
+loop</h1>
+<p>The spec’s Week 4 job: <em>“ensure connection cleanup is reliable…
+error and hangup events are handled… tests for disconnects and malformed
+requests.”</em> Here is what can go wrong in <strong>today’s</strong> <a
+href="../../src/event_loop_server.cpp">event_loop_server.cpp</a>, and
+what is already handled.</p>
+<h3
+id="a.-a-client-disconnects-in-the-middle-already-handled-not-yet-tested">5a.
+A client disconnects in the middle (already handled, not yet
+tested)</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>When the client leaves</th>
+<th>What the kernel says</th>
+<th>What Pulse does now</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>before sending anything</td>
+<td><code>POLLIN</code>, then <code>read()</code> = 0</td>
+<td><code>handle_read</code>: <code>peer_closed</code>, parser says
+Incomplete → close (“client closed before completing a request”). Seen
+in Week 3 Exp A’s log</td>
+</tr>
+<tr>
+<td>halfway through a request (<code>"GET /hel"</code> then gone)</td>
+<td><code>POLLIN</code>, <code>read()</code> = 0</td>
+<td>same path → close</td>
+</tr>
+<tr>
+<td>while Pulse is sending a big response (<code>/big</code>)</td>
+<td><code>POLLOUT</code>/<code>POLLERR</code>, then <code>write()</code>
+= -1 with <strong><code>EPIPE</code></strong> or
+<strong><code>ECONNRESET</code></strong></td>
+<td><code>handle_write</code>: real error → close. And
+<strong><code>SIGPIPE</code> is ignored</strong> (main.cpp, since Month
+2 Week 2), otherwise writing to a closed socket <strong>kills the whole
+server</strong>, with every client on it</td>
+</tr>
+<tr>
+<td>the cable is pulled (no goodbye at all)</td>
+<td><strong>nothing</strong>, ever</td>
+<td><strong>not handled</strong>: see 5d</td>
+</tr>
+</tbody>
+</table>
+<p>In every case the <code>Connection</code> becomes
+<code>Closed</code>, and <code>remove_closed_connections()</code> frees
+it and its fd (Week 3 Exp B: all fds back to 5 afterwards). This week we
+<strong>test</strong> these paths on purpose, especially “disconnect
+during a 16 MB <code>/big</code> write”, which no experiment has done
+yet.</p>
+<h3
+id="b.-malformed-requests-already-handled-not-yet-tested-on-the-loop">5b.
+Malformed requests (already handled, not yet tested on the loop)</h3>
+<p><code>handle_read</code> → parser says <strong>Malformed</strong> →
+<code>start_response(400)</code> → Writing → close. And a request bigger
+than <code>kMaxRequestSize</code> (1 MiB) gets an error instead of
+growing <code>input_buffer</code> forever. Month 1 tested these on the
+blocking server. This week we test them on the <strong>event
+loop</strong>, because there the question is also <em>“does one bad
+client hurt anyone else?”</em></p>
+<h3 id="c.-the-emfile-trap-how-poll-can-busy-loop-again-not-handled">5c.
+The EMFILE trap: how <code>poll()</code> can busy-loop again
+(<strong>not handled</strong>)</h3>
+<p>This is the one real bug left. Follow it step by step:</p>
+<ol type="1">
+<li>Pulse has used all its fds (<code>ulimit -n</code>, 10,240 here). A
+new client connects. The kernel finishes the TCP handshake on its own
+and puts the client in the <strong>listen queue</strong> (the backlog
+from Month 1).</li>
+<li><code>poll()</code> says the door is <strong>ready</strong>
+(<code>POLLIN</code>: someone is waiting).</li>
+<li><code>accept()</code> fails with
+<strong><code>EMFILE</code></strong> (“too many open files”). The client
+<strong>stays in the queue</strong>.</li>
+<li>Back to <code>poll()</code>. The door is <strong>still
+ready</strong>, because the client is still waiting, so
+<code>poll()</code> returns <strong>immediately</strong>.</li>
+<li><code>accept()</code> → <code>EMFILE</code> again → back to step 4.
+<strong>Forever, as fast as the CPU allows.</strong></li>
+</ol>
+<p>That’s the Week 2 busy loop again: <strong>100% CPU, state
+<code>R</code></strong>. And it happens exactly when the server is
+already under the most pressure. The comment in <a
+href="../../src/event_loop_server.cpp#L316-L322"><code>accept_new_clients()</code></a>
+already describes it. We only made sure the log isn’t flooded
+(<code>accept_failing_</code>). The CPU still spins.</p>
+<p>It’s the same mistake as the <code>POLLOUT</code> trap (Week 3, Part
+4): <strong>asking the kernel about something that is always “ready” but
+that we can’t act on.</strong> The fix follows the same rule:</p>
+<blockquote>
+<p><strong>Don’t ask about the door while you can’t accept.</strong></p>
+</blockquote>
+<p>While <code>accept()</code> is failing with <code>EMFILE</code>,
+leave the door <strong>out</strong> of the <code>pollfd</code> list (or
+ask for <code>events = 0</code>). Put it back when a connection closes
+and frees an fd. Also give <code>poll()</code> a timeout (say 1 s) while
+the door is paused, so Pulse retries even if no connection closes.</p>
+<p>We’ll <strong>reproduce the bug first</strong> (lower the limit with
+<code>ulimit -n 64</code> so it’s easy to hit), watch <code>R</code> and
+~100% CPU, then fix it and watch it go back to <code>S</code> in
+<code>do_sys_poll</code>.</p>
+<details>
+<summary>
+▶ How do real servers handle EMFILE? (optional)
+</summary>
+<p>Two common answers:</p>
+<ul>
+<li><strong>Pause the door</strong> (what we’ll do): stop watching the
+listening socket for a while. nginx does this: it logs “accept() failed
+(24: Too many open files)” and disables accepting for a short time.</li>
+<li><strong>The spare-fd trick</strong> (libev, and Node.js through
+libuv): keep one fd open for nothing,
+e.g. <code>open("/dev/null")</code>. On <code>EMFILE</code>, close it,
+<code>accept()</code> the waiting client, <strong>close that client
+straight away</strong>, and reopen the spare. The client gets a clean
+“connection closed” instead of hanging in the queue.</li>
+</ul>
+<p>Either way, the rule is the same: <strong>never leave something in
+the poll list that is ready but that you can’t act on.</strong></p>
+</details>
+<h3
+id="d.-silent-clients-hold-an-fd-forever-known-limit-not-this-month">5d.
+Silent clients hold an fd forever (known limit, not this month)</h3>
+<p>A client that connects and never sends anything keeps its
+<code>Connection</code> and fd <strong>forever</strong>. Pulse never
+times it out. Week 3 showed that this costs no CPU and only ~7 KB. But
+each one uses <strong>1 of the 10,240 fds</strong>. So 10,240 silent
+connections, which is easy for an attacker to open (the “Slowloris”
+attack), would fill every slot and bring us straight into 5c.</p>
+<p>Real servers close a connection that has been idle too long (nginx’s
+default <code>client_header_timeout</code> is 60 s). Doing that needs a
+<code>last_activity</code> time in the <code>Connection</code> and a
+<code>poll()</code> timeout to check it. The spec lists
+<code>last_activity</code> as optional. We’ll <strong>note it as a known
+limit</strong> in the README rather than add it now, to keep Month 3’s
+scope.</p>
+<hr />
+<h1 id="part-6-measuring-fairly-what-month-2-week-4-taught-us">Part 6 —
+Measuring fairly (what Month 2 Week 4 taught us)</h1>
+<p>The spec’s benchmark rules, and the reason behind each, from our
+<strong>own</strong> past mistakes:</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Why: what happened to Pulse</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Month 1, 2 and 3 <strong>in one sitting</strong>, back to back</td>
+<td>the same Month 2 code gave ~3,200 req/s one day and ~8,500 the next
+(WSL2 on a laptop). Numbers from different days can’t be compared</td>
+</tr>
+<tr>
+<td>Same <code>-n</code>, <code>-c</code>, route (<code>/hello</code>),
+and Release build for all three</td>
+<td>otherwise you’re comparing settings, not servers</td>
+</tr>
+<tr>
+<td>Pulse’s log to <strong><code>/dev/null</code></strong></td>
+<td>logging to the OneDrive folder capped Pulse at ~1,180 req/s instead
+of ~4,300 (Month 2 Week 2)</td>
+</tr>
+<tr>
+<td>Record the <strong>client’s</strong> CPU too (<code>ab%</code>)</td>
+<td><code>ab</code> is <strong>single-threaded</strong>. In Month 2 Week
+4 it sat at <strong>99%</strong>, so the “req/s” we saw was
+<em>ab’s</em> limit, not Pulse’s</td>
+</tr>
+<tr>
+<td>Look at p50 <strong>and</strong> p99, not just req/s</td>
+<td>Month 1 had a high req/s but a ~1 s worst case at 200 clients (the
+listen queue overflowed)</td>
+</tr>
+</tbody>
+</table>
+<p>Month 2’s <code>bench.sh</code> already does all of this: req/s,
+p50/p95/p99/max, Pulse’s CPU, the thread count, RSS and
+<code>ab%</code>. It finds Pulse with <code>pgrep -x pulse</code>, so it
+works for Month 3 unchanged.</p>
+<p><strong>A question to think about before the benchmark:</strong> for
+one quick <code>/hello</code>, what does each version do?</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th></th>
+<th>The extra work per request (besides read + parse + write)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Month 1</td>
+<td>nothing: accept, read, write, close, all in one blocking thread</td>
+</tr>
+<tr>
+<td>Month 2</td>
+<td><strong>creates and destroys a thread</strong> (Month 2 Week 4: why
+it was slower than Month 1)</td>
+</tr>
+<tr>
+<td>Month 3</td>
+<td>a <code>poll()</code> round or two, <code>fcntl</code> to set
+non-blocking, the <code>map</code> insert/erase, and rebuilding the
+<code>pollfd</code> list</td>
+</tr>
+</tbody>
+</table>
+<p>So where will Month 3 land: near Month 1, near Month 2, or below
+both? <strong>Write your guess first.</strong> And because
+<code>ab</code> may hit 99% again, also think about how you’d know
+whether the number is Pulse’s limit or <code>ab</code>’s.</p>
+<details>
+<summary>
+▶ What about wrk? (optional)
+</summary>
+<p><code>wrk</code> is a load generator that runs <strong>several
+threads</strong> and keeps connections busy. It can produce far more
+load than <code>ab</code>. It isn’t installed here
+(<code>which wrk</code> finds nothing). Note that Pulse closes the
+connection after every request (<code>Connection: close</code>, no
+keep-alive, spec section 13), so <code>wrk</code> would open a new
+connection for every request, like <code>ab</code> does. If you want to
+try it: <code>sudo apt install wrk</code>, then
+<code>wrk -t4 -c100 -d10s http://localhost:8080/hello</code>. It’s
+optional. The spec says “evaluate if available”.</p>
+</details>
+<hr />
+<h1 id="part-7-month-1-vs-month-2-vs-month-3">Part 7 — Month 1 vs Month
+2 vs Month 3</h1>
+<p>This is the spec’s report table. The rows we’ve measured are filled
+in, and the rest is this week’s work:</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Month 1</th>
+<th>Month 2</th>
+<th>Month 3 (<code>poll</code>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Architecture</td>
+<td>1 thread, blocking</td>
+<td>thread per connection</td>
+<td>1 thread, <code>poll()</code> event loop</td>
+</tr>
+<tr>
+<td>Threads</td>
+<td>1</td>
+<td>1 + 1 per client (2,001 at 2,000)</td>
+<td><strong>1</strong></td>
+</tr>
+<tr>
+<td>File descriptors</td>
+<td>1 per client (one at a time)</td>
+<td>1 per client</td>
+<td><strong>1 per client</strong> (same!)</td>
+</tr>
+<tr>
+<td>Per-connection thread stack</td>
+<td>no</td>
+<td>yes (8 MB reserved, ~11 KB used)</td>
+<td><strong>no</strong></td>
+</tr>
+<tr>
+<td>Silent client</td>
+<td><strong>freezes everyone</strong> (curl timed out)</td>
+<td>isolated by its own thread</td>
+<td>ignored by <code>poll()</code> until it sends something</td>
+</tr>
+<tr>
+<td>Idle CPU</td>
+<td>0%</td>
+<td>0%</td>
+<td><strong>0%</strong> (Week 2’s busy loop: 99.7%)</td>
+</tr>
+<tr>
+<td>Where a client’s progress lives</td>
+<td>local variables</td>
+<td>the worker’s stack</td>
+<td>an explicit <code>Connection</code></td>
+</tr>
+<tr>
+<td>Memory per idle client (whole system)</td>
+<td>–</td>
+<td>~48 KB</td>
+<td><strong>~7 KB</strong></td>
+</tr>
+<tr>
+<td>Slow handler (<code>/slow</code> sleeping)</td>
+<td>everyone waits</td>
+<td>only its client waits</td>
+<td><strong>everyone waits</strong> (so it doesn’t sleep)</td>
+</tr>
+<tr>
+<td>Throughput (<code>/hello</code>)</td>
+<td>~14,000 req/s (Month 2 Wk 4, another day)</td>
+<td>~8,500 req/s (Month 2 Wk 4, another day)</td>
+<td><strong>measure, all three again</strong></td>
+</tr>
+<tr>
+<td>p50 / p99 latency</td>
+<td>measure</td>
+<td>measure</td>
+<td>measure</td>
+</tr>
+<tr>
+<td>Responsiveness with 2,000 idle clients connected</td>
+<td>–</td>
+<td>measure</td>
+<td>measure</td>
+</tr>
+</tbody>
+</table>
+<p>Month 3’s win is <strong>not</strong> “faster”. It’s <strong>“not
+stuck, and cheap per connection”</strong>. Whether it’s also fast is
+what Experiment C finds out.</p>
+<hr />
+<h1 id="part-8-what-well-build-this-week">Part 8 — What we’ll build this
+week</h1>
+<p>Small, on purpose. The spec says Week 4 is <em>“primarily about
+understanding, testing and documentation.”</em></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>What</th>
+<th>Where</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Fix the EMFILE trap</strong></td>
+<td><code>run_poll_loop()</code> /
+<code>accept_new_clients()</code></td>
+<td>pause the door while <code>accept()</code> fails, and resume when an
+fd frees up (Part 5c)</td>
+</tr>
+<tr>
+<td><strong>Disconnect + malformed tests</strong></td>
+<td>a new test script in <code>Month3/Week4/</code></td>
+<td>client vanishes before, during, and after its request, including
+mid-<code>/big</code>; garbage requests; a too-large request. Pass =
+correct answer or clean close, no fd leak, others unaffected</td>
+</tr>
+<tr>
+<td><strong>Tiny <code>select()</code> experiment</strong></td>
+<td><code>Month3/Week4/select_experiment.cpp</code> (standalone)</td>
+<td>watch a few sockets with <code>select()</code>; print the bitmaps
+before and after; then try an fd ≥ 1024 and watch it break (Part 2)</td>
+</tr>
+<tr>
+<td><strong>Benchmark</strong></td>
+<td>reuse <code>Month2/Week4/bench.sh</code></td>
+<td>Month 1 vs 2 vs 3, one sitting</td>
+</tr>
+<tr>
+<td><strong>README + architecture</strong></td>
+<td><code>README.md</code></td>
+<td>Month 3 = Done; the comparison table; the diagram; known limits (no
+idle timeout, one thread runs all handlers)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Not</strong> this week: <code>epoll</code>, timeouts,
+keep-alive, a full <code>select()</code> server, threads in the
+loop.</p>
+<hr />
+<h1 id="part-9-the-experiments-this-week">Part 9 — The experiments this
+week</h1>
+<p>Full commands, predictions and results will go in
+<strong>notes.html</strong>, as before.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Experiment</th>
+<th>What we’ll do</th>
+<th>The Pulse question</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>A — Idle connection scaling</strong></td>
+<td><code>hold_connections.py</code> at 100 / 500 / 1,000 / 2,000, Month
+2 vs Month 3 (re-confirm Week 3 B, for the final report)</td>
+<td>Threads, fds, RSS, CPU per client. Do fds really not disappear?</td>
+</tr>
+<tr>
+<td><strong>B — Responsiveness under idle load</strong></td>
+<td>hold 2,000 silent clients, then time many <code>/hello</code>s;
+compare with 0 idle clients</td>
+<td>Does <code>poll()</code>’s “scan everything” (Part 4) make each
+request slower when 2,000 others are connected? Month 2 vs Month 3</td>
+</tr>
+<tr>
+<td><strong>C — Throughput</strong></td>
+<td><code>bench.sh</code> on Month 1, 2, 3, same sitting,
+<code>ab</code> CPU visible</td>
+<td>req/s, p50, p99. Where does Month 3 land, and is it Pulse’s limit or
+<code>ab</code>’s?</td>
+</tr>
+<tr>
+<td><strong>D — Descriptor behavior</strong></td>
+<td><code>ss -ltnp</code>,
+<code>ls /proc/&lt;pid&gt;/fd \| wc -l</code>, <code>ps -T</code>; then
+the <strong>EMFILE trap</strong> with <code>ulimit -n 64</code>, before
+and after the fix; then the disconnect / malformed tests</td>
+<td>Threads constant? fds back to baseline? Does running out of fds
+still busy-loop?</td>
+</tr>
+<tr>
+<td><strong>E — <code>select()</code> vs
+<code>poll()</code></strong></td>
+<td>the tiny <code>select_experiment.cpp</code></td>
+<td>What does each one need from you per call? What happens at fd
+1,024?</td>
+</tr>
+</tbody>
+</table>
+<p>The two headline questions: <strong>Is Month 3 faster than Month
+2?</strong> And <strong>does running out of fds send Pulse back to 100%
+CPU?</strong></p>
+<hr />
+<h1 id="part-10-concept-check">Part 10 — Concept check</h1>
+<p>Try answering these in your own words. They’re this week’s success
+criteria, plus the cracks:</p>
+<ol type="1">
+<li>What does <code>select()</code> do? What are <code>fd_set</code>,
+<code>FD_SET</code> and <code>FD_ISSET</code>?</li>
+<li>How is it different from <code>poll()</code>? Name two things
+<code>select()</code> destroys on every call.</li>
+<li>Why would a <code>select()</code> version of Pulse break during Week
+3’s Experiment B? (Hint: fd 2004.)</li>
+<li>Why are both <code>select()</code> and <code>poll()</code> called
+<em>readiness</em> notification? What do they <strong>not</strong> tell
+you?</li>
+<li>With 2,000 idle clients and one active one, what work does each
+<code>poll()</code> round do? Why is that the reason to learn
+<code>epoll</code> next?</li>
+<li>Why doesn’t non-blocking I/O mean zero memory or zero fds per
+connection? (Week 3 Exp B: 2,005 fds, ~7 KB each.)</li>
+<li>Pulse runs out of fds and a new client connects. Walk through what
+happens in <code>run_poll_loop()</code>. Why does the CPU go to 100%,
+and what’s the fix? What other trap does this remind you of?</li>
+<li>A client disconnects while Pulse is writing it 16 MB. What does
+<code>write()</code> return, what would kill the server if we hadn’t
+handled it, and where is that handled?</li>
+<li>Before the benchmark: will Month 3 beat Month 2 on
+<code>/hello</code> req/s? Why might it, and why might <code>ab</code>
+hide the answer?</li>
+</ol>
+</body>
+</html>

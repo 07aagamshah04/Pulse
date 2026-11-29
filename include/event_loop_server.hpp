@@ -26,6 +26,7 @@
  *       compare against it.
  *   LoopMode::Poll (Week 3): poll() — sleep until the kernel says some
  *       sockets are ready, then visit only those. ~0% CPU when idle.
+ *       Week 4: also stays at ~0% when out of fds (door_paused_).
  * Everything else (handle_read, handle_write, Connection) is shared by both:
  * only the "who, when" part of the loop differs (Week 3 doc, Part 6).
  * ============================================================================= */
@@ -64,9 +65,19 @@ private:
     LoopMode mode_;
 
     /* MONTH 3 / WEEK 3: true while accept() keeps failing for a reason other
-       than EAGAIN (typically EMFILE: "too many open files"). Only used so the
-       error is logged ONCE per streak instead of on every loop round. */
+       than EAGAIN (typically EMFILE: "too many open files"). Used so the
+       error is logged ONCE per streak. (The CPU side of that problem is
+       door_paused_, below.) */
     bool accept_failing_ = false;
+
+    /* MONTH 3 / WEEK 4 — the EMFILE fix (Week 4 doc, Part 5c). true while
+       the listening socket ("the door") is LEFT OUT of poll()'s questions,
+       because accept() can't succeed right now (no free fd). Without this,
+       the waiting client keeps the door "ready", poll() returns at once,
+       accept() fails again — a busy loop at 100% CPU. Cleared when a
+       connection closes (an fd is free again) or after a 1 s poll() timeout
+       (just try again). */
+    bool door_paused_ = false;
 
     /* MONTH 3 / WEEK 2 — every open connection, keyed by its fd.
        C++ note: std::map<int, Connection> stores each Connection in its own

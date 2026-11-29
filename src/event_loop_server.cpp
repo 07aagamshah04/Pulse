@@ -87,7 +87,7 @@ EventLoopServer::EventLoopServer(uint16_t port, Router router, ServerStats &stat
 
     std::ostringstream line;
     line << "Pulse listening on port " << port_ << "... (MONTH 3 "
-         << (mode_ == LoopMode::Poll ? "WEEK 3 poll() event loop" : "WEEK 2 busy loop")
+         << (mode_ == LoopMode::Poll ? "WEEK 3/4 poll() event loop" : "WEEK 2 busy loop")
          << ": ONE thread, non-blocking sockets, stats mode: " << ServerStats::mode_name() << ")";
     log_line(line.str());
 }
@@ -108,7 +108,8 @@ void EventLoopServer::run()
  * MONTH 3 / WEEK 3 — the event loop (Week 3 doc, Parts 3–6)
  *
  *   loop forever:
- *       build the list: the door -> POLLIN, each Connection -> POLLIN or POLLOUT (by state)
+ *       build the list: the door -> POLLIN (nothing while paused, Week 4),
+ *                       each Connection -> POLLIN or POLLOUT (by state)
  *       poll(list)            <- the ONLY place this thread ever waits
  *       the door is ready     -> accept until EAGAIN
  *       a client is ready     -> handle_read / handle_write (Week 2, unchanged)
@@ -132,7 +133,13 @@ void EventLoopServer::run_poll_loop()
          *    first few rounds this allocates nothing.
          * --------------------------------------------------------------- */
         fds.clear();
-        fds.push_back(pollfd{listen_socket_.fd(), POLLIN, 0}); // fds[0]: the door — "tell me when someone is waiting"
+        /* fds[0]: the door — "tell me when someone is waiting".
+           MONTH 3 / WEEK 4: while the door is paused (EMFILE, doc Part 5c),
+           ask about it for NOTHING (events = 0). It stays at fds[0] so the
+           rest of the loop doesn't change, but poll() can't wake us for it:
+           the same rule as POLLOUT — never ask about something that's
+           "ready" but that we can't act on. */
+        fds.push_back(pollfd{listen_socket_.fd(), static_cast<short>(door_paused_ ? 0 : POLLIN), 0});
 
         for (const auto &entry : connections_)
         {
@@ -153,7 +160,16 @@ void EventLoopServer::run_poll_loop()
          *    here, state S — the kernel wakes it when packets arrive.
          *    C++ note: nfds_t is poll()'s own unsigned type for the count.
          * --------------------------------------------------------------- */
-        int ready = ::poll(fds.data(), static_cast<nfds_t>(fds.size()), -1);
+        /* MONTH 3 / WEEK 4: while the door is paused, wake up after at most
+           1 s anyway and try accept() again — in case no connection closes
+           to free an fd. (1 wake-up per second instead of ~millions.) */
+        int timeout_ms = door_paused_ ? 1000 : -1;
+        int ready = ::poll(fds.data(), static_cast<nfds_t>(fds.size()), timeout_ms);
+        if (ready == 0)
+        {
+            door_paused_ = false; // the 1 s timeout: re-open the door and try once more
+            continue;
+        }
         if (ready == -1)
         {
             if (errno == EINTR)
@@ -285,7 +301,14 @@ void EventLoopServer::remove_closed_connections()
         if (it->second.state == ConnState::Closed)
         {
             stats_.on_connection_closed();
-            it = connections_.erase(it);
+            it = connections_.erase(it); // the Socket's destructor closes the fd here
+            /* MONTH 3 / WEEK 4: an fd just became free — if the door was
+               paused because of EMFILE, start asking about it again. */
+            if (door_paused_)
+            {
+                door_paused_ = false;
+                log_line("an fd was freed -> watching the door again");
+            }
         }
         else
         {
@@ -313,20 +336,23 @@ void EventLoopServer::accept_new_clients()
             {
                 continue;
             }
-            /* MONTH 3 / WEEK 3 — e.g. EMFILE, "too many open files": the
+            /* MONTH 3 / WEEK 3–4 — e.g. EMFILE, "too many open files": the
                process has hit its fd limit (`ulimit -n`). The client stays
-               queued at the door, so poll() keeps reporting the door as
-               ready, and we come straight back here, round after round,
-               until some connection closes and frees an fd. Logged once per
-               streak so the log isn't flooded. (Raise the limit for the big
-               tests: `ulimit -n 10000`.) */
+               queued at the door, so the door stays "ready". Week 3 kept
+               asking poll() about it anyway -> poll() returned at once, every
+               round: 100% CPU (Week 4, Experiment D2). Now we PAUSE THE DOOR:
+               run_poll_loop() stops asking about it until a connection closes
+               or 1 s passes (Week 4 doc, Part 5c). Logged once per streak so
+               the log isn't flooded. */
             if (!accept_failing_)
             {
                 std::ostringstream err;
-                err << "accept: " << std::strerror(errno) << " (logged once until accept() works again)";
+                err << "accept: " << std::strerror(errno)
+                    << " -> pausing the door until an fd is free (logged once until accept() works again)";
                 log_error(err.str());
                 accept_failing_ = true;
             }
+            door_paused_ = true;
             return;
         }
         accept_failing_ = false;
