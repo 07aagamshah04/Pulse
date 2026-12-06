@@ -1,0 +1,1185 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Pulse Month 4 Week 1 Notes</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+    /* CSS for syntax highlighting */
+    pre > code.sourceCode { white-space: pre; position: relative; }
+    pre > code.sourceCode > span { line-height: 1.25; }
+    pre > code.sourceCode > span:empty { height: 1.2em; }
+    .sourceCode { overflow: visible; }
+    code.sourceCode > span { color: inherit; text-decoration: inherit; }
+    div.sourceCode { margin: 1em 0; }
+    pre.sourceCode { margin: 0; }
+    @media screen {
+    div.sourceCode { overflow: auto; }
+    }
+    @media print {
+    pre > code.sourceCode { white-space: pre-wrap; }
+    pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
+    }
+    pre.numberSource code
+      { counter-reset: source-line 0; }
+    pre.numberSource code > span
+      { position: relative; left: -4em; counter-increment: source-line; }
+    pre.numberSource code > span > a:first-child::before
+      { content: counter(source-line);
+        position: relative; left: -1em; text-align: right; vertical-align: baseline;
+        border: none; display: inline-block;
+        -webkit-touch-callout: none; -webkit-user-select: none;
+        -khtml-user-select: none; -moz-user-select: none;
+        -ms-user-select: none; user-select: none;
+        padding: 0 4px; width: 4em;
+        color: #aaaaaa;
+      }
+    pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+    div.sourceCode
+      {   }
+    @media screen {
+    pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+    }
+    code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+    code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+    code span.at { color: #7d9029; } /* Attribute */
+    code span.bn { color: #40a070; } /* BaseN */
+    code span.bu { color: #008000; } /* BuiltIn */
+    code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+    code span.ch { color: #4070a0; } /* Char */
+    code span.cn { color: #880000; } /* Constant */
+    code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+    code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+    code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+    code span.dt { color: #902000; } /* DataType */
+    code span.dv { color: #40a070; } /* DecVal */
+    code span.er { color: #ff0000; font-weight: bold; } /* Error */
+    code span.ex { } /* Extension */
+    code span.fl { color: #40a070; } /* Float */
+    code span.fu { color: #06287e; } /* Function */
+    code span.im { color: #008000; font-weight: bold; } /* Import */
+    code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+    code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+    code span.op { color: #666666; } /* Operator */
+    code span.ot { color: #007020; } /* Other */
+    code span.pp { color: #bc7a00; } /* Preprocessor */
+    code span.sc { color: #4070a0; } /* SpecialChar */
+    code span.ss { color: #bb6688; } /* SpecialString */
+    code span.st { color: #4070a0; } /* String */
+    code span.va { color: #19177c; } /* Variable */
+    code span.vs { color: #4070a0; } /* VerbatimString */
+    code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+  </style>
+  <style>
+      @page { margin: 1in; }
+      body {
+        font-family: -apple-system, "Segoe UI", Calibri, Arial, sans-serif;
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 2em 1em;
+        line-height: 1.55;
+        color: #1a1a1a;
+        font-size: 15px;
+      }
+      h1 { font-size: 1.7em; border-bottom: 2px solid #333; padding-bottom: 0.2em; margin-top: 1.6em; }
+      h2 { font-size: 1.3em; border-bottom: 1px solid #ccc; padding-bottom: 0.15em; margin-top: 1.4em; }
+      h3 { font-size: 1.08em; margin-top: 1.2em; }
+      pre {
+        background: #f4f4f4;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        padding: 0.8em 1em;
+        overflow-x: auto;
+        font-size: 0.85em;
+      }
+      code {
+        background: #f0f0f0;
+        padding: 0.1em 0.3em;
+        border-radius: 3px;
+        font-size: 0.9em;
+      }
+      pre code { background: none; padding: 0; }
+      table { border-collapse: collapse; margin: 1em 0; }
+      th, td { border: 1px solid #ccc; padding: 0.4em 0.8em; }
+      blockquote { border-left: 3px solid #999; margin-left: 0; padding-left: 1em; color: #444; }
+      #TOC { background: #f9f9f9; border: 1px solid #ddd; padding: 1em 1.5em; border-radius: 4px; }
+      hr { border: none; border-top: 1px solid #ccc; margin: 2em 0; }
+      .analogy {
+        background: #eef6ff;
+        border-left: 4px solid #3b82f6;
+        padding: 0.7em 1.1em;
+        margin: 1em 0;
+        border-radius: 0 4px 4px 0;
+      }
+      .example {
+        background: #f6fff0;
+        border-left: 4px solid #4caf50;
+        padding: 0.7em 1.1em;
+        margin: 1em 0;
+        border-radius: 0 4px 4px 0;
+      }
+      .analogy p:first-child, .example p:first-child { margin-top: 0; }
+      .analogy p:last-child, .example p:last-child { margin-bottom: 0; }
+  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Pulse — Month 4, Week 1: Experiments &amp;
+Results</h1>
+</header>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#what-we-built-this-week"
+id="toc-what-we-built-this-week">What we built this week</a></li>
+<li><a
+href="#experiment-a-adding-twice-and-changing-something-that-isnt-there"
+id="toc-experiment-a-adding-twice-and-changing-something-that-isnt-there">Experiment
+A — Adding twice, and changing something that isn’t there</a></li>
+<li><a href="#experiment-b-the-first-event"
+id="toc-experiment-b-the-first-event">Experiment B — The first
+event</a></li>
+<li><a href="#experiment-c-level-triggered-leaving-data-unread"
+id="toc-experiment-c-level-triggered-leaving-data-unread">Experiment C —
+Level-triggered: leaving data unread</a></li>
+<li><a href="#experiment-d-epollout-with-nothing-to-send"
+id="toc-experiment-d-epollout-with-nothing-to-send">Experiment D —
+<code>EPOLLOUT</code> with nothing to send</a></li>
+<li><a href="#experiment-e-edge-triggered-the-same-test-with-epollet"
+id="toc-experiment-e-edge-triggered-the-same-test-with-epollet">Experiment
+E — Edge-triggered: the same test with <code>EPOLLET</code></a></li>
+<li><a href="#experiment-f-the-client-closes"
+id="toc-experiment-f-the-client-closes">Experiment F — The client
+closes</a></li>
+<li><a
+href="#experiment-g-removing-del-close-without-del-and-the-dup-trap"
+id="toc-experiment-g-removing-del-close-without-del-and-the-dup-trap">Experiment
+G — Removing: <code>DEL</code>, <code>close()</code> without
+<code>DEL</code>, and the <code>dup()</code> trap</a></li>
+<li><a href="#experiment-h-poll-vs-epoll_wait-month-3s-problem-measured"
+id="toc-experiment-h-poll-vs-epoll_wait-month-3s-problem-measured">Experiment
+H — <code>poll()</code> vs <code>epoll_wait()</code>: Month 3’s problem,
+measured</a></li>
+<li><a href="#what-we-learnt-this-week"
+id="toc-what-we-learnt-this-week">What we learnt this week</a></li>
+<li><a href="#concept-check-with-answers"
+id="toc-concept-check-with-answers">Concept check, with answers</a></li>
+</ul>
+</nav>
+<style>
+details { background:#fafafa; border:1px solid #ddd; border-radius:6px; padding:0.3em 1.2em 1em; margin:1.2em 0; }
+summary { cursor:pointer; font-weight:600; padding:0.6em 0; }
+.key { background:#fff8e1; border-left:4px solid #f0c040; padding:0.8em 1.2em; margin:1.2em 0; }
+.pulse { background:#eef6ff; border-left:4px solid #3b82f6; padding:0.6em 1.1em; margin:1em 0; border-radius:0 4px 4px 0; }
+.pulse p:first-child { margin-top:0; } .pulse p:last-child { margin-bottom:0; }
+</style>
+<div class="key">
+<p><b>The week in four lines:</b><br> 1. <b><code>epoll</code> fixes
+Month 3’s problem:</b> with 4,000 idle sockets and 1 ready, one
+<code>poll()</code> call took <b>~1,300 µs</b>, while one
+<code>epoll_wait()</code> took <b>~0.65 µs</b>, the same as with 0 idle
+sockets (Exp H).<br> 2. <b>Level-triggered <code>epoll</code> behaves
+exactly like our <code>poll()</code></b>: leftover data is reported
+again and again until it’s read (Exp C). Edge-triggered reports it
+<b>once</b> and then goes silent (Exp E).<br> 3. <b>The
+<code>EPOLLOUT</code> trap is real:</b> left on with nothing to send, it
+woke the loop <b>~1.4 million times a second</b> (Exp D).<br> 4. <b>A
+closing client can still carry a full request</b> (Exp F), and
+<b><code>DEL</code> must come before <code>close()</code></b>, because
+afterwards it fails (Exp G).</p>
+</div>
+<h1 id="what-we-built-this-week">What we built this week</h1>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>File</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../epoll_basics.cpp">Month4/Week1/epoll_basics.cpp</a></td>
+<td>one small standalone program (not part of Pulse). Each experiment
+makes a fresh pair of connected TCP sockets on <code>127.0.0.1</code>:
+<strong>“client”</strong> plays the browser, <strong>“server”</strong>
+plays one of Pulse’s accepted sockets (non-blocking, like Pulse). It
+prints every <code>epoll_wait()</code> result as flag names</td>
+</tr>
+<tr>
+<td><a href="../epoll_basics.out">Month4/Week1/epoll_basics.out</a></td>
+<td>the full output of one run: the spec’s “event log”</td>
+</tr>
+</tbody>
+</table>
+<p>Pulse’s own code was <strong>not</strong> changed this week.</p>
+<p><strong>How it was run:</strong> 2026-12-06, WSL2 Ubuntu, kernel
+6.6.87, g++ <code>-O2</code>.</p>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> Month4/Week1</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">g++</span> <span class="at">-std</span><span class="op">=</span>c++17 <span class="at">-O2</span> <span class="at">-Wall</span> <span class="at">-o</span> epoll_basics epoll_basics.cpp</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="ex">./epoll_basics</span> all        <span class="co"># or one letter: ./epoll_basics C</span></span></code></pre></div>
+<p>In every experiment, <code>fd 5</code> is the “server” socket: the
+one we registered with <code>epoll</code>.</p>
+<hr />
+<h1
+id="experiment-a-adding-twice-and-changing-something-that-isnt-there">Experiment
+A — Adding twice, and changing something that isn’t there</h1>
+<p><strong>What we did:</strong> <code>ADD</code> the same socket twice,
+then <code>MOD</code> and <code>DEL</code> a socket that was never
+added, then <code>DEL</code> the same socket twice.</p>
+<p><strong>What we saw:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Call</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ADD</code> server fd (first time)</td>
+<td>ok</td>
+</tr>
+<tr>
+<td><code>ADD</code> server fd <strong>again</strong></td>
+<td><strong><code>EEXIST</code></strong> (“already in the list”)</td>
+</tr>
+<tr>
+<td><code>MOD</code> a fd never added</td>
+<td><strong><code>ENOENT</code></strong> (“not in the list”)</td>
+</tr>
+<tr>
+<td><code>DEL</code> a fd never added</td>
+<td><strong><code>ENOENT</code></strong></td>
+</tr>
+<tr>
+<td><code>MOD</code> server fd → <code>EPOLLIN|EPOLLOUT</code></td>
+<td>ok</td>
+</tr>
+<tr>
+<td><code>DEL</code> server fd, then <code>DEL</code> it
+<strong>again</strong></td>
+<td>ok, then <strong><code>ENOENT</code></strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>What it means:</strong></p>
+<ul>
+<li>The kernel keeps a real list, and it checks your requests against
+it. You can’t add something twice, and you can’t change or remove
+something that isn’t there.</li>
+<li>With <code>poll()</code> this kind of mistake was impossible: Pulse
+rebuilt the whole list every round, so it was always right. With
+<code>epoll</code>, <strong>Pulse and the kernel each keep a list, and
+they must agree</strong>. Pulse’s list is <code>connections_</code>. The
+kernel’s is the interest list.</li>
+<li>So the errors are useful alarms. In Week 2, an <code>EEXIST</code>
+or <code>ENOENT</code> would mean “our bookkeeping is wrong somewhere”,
+in the same way Month 3’s <code>POLLNVAL</code> log means “bug in
+connection bookkeeping”.</li>
+</ul>
+<div class="pulse">
+<p><b>In Pulse (Week 2):</b> exactly one <code>ADD</code> per client,
+right after <code>connections_.emplace(…)</code>; exactly one
+<code>DEL</code>, right before <code>connections_.erase(it)</code>. Log
+an error if either one fails.</p>
+</div>
+<hr />
+<h1 id="experiment-b-the-first-event">Experiment B — The first
+event</h1>
+<p><strong>What we did:</strong> registered the server socket for
+<code>EPOLLIN</code>, waited with nothing sent, then had the client send
+<code>"hello"</code> (5 bytes), waited, read everything, and waited once
+more.</p>
+<p><strong>What we saw:</strong></p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Moment</th>
+<th><code>epoll_wait()</code> returned</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>nothing sent yet</td>
+<td><code>n = 0</code> (nothing ready)</td>
+</tr>
+<tr>
+<td>after <code>"hello"</code></td>
+<td><code>n = 1</code>, <code>data.fd = 5</code>,
+<strong><code>EPOLLIN</code></strong>; 5 bytes waiting</td>
+</tr>
+<tr>
+<td>after reading all 5 bytes (<code>read()</code> then said
+<code>EAGAIN</code>)</td>
+<td><code>n = 0</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>What it means:</strong></p>
+<ul>
+<li><code>epoll_wait()</code> hands back <strong>only</strong> the ready
+socket, and <code>data.fd</code> tells us which one, so a
+<code>connections_.find(fd)</code> is all Pulse needs. There’s no array
+of everything to search through, as there was with
+<code>poll()</code>.</li>
+<li><code>EPOLLIN</code> meant “5 bytes are here”. It didn’t mean “a
+whole request is here”. That’s the same readiness-not-completion rule as
+Month 3. In a real request, those 5 bytes could have been
+<code>"GET /"</code>.</li>
+<li>Once everything was read, the socket stopped being reported. That’s
+what we want for an idle client: costing nothing until it sends
+something.</li>
+</ul>
+<hr />
+<h1 id="experiment-c-level-triggered-leaving-data-unread">Experiment C —
+Level-triggered: leaving data unread</h1>
+<p><strong>What we did:</strong> the client sent 2,000 bytes. The server
+read <strong>only 100</strong>, then called <code>epoll_wait()</code>
+three more times without reading. Then it read the rest.</p>
+<p><strong>What we saw:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Moment</th>
+<th>Unread bytes</th>
+<th>Reported?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>after 2,000 bytes arrive</td>
+<td>2,000</td>
+<td>yes, <code>EPOLLIN</code></td>
+</tr>
+<tr>
+<td>read 100, wait (2nd)</td>
+<td>1,900</td>
+<td><strong>yes</strong></td>
+</tr>
+<tr>
+<td>wait again (3rd)</td>
+<td>1,900</td>
+<td><strong>yes</strong></td>
+</tr>
+<tr>
+<td>wait again (4th)</td>
+<td>1,900</td>
+<td><strong>yes</strong></td>
+</tr>
+<tr>
+<td>read the rest (until <code>EAGAIN</code>), wait</td>
+<td>0</td>
+<td>no</td>
+</tr>
+</tbody>
+</table>
+<p><strong>What it means:</strong></p>
+<ul>
+<li>Level-triggered (the default) keeps saying “readable” <strong>for as
+long as there’s data</strong>. That’s exactly how <code>poll()</code>
+behaved in Month 3.</li>
+<li>So with level-triggered mode, Pulse <strong>can never lose a
+client</strong> by reading too little: the leftover data will be
+reported again next round.</li>
+<li>That’s why Week 2 uses level-triggered mode. Our
+<code>handle_read</code> and <code>handle_write</code> were written for
+<code>poll()</code>, and they’ll see exactly the same behavior.</li>
+</ul>
+<hr />
+<h1 id="experiment-d-epollout-with-nothing-to-send">Experiment D —
+<code>EPOLLOUT</code> with nothing to send</h1>
+<p><strong>What we did:</strong> changed the registration
+(<code>MOD</code>) from <code>EPOLLIN</code> to
+<code>EPOLLIN|EPOLLOUT</code> while we had nothing to write. We called
+<code>epoll_wait()</code> 5 times, then ran a loop for 1 second that
+waits with timeout <code>-1</code> (“sleep until something is ready”).
+Then we <code>MOD</code>ed back to <code>EPOLLIN</code>.</p>
+<p><strong>What we saw:</strong></p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Moment</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>EPOLLIN</code> only, nothing sent</td>
+<td>not reported</td>
+</tr>
+<tr>
+<td>after <code>MOD</code> to <code>EPOLLIN|EPOLLOUT</code></td>
+<td>reported <strong>5 out of 5 times</strong>,
+<code>EPOLLOUT</code></td>
+</tr>
+<tr>
+<td>a 1-second loop with timeout <code>-1</code></td>
+<td>woke up <strong>1,394,175 times</strong></td>
+</tr>
+<tr>
+<td>after <code>MOD</code> back to <code>EPOLLIN</code></td>
+<td>not reported</td>
+</tr>
+</tbody>
+</table>
+<p><strong>What it means:</strong></p>
+<ul>
+<li>A connected socket almost always has room in its send buffer, so
+<code>EPOLLOUT</code> is <strong>almost always true</strong>. If you ask
+for it while you have nothing to send, the “sleep” returns immediately,
+every time.</li>
+<li>1.4 million wake-ups a second is Month 3 Week 2’s busy loop again
+(~690k <code>EAGAIN</code>s per second back then), but this time it’s
+caused by one wrong flag.</li>
+<li>With <code>poll()</code>, Pulse rebuilt the list every round, so the
+rule <code>Writing ? POLLOUT : POLLIN</code> was applied fresh every
+time. <strong>With <code>epoll</code>, a setting stays until you change
+it.</strong> Forgetting to <code>MOD</code> back after a response has
+been sent would leave the loop spinning forever.</li>
+</ul>
+<div class="pulse">
+<p><b>In Pulse (Week 2):</b> <code>MOD</code> to <code>EPOLLOUT</code>
+next to <code>conn.state = ConnState::Writing</code>, and only if the
+first <code>write()</code> didn’t send everything. Switch
+<code>EPOLLOUT</code> off again as soon as the output is fully sent (or
+the connection closes).</p>
+</div>
+<hr />
+<h1
+id="experiment-e-edge-triggered-the-same-test-with-epollet">Experiment E
+— Edge-triggered: the same test with <code>EPOLLET</code></h1>
+<p><strong>What we did:</strong> the same as C (2,000 bytes sent, 100
+read), but registered with <code>EPOLLIN|EPOLLET</code>. Then the client
+sent 4 <strong>more</strong> bytes.</p>
+<p><strong>What we saw:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Moment</th>
+<th>Unread bytes</th>
+<th>Reported?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>after 2,000 bytes arrive</td>
+<td>2,000</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>read 100, wait (2nd)</td>
+<td>1,900</td>
+<td><strong>no</strong></td>
+</tr>
+<tr>
+<td>wait (3rd)</td>
+<td>1,900</td>
+<td><strong>no</strong></td>
+</tr>
+<tr>
+<td>wait (4th)</td>
+<td>1,900</td>
+<td><strong>no</strong></td>
+</tr>
+<tr>
+<td>client sends 4 more bytes</td>
+<td>1,904</td>
+<td><strong>yes, once</strong></td>
+</tr>
+<tr>
+<td>wait again</td>
+<td>1,904</td>
+<td><strong>no</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>What it means:</strong></p>
+<ul>
+<li>Edge-triggered mode reports a socket <strong>once, when new data
+arrives</strong>, not “while there’s data”. The 1,900 leftover bytes
+were <strong>never reported again</strong>. If the client had been
+waiting for a response, that connection would have <strong>hung
+forever</strong>, with no error and no log line.</li>
+<li>It only woke up again because the client sent something new. A
+browser that has already sent its whole request sends nothing new, so it
+would just wait.</li>
+<li>So edge-triggered mode has one strict rule: <strong>every time
+you’re told, read until <code>EAGAIN</code></strong>. Pulse’s
+<code>handle_read</code> already does this (it loops until
+<code>EAGAIN</code>). We’re still not switching to ET this month,
+because level-triggered mode is the safe and simple choice the spec asks
+for.</li>
+</ul>
+<hr />
+<h1 id="experiment-f-the-client-closes">Experiment F — The client
+closes</h1>
+<p><strong>What we did:</strong> three ways a client can leave, each run
+twice: once asking for <code>EPOLLIN|EPOLLRDHUP</code>, once asking for
+<code>EPOLLIN</code> only.</p>
+<ul>
+<li><strong>F1:</strong> the client connects and closes without sending
+anything.</li>
+<li><strong>F2:</strong> the client sends a full <code>GET /hello</code>
+request (32 bytes) and <strong>immediately</strong> closes.</li>
+<li><strong>F3:</strong> the server sends data, and the client closes
+<strong>without reading it</strong>. The client’s kernel then sends a
+<strong>reset</strong> instead of a normal goodbye.</li>
+</ul>
+<p><strong>What we saw:</strong></p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>Case</th>
+<th>Flags (asked <code>EPOLLIN|EPOLLRDHUP</code>)</th>
+<th>Flags (asked <code>EPOLLIN</code> only)</th>
+<th>Then <code>read()</code> says</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>F1: closes, nothing sent</td>
+<td><code>EPOLLIN|EPOLLRDHUP</code></td>
+<td><code>EPOLLIN</code></td>
+<td>0 bytes, then <code>0</code> (peer closed)</td>
+</tr>
+<tr>
+<td>F2: request, then closes</td>
+<td><code>EPOLLIN|EPOLLRDHUP</code></td>
+<td><code>EPOLLIN</code></td>
+<td><strong>32 bytes</strong>, then <code>0</code></td>
+</tr>
+<tr>
+<td>F3: reset</td>
+<td><code>EPOLLIN|EPOLLRDHUP|EPOLLHUP|EPOLLERR</code></td>
+<td><code>EPOLLIN|EPOLLHUP|EPOLLERR</code></td>
+<td><code>-1</code>, <strong><code>ECONNRESET</code></strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>What it means:</strong></p>
+<ul>
+<li><strong>F2 is the important one: the hang-up flag and a complete
+request arrived together.</strong> All 32 bytes were still readable. If
+Pulse saw “client closed” and dropped the connection straight away, it
+would throw away a perfectly good request. Month 3’s loop does the right
+thing: any of these flags sends the connection to
+<code>handle_read</code>, which reads everything first. That has to
+stay.</li>
+<li><strong>A normal close is not <code>EPOLLHUP</code>.</strong> F1 and
+F2 (the client called <code>close()</code> normally) only showed
+<code>EPOLLIN</code>, plus <code>EPOLLRDHUP</code> when we asked for it.
+<code>EPOLLHUP</code> and <code>EPOLLERR</code> only showed up for the
+<strong>reset</strong> (F3), and they came even though we never asked
+for them.</li>
+<li><strong>Without <code>EPOLLRDHUP</code>, F1 and F2 look
+identical</strong> (<code>EPOLLIN</code>). You only find out the client
+is gone when <code>read()</code> returns 0. <code>EPOLLRDHUP</code>
+tells you in the event itself that “no more bytes will come”. This is
+new compared with <code>poll()</code>, and it’s the topic of Week 3
+(half-close).</li>
+<li>In every case, <strong><code>read()</code> gives the final
+answer</strong>: <code>0</code> = a clean goodbye,
+<code>ECONNRESET</code> = an error. Pulse’s <code>handle_read</code>
+already handles both from Month 3.</li>
+</ul>
+<hr />
+<h1
+id="experiment-g-removing-del-close-without-del-and-the-dup-trap">Experiment
+G — Removing: <code>DEL</code>, <code>close()</code> without
+<code>DEL</code>, and the <code>dup()</code> trap</h1>
+<p><strong>What we did:</strong></p>
+<ul>
+<li><strong>G1:</strong> <code>ADD</code>, then <code>DEL</code>, then
+the client sends <code>"hello"</code>.</li>
+<li><strong>G2:</strong> <code>ADD</code>, then <code>close()</code> the
+socket <strong>without</strong> <code>DEL</code>, then the client sends.
+Then we tried <code>DEL</code> afterwards.</li>
+<li><strong>G3:</strong> <code>ADD</code> fd 5, make a copy with
+<code>dup()</code> (fd 6), <code>close(5)</code> without
+<code>DEL</code>, then the client sends.</li>
+</ul>
+<p><strong>What we saw:</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Case</th>
+<th>Reported after the client sent?</th>
+<th><code>DEL</code> afterwards</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>G1: <code>DEL</code></td>
+<td>no</td>
+<td>–</td>
+</tr>
+<tr>
+<td>G2: <code>close()</code> without <code>DEL</code></td>
+<td>no (closing removed it)</td>
+<td><strong><code>EBADF</code></strong>: fd 5 isn’t open any more</td>
+</tr>
+<tr>
+<td>G3: <code>close(5)</code>, but copy fd 6 still open</td>
+<td><strong>yes, as <code>data.fd = 5</code></strong>, a number we
+already closed</td>
+<td><strong><code>EBADF</code></strong>: can’t remove it now</td>
+</tr>
+</tbody>
+</table>
+<p><strong>What it means:</strong></p>
+<ul>
+<li><code>DEL</code> works (G1). And in the normal case,
+<code>close()</code> removes the socket from the list by itself
+(G2).</li>
+<li><strong>But <code>DEL</code> after <code>close()</code>
+fails</strong> (G2). So if Pulse calls <code>DEL</code> at all, it must
+do it <strong>before</strong> the <code>Socket</code> is closed. In
+Pulse that means before <code>connections_.erase(it)</code>, because the
+<code>Socket</code> destructor closes the fd inside
+<code>erase</code>.</li>
+<li>G3 shows why the “close removes it” rule has a catch:
+<code>epoll</code> watches the <strong>socket</strong>, not the
+<strong>number</strong>. While any copy of the socket is open, events
+keep coming for fd 5, and you can’t even <code>DEL</code> it. If Pulse
+later reused number 5 for a new client, the event would go to the wrong
+<code>Connection</code>. Pulse never <code>dup()</code>s, so this can’t
+happen today, but it’s why the spec says <em>“removed from the interest
+list and closed exactly once”</em>: an explicit <code>DEL</code>, then
+<code>close</code>.</li>
+</ul>
+<hr />
+<h1
+id="experiment-h-poll-vs-epoll_wait-month-3s-problem-measured">Experiment
+H — <code>poll()</code> vs <code>epoll_wait()</code>: Month 3’s problem,
+measured</h1>
+<p><strong>What we did:</strong> watched N idle sockets plus 1 socket
+that always has data, and timed 2,000 wait calls, first with
+<code>poll()</code>, then with <code>epoll_wait()</code> (sockets
+registered once). We used Unix socket pairs for the idle ones because
+they’re quick to create, and <code>poll()</code> checks them the same
+way. This <code>poll()</code> test is even a bit <strong>kinder</strong>
+than Pulse, because it builds the list only once instead of every
+round.</p>
+<p><strong>What we saw</strong> (two runs, very close):</p>
+<table>
+<thead>
+<tr>
+<th>Idle sockets</th>
+<th>One <code>poll()</code> call</th>
+<th>One <code>epoll_wait()</code> call</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>0.7 µs</td>
+<td>0.7 µs</td>
+</tr>
+<tr>
+<td>100</td>
+<td>27–30 µs</td>
+<td>0.7–1.0 µs</td>
+</tr>
+<tr>
+<td>1,000</td>
+<td>~300 µs</td>
+<td>0.7 µs</td>
+</tr>
+<tr>
+<td>2,000</td>
+<td>~610 µs</td>
+<td>0.65 µs</td>
+</tr>
+<tr>
+<td>4,000</td>
+<td><strong>~1,300–1,400 µs</strong></td>
+<td><strong>0.65 µs</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>What it means:</strong></p>
+<ul>
+<li><strong><code>poll()</code> grows in a straight line with the number
+of idle sockets</strong> (each idle socket adds about 0.3 µs to
+<em>every</em> call). That’s the Month 3 Week 4 Experiment B pattern
+again (0.28 → 11.8 ms per request), now isolated to the one call
+responsible.</li>
+<li><strong><code>epoll_wait()</code> doesn’t care how many idle sockets
+there are.</strong> It took the same 0.65 µs at 0 and at 4,000. The
+kernel already knows which socket is ready, so there’s nothing to
+scan.</li>
+<li>With 0 idle sockets they’re the <strong>same speed</strong>.
+<code>epoll</code> only wins when lots of sockets are watched but few
+are ready. That’s Week 4’s main question: in a test where every socket
+is busy, the gap should be much smaller, and <code>epoll</code>’s extra
+<code>epoll_ctl</code> calls (<code>ADD</code>, <code>DEL</code>,
+sometimes <code>MOD</code>) come into play.</li>
+</ul>
+<details>
+<summary>
+▶ Raw output (the full event log, also in epoll_basics.out)
+</summary>
+<pre class="text"><code>================ A - ADD twice / MOD and DEL something never added
+  epoll_create1(EPOLL_CLOEXEC) -&gt; epfd = 3 (just another fd)
+  ADD server fd (first time)                       -&gt; 0 (ok)
+  ADD server fd (AGAIN)                            -&gt; -1, errno = EEXIST (File exists)
+  MOD client fd (never added)                      -&gt; -1, errno = ENOENT (No such file or directory)
+  DEL client fd (never added)                      -&gt; -1, errno = ENOENT (No such file or directory)
+  MOD server fd -&gt; EPOLLIN|EPOLLOUT                -&gt; 0 (ok)
+  DEL server fd                                    -&gt; 0 (ok)
+  DEL server fd (AGAIN)                            -&gt; -1, errno = ENOENT (No such file or directory)
+
+================ B - first event: client sends &quot;hello&quot;
+  ADD server fd, EPOLLIN                           -&gt; 0 (ok)
+  -- nothing sent yet:
+  epoll_wait(nothing sent, timeout 0 ms) -&gt; n = 0
+  -- client wrote &quot;hello&quot; (5 bytes):
+  epoll_wait(after hello, timeout 1000 ms) -&gt; n = 1   [data.fd=5  EPOLLIN]
+  unread bytes on server: 5
+  read(server): 5 bytes, then EAGAIN (nothing more right now)
+  epoll_wait(after reading all, timeout 0 ms) -&gt; n = 0
+
+================ C - level-triggered: leave data unread
+  ADD server fd, EPOLLIN (level-triggered)         -&gt; 0 (ok)
+  -- client wrote 2000 bytes:
+  epoll_wait(1st, timeout 1000 ms) -&gt; n = 1   [data.fd=5  EPOLLIN]
+  read only 100 bytes -&gt; 1900 still unread
+  epoll_wait(2nd, data left, timeout 0 ms) -&gt; n = 1   [data.fd=5  EPOLLIN]
+  epoll_wait(3rd, data left, timeout 0 ms) -&gt; n = 1   [data.fd=5  EPOLLIN]
+  epoll_wait(4th, data left, timeout 0 ms) -&gt; n = 1   [data.fd=5  EPOLLIN]
+  read(server): 1900 bytes, then EAGAIN (nothing more right now)
+  epoll_wait(after reading all, timeout 0 ms) -&gt; n = 0
+
+================ D - EPOLLOUT with nothing to send
+  ADD server fd, EPOLLIN                           -&gt; 0 (ok)
+  epoll_wait(EPOLLIN only, timeout 0 ms) -&gt; n = 0
+  MOD -&gt; EPOLLIN|EPOLLOUT (nothing to send!)       -&gt; 0 (ok)
+  epoll_wait(call 1, timeout 0 ms) -&gt; n = 1   [data.fd=5  EPOLLOUT]
+  epoll_wait(call 2, timeout 0 ms) -&gt; n = 1   [data.fd=5  EPOLLOUT]
+  epoll_wait(call 3, timeout 0 ms) -&gt; n = 1   [data.fd=5  EPOLLOUT]
+  epoll_wait(call 4, timeout 0 ms) -&gt; n = 1   [data.fd=5  EPOLLOUT]
+  epoll_wait(call 5, timeout 0 ms) -&gt; n = 1   [data.fd=5  EPOLLOUT]
+  -&gt; reported 5 out of 5 times, with nothing to write
+  a loop that waits with timeout -1 (forever) woke up 1394175 times in 1 second
+  MOD back -&gt; EPOLLIN                              -&gt; 0 (ok)
+  epoll_wait(after MOD back, timeout 0 ms) -&gt; n = 0
+
+================ E - edge-triggered (EPOLLET): leave data unread
+  ADD server fd, EPOLLIN|EPOLLET                   -&gt; 0 (ok)
+  -- client wrote 2000 bytes:
+  epoll_wait(1st, timeout 1000 ms) -&gt; n = 1   [data.fd=5  EPOLLIN]
+  read only 100 bytes -&gt; 1900 still unread
+  epoll_wait(2nd, data left, timeout 0 ms) -&gt; n = 0
+  epoll_wait(3rd, data left, timeout 0 ms) -&gt; n = 0
+  epoll_wait(4th, data left, timeout 0 ms) -&gt; n = 0
+  -- client wrote 4 MORE bytes (a new &#39;edge&#39;):
+  epoll_wait(after new data, timeout 1000 ms) -&gt; n = 1   [data.fd=5  EPOLLIN]
+  epoll_wait(again, timeout 0 ms) -&gt; n = 0
+  read(server): 1904 bytes, then EAGAIN (nothing more right now)
+  epoll_wait(after reading all, timeout 0 ms) -&gt; n = 0
+
+================ F1 - client closes, nothing sent (asked for EPOLLIN|EPOLLRDHUP)
+  epoll_wait(after close, timeout 1000 ms) -&gt; n = 1   [data.fd=5  EPOLLIN|EPOLLRDHUP]
+  read(server): 0 bytes, then read() = 0 (peer closed)
+
+================ F2 - client sends a request, THEN closes (asked for EPOLLIN|EPOLLRDHUP)
+  epoll_wait(after request+close, timeout 1000 ms) -&gt; n = 1   [data.fd=5  EPOLLIN|EPOLLRDHUP]
+  unread bytes on server: 32 (the request is still there?)
+  read(server): 32 bytes, then read() = 0 (peer closed)
+
+================ F3 - server sent data, client closes WITHOUT reading it -&gt; reset (asked for EPOLLIN|EPOLLRDHUP)
+  epoll_wait(after reset, timeout 1000 ms) -&gt; n = 1   [data.fd=5  EPOLLIN|EPOLLRDHUP|EPOLLHUP|EPOLLERR]
+  read(server): 0 bytes, then -1 errno = Connection reset by peer
+
+================ F1 - client closes, nothing sent (asked for EPOLLIN only)
+  epoll_wait(after close, timeout 1000 ms) -&gt; n = 1   [data.fd=5  EPOLLIN]
+  read(server): 0 bytes, then read() = 0 (peer closed)
+
+================ F2 - client sends a request, THEN closes (asked for EPOLLIN only)
+  epoll_wait(after request+close, timeout 1000 ms) -&gt; n = 1   [data.fd=5  EPOLLIN]
+  unread bytes on server: 32 (the request is still there?)
+  read(server): 32 bytes, then read() = 0 (peer closed)
+
+================ F3 - server sent data, client closes WITHOUT reading it -&gt; reset (asked for EPOLLIN only)
+  epoll_wait(after reset, timeout 1000 ms) -&gt; n = 1   [data.fd=5  EPOLLIN|EPOLLHUP|EPOLLERR]
+  read(server): 0 bytes, then -1 errno = Connection reset by peer
+
+================ G1 - DEL, then the client sends
+  ADD server fd                                    -&gt; 0 (ok)
+  DEL server fd                                    -&gt; 0 (ok)
+  epoll_wait(after DEL + hello, timeout 200 ms) -&gt; n = 0
+
+================ G2 - close() WITHOUT DEL, then the client sends
+  ADD server fd                                    -&gt; 0 (ok)
+  close(server fd) — no DEL
+  epoll_wait(after close + hello, timeout 200 ms) -&gt; n = 0
+  DEL the closed fd now                            -&gt; -1, errno = EBADF (Bad file descriptor)
+
+================ G3 - the dup() trap: close() the registered fd, but a copy is still open
+  ADD server fd                                    -&gt; 0 (ok)
+  dup(server fd 5) -&gt; fd 6 ; close(fd 5) — no DEL
+  epoll_wait(after close + hello, timeout 200 ms) -&gt; n = 1   [data.fd=5  EPOLLIN]
+  ^ reported for data.fd=5, a number we already closed
+  DEL that old fd number                           -&gt; -1, errno = EBADF (Bad file descriptor)
+
+================ H - cost of ONE wait call with N idle sockets and 1 ready
+      idle      poll() us/call  epoll_wait us/call
+         0                0.70                0.69
+       100               27.32                0.65
+      1000              296.22                0.66
+      2000              614.81                0.64
+      4000             1316.64                0.65
+---- H again (repeat)
+         0                0.73                0.73
+       100               29.76                1.05
+      1000              301.28                0.71
+      2000              607.57                0.66
+      4000             1383.14                0.65</code></pre>
+</details>
+<hr />
+<h1 id="what-we-learnt-this-week">What we learnt this week</h1>
+<p><strong>The three calls, in our own words</strong> (the spec’s “epoll
+notes”):</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Call</th>
+<th>What it does</th>
+<th>Month 3 line it replaces</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>epoll_create1(EPOLL_CLOEXEC)</code></td>
+<td>creates an empty list <strong>inside the kernel</strong> and returns
+an fd for it</td>
+<td><code>std::vector&lt;pollfd&gt; fds;</code></td>
+</tr>
+<tr>
+<td><code>epoll_ctl(epfd, ADD / MOD / DEL, fd, &amp;ev)</code></td>
+<td>changes the kernel’s list: add a socket, change what to watch for,
+or remove it</td>
+<td>the <code>fds.push_back(...)</code> rebuild, now done only when
+something changes</td>
+</tr>
+<tr>
+<td><code>epoll_wait(epfd, events, max, timeout)</code></td>
+<td>sleeps until something is ready, then fills <code>events</code> with
+<strong>only</strong> the ready sockets</td>
+<td><code>poll(fds, all, timeout)</code> plus the “skip
+<code>revents == 0</code>” search</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Level-triggered vs edge-triggered, from what we
+saw:</strong></p>
+<ul>
+<li><strong>Level-triggered (default):</strong> “you’ll be told
+<strong>as long as</strong> there’s data”. The leftover 1,900 bytes were
+reported every time (Exp C). This is exactly <code>poll()</code>’s
+behavior, so it’s safe for Pulse as it is.</li>
+<li><strong>Edge-triggered (<code>EPOLLET</code>):</strong> “you’ll be
+told <strong>once, when new data arrives</strong>”. The leftover 1,900
+bytes were never reported again (Exp E). You must read until
+<code>EAGAIN</code> every time, or the connection hangs.</li>
+</ul>
+<p><strong>The rules we’ll carry into Week 2:</strong></p>
+<ol type="1">
+<li><strong><code>ADD</code> once, <code>DEL</code> once.</strong>
+Pulse’s list (<code>connections_</code>) and the kernel’s list must
+agree. <code>EEXIST</code> or <code>ENOENT</code> means a bookkeeping
+bug (Exp A).</li>
+<li><strong><code>EPOLLOUT</code> only while there’s output to
+send</strong>, and switch it off afterwards. A setting stays until you
+change it, and a forgotten <code>EPOLLOUT</code> means ~1.4 million
+wake-ups a second (Exp D).</li>
+<li><strong>A hang-up goes to <code>handle_read</code> first</strong>,
+never straight to close: the request may still be in there (Exp
+F2).</li>
+<li><strong>A normal close shows up as <code>EPOLLIN</code> (+
+<code>EPOLLRDHUP</code>); a reset adds
+<code>EPOLLHUP|EPOLLERR</code>.</strong> <code>read()</code> gives the
+final answer: <code>0</code> or <code>ECONNRESET</code> (Exp F).</li>
+<li><strong><code>DEL</code> before <code>close()</code></strong>, which
+in Pulse means before <code>connections_.erase(it)</code> (Exp G).</li>
+<li><strong>Keep level-triggered mode and non-blocking sockets.</strong>
+Nothing in <code>handle_read</code>, <code>handle_write</code>, the
+parser or the router needs to change.</li>
+<li><strong><code>epoll</code> helps when many sockets are watched but
+few are ready</strong> (Exp H: ~2,000× faster at 4,000 idle). It isn’t
+faster when nothing is idle. Week 4 measures that on real Pulse.</li>
+</ol>
+<p><strong>Compared with our <code>poll()</code> loop (the spec’s last
+experiment):</strong> <code>poll()</code> makes Pulse and the kernel
+redo work for <strong>every</strong> connection on
+<strong>every</strong> round: rebuild, copy, check, search.
+<code>epoll</code> moves that work to the <strong>moments when something
+changes</strong> (a new client, Reading → Writing, closing) and makes
+each wait cost the same no matter how many idle clients there are.</p>
+<hr />
+<h1 id="concept-check-with-answers">Concept check, with answers</h1>
+<p><strong>1. Why did 5,000 idle clients make each <code>/hello</code>
+cost 40× more with <code>poll()</code>?</strong> Every
+<code>poll()</code> call hands the kernel the whole list, and the kernel
+checks every socket on it, even the idle ones. Exp H measured it: each
+idle socket adds about 0.3 µs to <strong>every</strong> call, and Pulse
+makes 2 calls per request. Doing nothing still costs something when
+you’re on the list.</p>
+<p><strong>2. Which three lines in the Month 3 code are where the
+kernel’s list needs to change, and which <code>epoll_ctl</code> goes at
+each?</strong> <code>connections_.emplace(...)</code> in
+<code>accept_new_clients()</code> → <strong><code>ADD</code></strong>.
+<code>conn.state = ConnState::Writing</code> in
+<code>start_response()</code> → <strong><code>MOD</code></strong> to
+<code>EPOLLOUT</code> (only if the response didn’t all go out at once).
+Just before <code>connections_.erase(it)</code> in
+<code>remove_closed_connections()</code> →
+<strong><code>DEL</code></strong>.</p>
+<p><strong>3. In <code>epoll_event</code>, what are <code>events</code>
+and <code>data</code> for? Why does Pulse put the fd in
+<code>data</code>?</strong> <code>events</code> = what to watch for
+(when you <code>ADD</code>/<code>MOD</code>), and what happened (in
+<code>epoll_wait</code>’s answer). <code>data</code> is a note to
+yourself: the kernel never reads it and hands it back with each event.
+Pulse stores the fd there so it can do
+<code>connections_.find(fd)</code> (Exp B: <code>data.fd=5</code>).</p>
+<p><strong>4. Why is there no <code>if (revents == 0) continue;</code>
+in the <code>epoll</code> loop?</strong> Because
+<code>epoll_wait()</code> returns <strong>only</strong> the ready
+sockets: <code>n = 1</code> in Exp B, not the whole list. Every entry is
+worth handling.</p>
+<p><strong>5. Why must <code>EPOLLOUT</code> be switched off after
+sending, and why is forgetting worse with <code>epoll</code>?</strong> A
+connected socket is almost always writable, so <code>EPOLLOUT</code> is
+almost always true: 5/5 reports, ~1.4 million wake-ups a second (Exp D).
+<code>poll()</code> rebuilt the list every round, so the right setting
+was re-applied automatically. <code>epoll</code> keeps whatever you last
+set until you change it.</p>
+<p><strong>6. Level-triggered vs edge-triggered in one sentence each.
+Which is like our <code>poll()</code> loop?</strong> Level-triggered:
+“you’ll be told as long as the socket is readable” (Exp C: reported
+every time). Edge-triggered: “you’ll be told once, when new data
+arrives” (Exp E: silent with 1,900 bytes left).
+<strong>Level-triggered</strong> is like <code>poll()</code>.</p>
+<p><strong>7. Why do the sockets still need
+<code>set_nonblocking()</code>?</strong> <code>EPOLLIN</code> means
+“<strong>some</strong> bytes are here”, not “the whole request” (Exp B:
+5 bytes). A blocking <code>read()</code> asking for more could wait for
+the rest and freeze every other client, which was Month 1’s problem. And
+edge-triggered mode needs “read until <code>EAGAIN</code>”, which only a
+non-blocking socket can give you.</p>
+<p><strong>8. A client sends a full request and closes straight away.
+What does Pulse see, and what must it not do?</strong> It sees
+<code>EPOLLIN|EPOLLRDHUP</code> (or just <code>EPOLLIN</code>), with all
+32 bytes still readable (Exp F2). It must <strong>not</strong> close on
+seeing the hang-up. It must read and answer the request first.
+<code>handle_read</code> reads until <code>read()</code> returns 0.</p>
+<p><strong>9. What’s the difference between a normal close and a reset,
+as <code>epoll</code> reports them?</strong> Normal close:
+<code>EPOLLIN</code> (+ <code>EPOLLRDHUP</code> if asked), and
+<code>read()</code> returns 0. Reset: <code>EPOLLHUP|EPOLLERR</code>
+added on top, even though we never asked for them, and
+<code>read()</code> fails with <code>ECONNRESET</code> (Exp F3).</p>
+<p><strong>10. Must Pulse call <code>DEL</code>, and when?</strong> In
+the normal case, <code>close()</code> removes the socket by itself (G2).
+But <code>DEL</code> <strong>after</strong> close fails with
+<code>EBADF</code>, and if a copy of the fd were ever open, the
+registration would survive the close (G3). So: an explicit
+<code>DEL</code> <strong>before</strong> <code>close()</code>, which in
+Pulse is before <code>connections_.erase(it)</code>.</p>
+<p><strong>11. Is <code>epoll</code> always faster than
+<code>poll()</code>?</strong> No. With 0 idle sockets both took ~0.7 µs
+per call (Exp H). <code>epoll</code> wins when many sockets are watched
+and few are ready. And it adds <code>epoll_ctl</code> calls whenever
+something changes. Week 4 measures both cases on real Pulse.</p>
+</body>
+</html>

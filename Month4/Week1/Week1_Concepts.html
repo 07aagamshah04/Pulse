@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Pulse Month 4 Week 1</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+    /* CSS for syntax highlighting */
+    pre > code.sourceCode { white-space: pre; position: relative; }
+    pre > code.sourceCode > span { line-height: 1.25; }
+    pre > code.sourceCode > span:empty { height: 1.2em; }
+    .sourceCode { overflow: visible; }
+    code.sourceCode > span { color: inherit; text-decoration: inherit; }
+    div.sourceCode { margin: 1em 0; }
+    pre.sourceCode { margin: 0; }
+    @media screen {
+    div.sourceCode { overflow: auto; }
+    }
+    @media print {
+    pre > code.sourceCode { white-space: pre-wrap; }
+    pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
+    }
+    pre.numberSource code
+      { counter-reset: source-line 0; }
+    pre.numberSource code > span
+      { position: relative; left: -4em; counter-increment: source-line; }
+    pre.numberSource code > span > a:first-child::before
+      { content: counter(source-line);
+        position: relative; left: -1em; text-align: right; vertical-align: baseline;
+        border: none; display: inline-block;
+        -webkit-touch-callout: none; -webkit-user-select: none;
+        -khtml-user-select: none; -moz-user-select: none;
+        -ms-user-select: none; user-select: none;
+        padding: 0 4px; width: 4em;
+        color: #aaaaaa;
+      }
+    pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+    div.sourceCode
+      {   }
+    @media screen {
+    pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+    }
+    code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+    code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+    code span.at { color: #7d9029; } /* Attribute */
+    code span.bn { color: #40a070; } /* BaseN */
+    code span.bu { color: #008000; } /* BuiltIn */
+    code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+    code span.ch { color: #4070a0; } /* Char */
+    code span.cn { color: #880000; } /* Constant */
+    code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+    code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+    code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+    code span.dt { color: #902000; } /* DataType */
+    code span.dv { color: #40a070; } /* DecVal */
+    code span.er { color: #ff0000; font-weight: bold; } /* Error */
+    code span.ex { } /* Extension */
+    code span.fl { color: #40a070; } /* Float */
+    code span.fu { color: #06287e; } /* Function */
+    code span.im { color: #008000; font-weight: bold; } /* Import */
+    code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+    code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+    code span.op { color: #666666; } /* Operator */
+    code span.ot { color: #007020; } /* Other */
+    code span.pp { color: #bc7a00; } /* Preprocessor */
+    code span.sc { color: #4070a0; } /* SpecialChar */
+    code span.ss { color: #bb6688; } /* SpecialString */
+    code span.st { color: #4070a0; } /* String */
+    code span.va { color: #19177c; } /* Variable */
+    code span.vs { color: #4070a0; } /* VerbatimString */
+    code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+  </style>
+  <style>
+      @page { margin: 1in; }
+      body {
+        font-family: -apple-system, "Segoe UI", Calibri, Arial, sans-serif;
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 2em 1em;
+        line-height: 1.55;
+        color: #1a1a1a;
+        font-size: 15px;
+      }
+      h1 { font-size: 1.7em; border-bottom: 2px solid #333; padding-bottom: 0.2em; margin-top: 1.6em; }
+      h2 { font-size: 1.3em; border-bottom: 1px solid #ccc; padding-bottom: 0.15em; margin-top: 1.4em; }
+      h3 { font-size: 1.08em; margin-top: 1.2em; }
+      pre {
+        background: #f4f4f4;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        padding: 0.8em 1em;
+        overflow-x: auto;
+        font-size: 0.85em;
+      }
+      code {
+        background: #f0f0f0;
+        padding: 0.1em 0.3em;
+        border-radius: 3px;
+        font-size: 0.9em;
+      }
+      pre code { background: none; padding: 0; }
+      table { border-collapse: collapse; margin: 1em 0; }
+      th, td { border: 1px solid #ccc; padding: 0.4em 0.8em; }
+      blockquote { border-left: 3px solid #999; margin-left: 0; padding-left: 1em; color: #444; }
+      #TOC { background: #f9f9f9; border: 1px solid #ddd; padding: 1em 1.5em; border-radius: 4px; }
+      hr { border: none; border-top: 1px solid #ccc; margin: 2em 0; }
+      .analogy {
+        background: #eef6ff;
+        border-left: 4px solid #3b82f6;
+        padding: 0.7em 1.1em;
+        margin: 1em 0;
+        border-radius: 0 4px 4px 0;
+      }
+      .example {
+        background: #f6fff0;
+        border-left: 4px solid #4caf50;
+        padding: 0.7em 1.1em;
+        margin: 1em 0;
+        border-radius: 0 4px 4px 0;
+      }
+      .analogy p:first-child, .example p:first-child { margin-top: 0; }
+      .analogy p:last-child, .example p:last-child { margin-bottom: 0; }
+  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Pulse — Month 4, Week 1: Concepts</h1>
+<p class="subtitle">From your poll() loop to epoll, one line at a
+time</p>
+</header>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#the-whole-week-in-one-paragraph"
+id="toc-the-whole-week-in-one-paragraph">The whole week in one
+paragraph</a></li>
+<li><a href="#part-1-why-change-anything-one-number-from-month-3"
+id="toc-part-1-why-change-anything-one-number-from-month-3">Part 1 — Why
+change anything? (one number from Month 3)</a></li>
+<li><a href="#part-2-your-loop-rewritten-piece-by-piece"
+id="toc-part-2-your-loop-rewritten-piece-by-piece">Part 2 — Your loop,
+rewritten piece by piece</a>
+<ul>
+<li><a href="#a.-the-list-itself" id="toc-a.-the-list-itself">2a. The
+list itself</a></li>
+<li><a href="#b.-adding-a-socket-the-door-and-each-new-client"
+id="toc-b.-adding-a-socket-the-door-and-each-new-client">2b. Adding a
+socket: the door, and each new client</a></li>
+<li><a href="#c.-changing-what-to-watch-reading-writing"
+id="toc-c.-changing-what-to-watch-reading-writing">2c. Changing what to
+watch: Reading → Writing</a></li>
+<li><a href="#d.-removing-a-socket" id="toc-d.-removing-a-socket">2d.
+Removing a socket</a></li>
+<li><a href="#e.-waiting" id="toc-e.-waiting">2e. Waiting</a></li>
+<li><a href="#f.-finding-the-ready-sockets"
+id="toc-f.-finding-the-ready-sockets">2f. Finding the ready
+sockets</a></li>
+</ul></li>
+<li><a href="#part-3-the-flags-almost-a-rename"
+id="toc-part-3-the-flags-almost-a-rename">Part 3 — The flags: almost a
+rename</a></li>
+<li><a href="#part-4-level-triggered-vs-edge-triggered"
+id="toc-part-4-level-triggered-vs-edge-triggered">Part 4 —
+Level-triggered vs edge-triggered</a></li>
+<li><a href="#part-5-what-does-not-change"
+id="toc-part-5-what-does-not-change">Part 5 — What does NOT
+change</a></li>
+<li><a href="#part-6-this-weeks-experiments"
+id="toc-part-6-this-weeks-experiments">Part 6 — This week’s
+experiments</a></li>
+<li><a href="#part-7-concept-check" id="toc-part-7-concept-check">Part 7
+— Concept check</a></li>
+</ul>
+</nav>
+<style>
+details { background:#fafafa; border:1px solid #ddd; border-radius:6px; padding:0.3em 1.2em 1em; margin:1.2em 0; }
+details[open] { padding-bottom:1.2em; }
+summary { cursor:pointer; font-weight:600; padding:0.8em 0; color:#444; }
+.big { background:#fff8e1; border:2px solid #f0c040; border-radius:8px; padding:1em 1.4em; margin:1.4em 0; font-size:1.05em; }
+.before { background:#fff1f0; border-left:4px solid #e06666; padding:0.7em 1.1em; margin:1em 0; border-radius:0 4px 4px 0; }
+.before p:first-child { margin-top:0; } .before p:last-child { margin-bottom:0; }
+</style>
+<h1 id="the-whole-week-in-one-paragraph">The whole week in one
+paragraph</h1>
+<p>You already built almost everything <code>epoll</code> needs in Month
+3: non-blocking sockets, the <code>Connection</code>, the
+Reading/Writing state machine, <code>handle_read</code>,
+<code>handle_write</code>. <strong>Only one part of
+<code>run_poll_loop()</code> changes: how Pulse tells the kernel which
+sockets to watch.</strong> Today Pulse hands the kernel the
+<em>whole</em> list on every round. With <code>epoll</code>, Pulse tells
+the kernel about each socket <strong>once</strong>, and after that only
+tells it about <strong>changes</strong>.</p>
+<p>This doc goes through your <code>run_poll_loop()</code> piece by
+piece. For each piece: <strong>what your code does today → what’s
+wasteful about it → the <code>epoll</code> line that replaces it → why
+each field is there.</strong> This week we only <em>learn</em> these
+lines in a small test program. Pulse itself changes in Week 2.</p>
+<hr />
+<h1 id="part-1-why-change-anything-one-number-from-month-3">Part 1 — Why
+change anything? (one number from Month 3)</h1>
+<p>In Month 3 Week 4, Experiment B, you held idle clients open and timed
+<code>/hello</code>:</p>
+<table>
+<thead>
+<tr>
+<th>Idle clients connected</th>
+<th>Pulse CPU for one <code>/hello</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>0.28 ms</td>
+</tr>
+<tr>
+<td>5,000</td>
+<td><strong>11.8 ms</strong> (40× more)</td>
+</tr>
+</tbody>
+</table>
+<p>The 5,000 clients were doing <strong>nothing</strong>. So why did
+they make each request 40 times more expensive? Look at the first two
+steps of your loop (<a
+href="../../src/event_loop_server.cpp#L122">event_loop_server.cpp:122</a>):</p>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode cpp"><code class="sourceCode cpp"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>fds<span class="op">.</span>clear<span class="op">();</span>                                                  <span class="co">// throw the list away</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>fds<span class="op">.</span>push_back<span class="op">(</span>pollfd<span class="op">{</span>listen_fd<span class="op">,</span> POLLIN<span class="op">,</span> <span class="dv">0</span><span class="op">});</span>                  <span class="co">// rebuild it: the door...</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> <span class="op">(</span><span class="kw">auto</span> <span class="op">&amp;[</span>fd<span class="op">,</span> conn<span class="op">]</span> <span class="op">:</span> <span class="va">connections_</span><span class="op">)</span>                         <span class="co">// ...and EVERY client</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>    fds<span class="op">.</span>push_back<span class="op">(</span>pollfd<span class="op">{</span>fd<span class="op">,</span> conn<span class="op">.</span>state <span class="op">==</span> Writing <span class="op">?</span> POLLOUT <span class="op">:</span> POLLIN<span class="op">,</span> <span class="dv">0</span><span class="op">});</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="op">::</span>poll<span class="op">(</span>fds<span class="op">.</span>data<span class="op">(),</span> fds<span class="op">.</span>size<span class="op">(),</span> timeout_ms<span class="op">);</span>                   <span class="co">// hand ALL of it to the kernel</span></span></code></pre></div>
+<p>Every round, all 5,001 entries go to the kernel, the kernel checks
+all 5,001 sockets, and then Pulse searches all 5,001 answers to find the
+one that’s ready. And it happens <strong>twice per
+<code>/hello</code></strong> (once for the door, once for the
+request).</p>
+<div class="big">
+<p>The problem in one sentence: <b><code>poll()</code> forgets the list
+after every call</b>, so Pulse has to send it again, and the kernel has
+to check all of it again, even though almost nothing changed since last
+time.</p>
+</div>
+<p>What <em>does</em> change between rounds? Only three things, and you
+already have a line of code for each:</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Something changes</th>
+<th>Your Month 3 line</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>a new client arrives</td>
+<td><code>connections_.emplace(fd, Connection(...))</code> in
+<code>accept_new_clients()</code> (<a
+href="../../src/event_loop_server.cpp#L387">line 387</a>)</td>
+</tr>
+<tr>
+<td>a client goes Reading → Writing</td>
+<td><code>conn.state = ConnState::Writing;</code> in
+<code>start_response()</code> (<a
+href="../../src/event_loop_server.cpp#L533">line 533</a>)</td>
+</tr>
+<tr>
+<td>a client is finished</td>
+<td><code>connections_.erase(it)</code> in
+<code>remove_closed_connections()</code> (<a
+href="../../src/event_loop_server.cpp#L304">line 304</a>)</td>
+</tr>
+</tbody>
+</table>
+<p><strong><code>epoll</code>’s idea: tell the kernel at exactly those
+three lines, and nowhere else.</strong></p>
+<div class="analogy">
+<p><b>The restaurant (from Month 3):</b> with <code>poll()</code>, every
+time the waiter checks in, they read out <b>all 5,000 table numbers</b>
+to the kitchen, and the kitchen checks every table. With
+<code>epoll</code>, each table gets a <b>call button</b> when it sits
+down. The waiter just looks at which buttons are lit. A new table means
+installing one button, and a table leaving means removing one. Nobody
+re-reads the full list.</p>
+</div>
+<hr />
+<h1 id="part-2-your-loop-rewritten-piece-by-piece">Part 2 — Your loop,
+rewritten piece by piece</h1>
+<h2 id="a.-the-list-itself">2a. The list itself</h2>
+<div class="before">
+<p><b>Month 3:</b> <code>std::vector&lt;pollfd&gt; fds;</code>. The list
+lives <b>in Pulse’s memory</b>, and Pulse rebuilds it every round.</p>
+</div>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode cpp"><code class="sourceCode cpp"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> epfd <span class="op">=</span> epoll_create1<span class="op">(</span>EPOLL_CLOEXEC<span class="op">);</span></span></code></pre></div>
+<ul>
+<li><strong>What it does:</strong> creates an empty list <strong>inside
+the kernel</strong>, and gives you back an fd to refer to it. From now
+on, “the list” is something the kernel keeps for you.</li>
+<li><strong>Why an fd?</strong> It’s how Linux names every kernel object
+you own: a socket is an fd, the door is an fd, and this list is an fd
+too. You close it with <code>close(epfd)</code>, just like a socket. (In
+Week 2 it gets an RAII class, like your <code>Socket</code> class, so it
+closes itself.)</li>
+<li><strong>Why <code>EPOLL_CLOEXEC</code>?</strong> “Close this fd if
+the program ever starts another program with <code>exec()</code>.” Pulse
+never does that, so it changes nothing for us. It’s simply the safe
+default everyone uses.</li>
+</ul>
+<h2 id="b.-adding-a-socket-the-door-and-each-new-client">2b. Adding a
+socket: the door, and each new client</h2>
+<div class="before">
+<p><b>Month 3:</b> <code>fds.push_back(pollfd{fd, POLLIN, 0});</code>,
+for the door and for every client, <b>every round</b>.</p>
+</div>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode cpp"><code class="sourceCode cpp"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>epoll_event ev<span class="op">{};</span>              <span class="co">// 1</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>ev<span class="op">.</span>events  <span class="op">=</span> EPOLLIN<span class="op">;</span>          <span class="co">// 2</span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>ev<span class="op">.</span>data<span class="op">.</span>fd <span class="op">=</span> client_fd<span class="op">;</span>        <span class="co">// 3</span></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>epoll_ctl<span class="op">(</span>epfd<span class="op">,</span> EPOLL_CTL_ADD<span class="op">,</span> client_fd<span class="op">,</span> <span class="op">&amp;</span>ev<span class="op">);</span>   <span class="co">// 4</span></span></code></pre></div>
+<p>Line by line:</p>
+<ol type="1">
+<li><strong><code>epoll_event ev{}</code></strong>: the
+<code>epoll</code> version of your <code>pollfd</code>. The
+<code>{}</code> sets everything to zero, so no field is left as
+garbage.</li>
+<li><strong><code>ev.events = EPOLLIN</code></strong>: <em>what to watch
+for</em>. Same meaning as <code>POLLIN</code> in your
+<code>pollfd{fd, POLLIN, 0}</code>: “tell me when there’s something to
+read”.</li>
+<li><strong><code>ev.data.fd = client_fd</code></strong>: <em>a note to
+yourself</em>. The kernel never reads this field. It keeps it and hands
+it back to you when this socket is ready. We store the fd so that,
+later, Pulse can do <code>connections_.find(fd)</code>, exactly as your
+loop does today.</li>
+<li><strong><code>epoll_ctl(epfd, EPOLL_CTL_ADD, client_fd, &amp;ev)</code></strong>:
+“in list <code>epfd</code>, <strong>add</strong> <code>client_fd</code>,
+with these settings”. The four arguments are <em>which list</em>,
+<em>what to do</em>, <em>which socket</em>, and <em>the
+settings</em>.</li>
+</ol>
+<p>Compare the two structs field by field:</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th><code>pollfd</code> (Month 3)</th>
+<th><code>epoll_event</code> (Month 4)</th>
+<th>Why it’s different</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>fd</code></td>
+<td>(passed separately to <code>epoll_ctl</code>)</td>
+<td>the kernel already knows which socket it is: you registered it</td>
+</tr>
+<tr>
+<td><code>events</code></td>
+<td><code>events</code></td>
+<td>same job: what to watch for</td>
+</tr>
+<tr>
+<td><code>revents</code> (the answer)</td>
+<td>(the answer comes back in <code>events</code>)</td>
+<td>there’s no separate answer field. In <code>epoll_wait</code>’s
+output, <code>events</code> holds what happened</td>
+</tr>
+<tr>
+<td>—</td>
+<td><code>data</code></td>
+<td>new: your own note, handed back untouched</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Where this goes in Pulse:</strong> right after your
+<code>connections_.emplace(...)</code> in
+<code>accept_new_clients()</code>, once per client. And once for the
+door at startup. <strong>Not</strong> every round.</p>
+<h2 id="c.-changing-what-to-watch-reading-writing">2c. Changing what to
+watch: Reading → Writing</h2>
+<div class="before">
+<p><b>Month 3:</b> <code>short events = (conn.state ==
+ConnState::Writing) ? POLLOUT : POLLIN;</code>. This runs for
+<b>every</b> connection, <b>every</b> round, just in case one of them
+changed state.</p>
+</div>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode cpp"><code class="sourceCode cpp"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>ev<span class="op">.</span>events  <span class="op">=</span> EPOLLOUT<span class="op">;</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>ev<span class="op">.</span>data<span class="op">.</span>fd <span class="op">=</span> fd<span class="op">;</span></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>epoll_ctl<span class="op">(</span>epfd<span class="op">,</span> EPOLL_CTL_MOD<span class="op">,</span> fd<span class="op">,</span> <span class="op">&amp;</span>ev<span class="op">);</span>    <span class="co">// MOD = &quot;change the settings of a socket already in the list&quot;</span></span></code></pre></div>
+<ul>
+<li><strong>Why <code>MOD</code> and not <code>ADD</code>
+again?</strong> The socket is already in the list. <code>ADD</code>
+would fail with the error <code>EEXIST</code> (“already exists”).
+Experiment A shows this.</li>
+<li><strong>Where this goes in Pulse:</strong> right next to
+<code>conn.state = ConnState::Writing;</code> in
+<code>start_response()</code>. The state machine you wrote in Month 3
+already tells you the exact moment.</li>
+<li><strong>The Month 3 rule still holds:</strong> ask for writable
+<strong>only while there’s output to send</strong>. A connected socket
+is almost always writable, so leaving <code>EPOLLOUT</code> switched on
+would wake Pulse over and over: the busy loop from Month 3 Week 3. The
+difference is that <code>poll()</code> rebuilt the list every round, so
+a mistake lasted one round. With <code>epoll</code>, a setting stays
+until <strong>you</strong> change it.</li>
+</ul>
+<h2 id="d.-removing-a-socket">2d. Removing a socket</h2>
+<div class="before">
+<p><b>Month 3:</b> <code>connections_.erase(it)</code>. The socket
+closes, and it’s simply missing from next round’s rebuild.</p>
+</div>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode cpp"><code class="sourceCode cpp"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>epoll_ctl<span class="op">(</span>epfd<span class="op">,</span> EPOLL_CTL_DEL<span class="op">,</span> fd<span class="op">,</span> <span class="kw">nullptr</span><span class="op">);</span>   <span class="co">// take it out of the kernel&#39;s list</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="co">// ...then close the fd (your Socket destructor does this in erase())</span></span></code></pre></div>
+<ul>
+<li><strong>Why <code>nullptr</code>?</strong> When removing, there are
+no settings to pass.</li>
+<li><strong>Why bother, if closing removes it anyway?</strong> Closing
+usually does remove it. But calling <code>DEL</code> yourself, just
+before <code>erase</code>, makes “remove from the list, then close,
+exactly once” visible in the code. That’s one of the spec’s Week 2
+rules. Experiment G checks what happens if you skip it.</li>
+<li><strong>Where this goes in Pulse:</strong> in
+<code>remove_closed_connections()</code>, just before
+<code>connections_.erase(it)</code>.</li>
+</ul>
+<h2 id="e.-waiting">2e. Waiting</h2>
+<div class="before">
+<p><b>Month 3:</b> <code>int ready = ::poll(fds.data(), fds.size(),
+timeout_ms);</code></p>
+</div>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode cpp"><code class="sourceCode cpp"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>epoll_event events<span class="op">[</span><span class="dv">64</span><span class="op">];</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> n <span class="op">=</span> epoll_wait<span class="op">(</span>epfd<span class="op">,</span> events<span class="op">,</span> <span class="dv">64</span><span class="op">,</span> timeout_ms<span class="op">);</span></span></code></pre></div>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Argument</th>
+<th>Means</th>
+<th>vs. your <code>poll()</code> call</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>epfd</code></td>
+<td>which list to wait on</td>
+<td>instead of passing the whole <code>fds</code> array</td>
+</tr>
+<tr>
+<td><code>events</code></td>
+<td>an <strong>empty</strong> array the kernel fills with the
+<strong>ready</strong> sockets only</td>
+<td><code>poll()</code> filled <code>revents</code> in
+<strong>every</strong> entry, ready or not</td>
+</tr>
+<tr>
+<td><code>64</code></td>
+<td>at most 64 ready sockets per call. If 100 are ready, you get 64 now
+and the rest on the next call</td>
+<td>it isn’t a limit on how many clients you can have</td>
+</tr>
+<tr>
+<td><code>timeout_ms</code></td>
+<td>same as before: <code>-1</code> = forever</td>
+<td>unchanged, so your EMFILE “1 s while the door is paused” trick still
+works</td>
+</tr>
+</tbody>
+</table>
+<p>And the return value means the same as before, so your existing
+handling carries over:</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th><code>n</code></th>
+<th>Means</th>
+<th>Your Month 3 code already does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>&gt; 0</code></td>
+<td>that many ready sockets, in <code>events[0 .. n-1]</code></td>
+<td>(step 3 below)</td>
+</tr>
+<tr>
+<td><code>0</code></td>
+<td>timeout</td>
+<td><code>door_paused_ = false; continue;</code></td>
+</tr>
+<tr>
+<td><code>-1</code> + <code>EINTR</code></td>
+<td>a signal woke us, not an error</td>
+<td><code>continue;</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="f.-finding-the-ready-sockets">2f. Finding the ready sockets</h2>
+<div class="before">
+<p><b>Month 3:</b> loop over <b>all</b> 5,001 entries and skip the ones
+with <code>revents == 0</code>.</p>
+</div>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode cpp"><code class="sourceCode cpp"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> <span class="op">(</span><span class="dt">int</span> i <span class="op">=</span> <span class="dv">0</span><span class="op">;</span> i <span class="op">&lt;</span> n<span class="op">;</span> <span class="op">++</span>i<span class="op">)</span> <span class="op">{</span>                    <span class="co">// only the n ready ones</span></span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>    <span class="dt">int</span>      fd   <span class="op">=</span> events<span class="op">[</span>i<span class="op">].</span>data<span class="op">.</span>fd<span class="op">;</span>           <span class="co">// the note from 2b, line 3</span></span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>    <span class="dt">uint32_t</span> what <span class="op">=</span> events<span class="op">[</span>i<span class="op">].</span>events<span class="op">;</span>            <span class="co">// what happened: EPOLLIN, EPOLLOUT, ...</span></span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a>    <span class="kw">auto</span> it <span class="op">=</span> <span class="va">connections_</span><span class="op">.</span>find<span class="op">(</span>fd<span class="op">);</span>             <span class="co">// same lookup as Month 3</span></span>
+<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a>    <span class="op">...</span>                                          <span class="co">// same handle_read / handle_write as Month 3</span></span>
+<span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div>
+<p>There’s no <code>if (revents == 0) continue;</code> any more, because
+<strong>every</strong> entry you get back is ready. With 5,000 idle
+clients and one <code>/hello</code>, <code>n</code> is 1, not 5,001.</p>
+<hr />
+<h1 id="part-3-the-flags-almost-a-rename">Part 3 — The flags: almost a
+rename</h1>
+<p>Your Month 3 code already checks these. They just get new names:</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Month 3</th>
+<th>Month 4</th>
+<th>Means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>POLLIN</code></td>
+<td><code>EPOLLIN</code></td>
+<td>something to read (on the door: a client is waiting)</td>
+</tr>
+<tr>
+<td><code>POLLOUT</code></td>
+<td><code>EPOLLOUT</code></td>
+<td>room to write</td>
+</tr>
+<tr>
+<td><code>POLLERR</code></td>
+<td><code>EPOLLERR</code></td>
+<td>an error on the socket. Always reported, even if you didn’t ask</td>
+</tr>
+<tr>
+<td><code>POLLHUP</code></td>
+<td><code>EPOLLHUP</code></td>
+<td>the connection is closed. Always reported</td>
+</tr>
+<tr>
+<td>—</td>
+<td><strong><code>EPOLLRDHUP</code></strong></td>
+<td><strong>new:</strong> “the client won’t send any more”. You only get
+it if you ask for it</td>
+</tr>
+</tbody>
+</table>
+<p>So your line</p>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode cpp"><code class="sourceCode cpp"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> <span class="op">(</span>was_reading <span class="op">&amp;&amp;</span> <span class="op">(</span>revents <span class="op">&amp;</span> <span class="op">(</span>POLLIN <span class="op">|</span> POLLHUP <span class="op">|</span> POLLERR<span class="op">)))</span>  handle_read<span class="op">(</span>conn<span class="op">);</span></span></code></pre></div>
+<p>becomes the same line with <code>E</code> in front of each flag.</p>
+<p><strong>One thing to keep from Month 3:</strong> a client can send a
+full request <strong>and</strong> close straight away. Then the hang-up
+flag and the data arrive together. Your loop already handles this
+correctly: a hang-up just sends the connection to
+<code>handle_read</code>, which reads everything until
+<code>read()</code> returns 0. Don’t change that to “hang-up → close”,
+or you’d throw away a good request. Experiment F checks which flags show
+up when a client closes.</p>
+<hr />
+<h1 id="part-4-level-triggered-vs-edge-triggered">Part 4 —
+Level-triggered vs edge-triggered</h1>
+<p>This is the one new idea that has no Month 3 equivalent. It’s a
+setting that answers: <strong>“if I leave data unread, will you tell me
+again?”</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th></th>
+<th>Level-triggered (the default)</th>
+<th>Edge-triggered (<code>EPOLLET</code>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rule</td>
+<td>keeps telling you <strong>as long as</strong> there’s data</td>
+<td>tells you <strong>once, when new data arrives</strong></td>
+</tr>
+<tr>
+<td>You read only part of the data</td>
+<td>you’re told again next round</td>
+<td><strong>you’re never told again</strong> until the client sends
+more, so the connection can hang</td>
+</tr>
+<tr>
+<td>Same as <code>poll()</code>?</td>
+<td><strong>yes, exactly</strong></td>
+<td>no</td>
+</tr>
+</tbody>
+</table>
+<div class="analogy">
+<p><b>A light vs a doorbell.</b> Level-triggered is a <b>light</b> that
+stays on while the table needs something. Edge-triggered is a
+<b>doorbell</b> that rings once. If you only half-serve the table and
+walk away, the doorbell won’t ring again.</p>
+</div>
+<p><strong>Why this doesn’t scare us:</strong> your
+<code>handle_read</code> (<a
+href="../../src/event_loop_server.cpp#L409">line 409</a>) already reads
+<strong>until <code>EAGAIN</code></strong>:</p>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode cpp"><code class="sourceCode cpp"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="dt">ssize_t</span> n <span class="op">=</span> <span class="op">::</span>read<span class="op">(</span>conn<span class="op">.</span>socket<span class="op">.</span>fd<span class="op">(),</span> chunk<span class="op">,</span> <span class="kw">sizeof</span><span class="op">(</span>chunk<span class="op">));</span></span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a><span class="op">...</span></span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a><span class="cf">continue</span><span class="op">;</span>   <span class="co">// there may be more bytes waiting — keep reading until EAGAIN</span></span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a><span class="op">...</span></span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a><span class="cf">break</span><span class="op">;</span>      <span class="co">// EAGAIN: nothing more right now</span></span></code></pre></div>
+<p>And <code>accept_new_clients()</code> accepts until
+<code>EAGAIN</code> too. You wrote those loops in Month 3 Week 2, before
+<code>poll()</code> existed. Reading until <code>EAGAIN</code> is
+exactly what edge-triggered mode demands. Even so, <strong>Week 2 uses
+level-triggered</strong>, because it behaves exactly like your
+<code>poll()</code> loop, so nothing else has to change. Experiment E
+shows the difference.</p>
+<hr />
+<h1 id="part-5-what-does-not-change">Part 5 — What does NOT change</h1>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Month 3 piece</th>
+<th>Still needed with <code>epoll</code>?</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set_nonblocking(client.fd())</code> (<a
+href="../../src/event_loop_server.cpp#L368">line 368</a>)</td>
+<td><strong>yes</strong></td>
+<td>“ready” means <em>some</em> bytes, not the whole request. A blocking
+<code>read()</code> could still wait for the rest and freeze everyone
+(Month 1’s problem)</td>
+</tr>
+<tr>
+<td><code>Connection</code> with <code>input_buffer</code> / output
+buffer</td>
+<td>yes</td>
+<td>a request still arrives in pieces (<code>"GET /hel"</code>), and a
+response still leaves in pieces (<code>/big</code>)</td>
+</tr>
+<tr>
+<td>Reading / Writing / Closed states</td>
+<td>yes</td>
+<td>now they also tell you <strong>when</strong> to call
+<code>epoll_ctl</code> (Part 2c)</td>
+</tr>
+<tr>
+<td><code>handle_read</code>, <code>handle_write</code>, the parser, the
+router</td>
+<td>yes, unchanged</td>
+<td><code>epoll</code> only changes how Pulse <em>waits</em></td>
+</tr>
+<tr>
+<td>the EMFILE door pause</td>
+<td>yes</td>
+<td>it becomes a <code>MOD</code> of the door to “watch nothing” instead
+of <code>events = 0</code> in the rebuild</td>
+</tr>
+</tbody>
+</table>
+<div class="big">
+<p><b>Month 4 = Month 3, but the list of sockets lives in the
+kernel.</b> Three <code>epoll_ctl</code> calls go where your code
+already changes things (emplace, state = Writing, erase), and
+<code>epoll_wait</code> replaces <code>poll</code>.</p>
+</div>
+<hr />
+<h1 id="part-6-this-weeks-experiments">Part 6 — This week’s
+experiments</h1>
+<p>A small standalone program,
+<code>Month4/Week1/epoll_basics.cpp</code>, outside Pulse (like Month 3
+Week 1’s socket experiments). It connects two TCP sockets on
+<code>127.0.0.1</code> and prints exactly what <code>epoll</code>
+reports. Write your guess before each one runs.</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>Exp</th>
+<th>What we try</th>
+<th>Your guess</th>
+<th>Which part of your future Pulse code it checks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td><code>ADD</code> the same fd twice;
+<code>MOD</code>/<code>DEL</code> an fd that was never added</td>
+<td>which fails, with what error?</td>
+<td>that <code>ADD</code> happens exactly once per client (2b)</td>
+</tr>
+<tr>
+<td>B</td>
+<td>client sends <code>"hello"</code>, we wait</td>
+<td>what flags come back?</td>
+<td>the read path</td>
+</tr>
+<tr>
+<td>C</td>
+<td>client sends 2,000 bytes, we read only 100, wait again</td>
+<td>reported again?</td>
+<td>level-triggered = <code>poll()</code> behavior (Part 4)</td>
+</tr>
+<tr>
+<td>D</td>
+<td>turn on <code>EPOLLOUT</code> with nothing to send, wait 5
+times</td>
+<td>how many times reported?</td>
+<td>why <code>EPOLLOUT</code> must be turned off (2c)</td>
+</tr>
+<tr>
+<td>E</td>
+<td>repeat C with <code>EPOLLET</code></td>
+<td>reported again?</td>
+<td>why <code>handle_read</code> loops until <code>EAGAIN</code></td>
+</tr>
+<tr>
+<td>F</td>
+<td>client closes: with nothing sent / after sending a request / with a
+reset</td>
+<td>which flags? is the request still readable?</td>
+<td>that hang-up still goes to <code>handle_read</code> (Part 3)</td>
+</tr>
+<tr>
+<td>G</td>
+<td><code>DEL</code> an fd and send to it; <code>close()</code> an fd
+without <code>DEL</code></td>
+<td>still reported?</td>
+<td>the cleanup order in <code>remove_closed_connections</code>
+(2d)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h1 id="part-7-concept-check">Part 7 — Concept check</h1>
+<ol type="1">
+<li>Why did 5,000 <em>idle</em> clients make each <code>/hello</code>
+cost 40× more with <code>poll()</code>?</li>
+<li>Which three lines in your Month 3 code are the moments where the
+kernel’s list needs to change? Which <code>epoll_ctl</code> operation
+goes at each?</li>
+<li>In <code>epoll_event</code>, what is <code>events</code> for and
+what is <code>data</code> for? Why does Pulse put the fd in
+<code>data</code>?</li>
+<li>Why is there no <code>if (revents == 0) continue;</code> in the
+<code>epoll</code> loop?</li>
+<li>Why must <code>EPOLLOUT</code> be turned off after the response is
+sent, and why is forgetting worse with <code>epoll</code> than with
+<code>poll()</code>?</li>
+<li>Level-triggered vs edge-triggered in one sentence each. Which one is
+like your <code>poll()</code> loop?</li>
+<li>Why do the sockets still need <code>set_nonblocking()</code>?</li>
+</ol>
+</body>
+</html>
